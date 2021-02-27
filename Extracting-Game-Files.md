@@ -5,11 +5,20 @@ In order to access the game data itself, the Nintendo Switch container files nee
 
 ## Requirements
 * [hactool](https://github.com/SciresM/hactool/releases/latest) — to unpack the Nintendo Switch container files
-* [Dumped Switch `prod.keys`](https://github.com/Ryujinx/Ryujinx/wiki/Keys) — for use with hactool
+* [Dumped Switch `prod.keys`](https://yuzu-emu.org/help/quickstart/#dumping-prod-keys-and-title-keys) — for use with hactool
 * [REtool](https://residentevilmodding.boards.net/thread/10567/pak-tex-editing-tool) — to unpack `.pak` files
 * [File list for Monster Hunter Rise](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/files/mhrise.list) — for use with REtool
-* [Dumped copy of Monster Hunter Rise and/or update(s)](https://suchmememanyskill.github.io/guides/switchdumpguide/)
+* [Dumped copy of Monster Hunter Rise and/or update(s)](https://yuzu-emu.org/help/quickstart/#dumping-cartridge-games)
 
 ## Unpacking the Nintendo Switch container files
 1. Put the `prod.keys` file you dumped from your Switch console in the same directory as `hactool.exe`
-2. 
+2. Put your dumped game/update in the same directory as `hactool.exe`
+2. Open a command line in the same directory as `hactool.exe` as follows: hold down the Shift key and right click on empty space in the Explorer window, then select `Open PowerShell window here`
+3. Depending on the format of your game/update dump, copy and paste the matching commands found below in the command line while adjusting the file names accordingly
+4. Done. You should find the `romfs` directory with the `natives` folder inside in the same directory as `hactool.exe`
+
+### hactool commands
+* **NSP**: `./hactool.exe -k prod.keys -tpfs0 -x --outdir="unpacked" game.nsp`, `./hactool.exe -k prod.keys -tnca --romfsdir=romfs unpacked/program.nca`
+* **XCI**: `./hactool.exe -k prod.keys -txci --securedir="unpacked" game.xci`, `./hactool.exe -k prod.keys -tnca --romfsdir=romfs unpacked/name_of_biggest_nca.nca`
+
+## Unpacking the `.pak` files
