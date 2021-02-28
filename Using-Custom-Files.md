@@ -1,5 +1,5 @@
 ## Introduction
-If you're coming from Monster Hunter: World modding, you might expect that you can simply drop your mods in a folder and call it a day. Unfortunately things are a tiny bit more involved for the time being. The game prioritises the `.pak` container files and only checks the `natives/NSW` folder if a referenced file doesn't exist in the `.pak` files. The most sensible solution to this problem is creating a new patch file with your mods that will take priority over any other `.pak`.
+If you're coming from Monster Hunter: World modding, you might expect that you can simply drop your mods in a folder and call it a day. Unfortunately things are a tiny bit more involved for the time being. The game prioritises the `.pak` container files and only checks the `natives\NSW` folder if a referenced file doesn't exist in the `.pak` files. The most sensible solution to this problem is creating a new patch file with your mods that will take priority over any other `.pak`.
 
 ## Requirements
 * [Rise Pak Patch Tool](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/files/RisePakPatch.zip)
@@ -19,7 +19,7 @@ This means we should build a custom `re_chunk_000.pak.patch_001.pak` as it will 
 1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`)
 2. Open a command line in the same directory as `RisePakPatch.exe` as follows: hold down the Shift key and right click on empty space in the Explorer window, then select `Open PowerShell window here`
 3. Enter the following command in the command line: `.\RisePakPatch.exe your-mod-folder`. Then press the Enter key to execute the command
-4. Done. You should find your `re_chunk_000.pak.patch_001.pak` file the same directory as `RisePakPatch.exe`
+4. Done. You should find your `re_chunk_000.pak.patch_001.pak` file inside the same directory as `RisePakPatch.exe`
 
 ## Using a custom `.pak` patch with Ryujinx
 [**Ryujinx**](https://github.com/Ryujinx/Ryujinx) is an experimental Nintendo Switch emulator with mod support, making it ideal for comfortably testing and debugging your mods on PC. Follow the official guide [here](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-mods) and then move the previously built `re_chunk_000.pak.patch_001.pak` file in the newly created `romfs` directory.
@@ -28,13 +28,13 @@ This means we should build a custom `re_chunk_000.pak.patch_001.pak` as it will 
 [**Yuzu**](https://github.com/yuzu-emu/yuzu) is another experimental Nintendo Switch emulator with mod support. Follow the official guide [here](https://yuzu-emu.org/help/feature/game-modding/) and then move the previously built `re_chunk_000.pak.patch_001.pak` file in the newly created `romfs` directory.
 
 ## Using a custom `.pak` patch on Nintendo Switch
-[**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_000.pak.patch_001.pak` file to the directory `atmosphere\titles\<title-id>\romfs` on your SD card.
+[**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_000.pak.patch_001.pak` file to the directory `atmosphere\contents\<title-id>\romfs` on your SD card. The title ID for the Monster Hunter Rise demo is `010093a01305c000`.
 
 ## Other ways to use custom files
-As mentioned in the introduction, there are other ways to use custom files in Monster Hunter Rise which come with their individual drawbacks.
+As alluded to in the introduction, there are other ways to use custom files in Monster Hunter Rise which come with their individual drawbacks.
 
 1. **Stubbing `.pak` files entirely** — You could stub the `.pak` container files and move the extracted files to the respective `romfs` directory in order to have a solution similar to Monster Hunter: World. The issue with this approach is that by nature of how `.pak` containers work, there will be "unknown" files that cannot be properly extracted. This might cause crashes or other issues.
 2. **Stubbing single entries in `.pak` files** — You could also stub single entries for files you want to mod. Given that you will need to potentially maintain multiple selectively stubbed `.pak` files and the accompanying directory, this approach requires quite a bit of management and is prone to errors.
 3. **Injecting files in `.pak` container** — This has the same drawback as point 2.
 
-In summary, the patch approach explained above is currently preferable until perhaps one day there is a mod that prioritises loading the `natives\NSW\` directory over `.pak` files.
+In summary, the patch approach explained above is currently preferable until perhaps one day there is a mod that prioritises loading the `natives\NSW` directory over `.pak` files.
