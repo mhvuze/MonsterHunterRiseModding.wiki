@@ -7,7 +7,7 @@ In order to access the game data itself, the Nintendo Switch container files nee
 * [hactool](https://github.com/SciresM/hactool/releases/latest) — to unpack the Nintendo Switch container files
 * [Dumped Switch `prod.keys`](https://yuzu-emu.org/help/quickstart/#dumping-prod-keys-and-title-keys) — for use with hactool
 * [REtool](https://residentevilmodding.boards.net/thread/10567/pak-tex-editing-tool) — to unpack `.pak` files
-* [File list for Monster Hunter Rise](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/files/mhrise.list) — for use with REtool
+* [File list for Monster Hunter Rise](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/files/mhrise.list) — for use with REtool
 * [Dumped copy of Monster Hunter Rise and/or update(s)](https://yuzu-emu.org/help/quickstart/#dumping-cartridge-games)
 
 The above tools and files may be updated periodically.
