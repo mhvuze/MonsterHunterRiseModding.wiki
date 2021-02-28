@@ -28,4 +28,13 @@ This means we should build a custom `re_chunk_000.pak.patch_001.pak` as it will 
 [**Yuzu**](https://github.com/yuzu-emu/yuzu) is another experimental Nintendo Switch emulator with mod support. Follow the official guide [here](https://yuzu-emu.org/help/feature/game-modding/) and then move the previously built `re_chunk_000.pak.patch_001.pak` file in the newly created `romfs` directory.
 
 ## Using a custom `.pak` patch on Nintendo Switch
-[Atmosphère](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_000.pak.patch_001.pak` file to the directory `atmosphere\titles\<title-id>\romfs` on your SD card.
+[**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_000.pak.patch_001.pak` file to the directory `atmosphere\titles\<title-id>\romfs` on your SD card.
+
+## Other ways to use custom files
+As mentioned in the introduction, there are other ways to use custom files in Monster Hunter Rise which come with their individual drawbacks.
+
+1. **Stubbing `.pak` files entirely** — You could stub the `.pak` container files and move the extracted files to the respective `romfs` directory in order to have a solution similar to Monster Hunter: World. The issue with this approach is that by nature of how `.pak` containers work, there will be "unknown" files that cannot be properly extracted. This might cause crashes or other issues.
+2. **Stubbing single entries in `.pak` files** — You could also stub single entries for files you want to mod. Given that you will need to potentially maintain multiple selectively stubbed `.pak` files and the accompanying directory, this approach requires quite a bit of management and is prone to errors.
+3. **Injecting files in `.pak` container** — This has the same drawback as point 2.
+
+In summary, the patch approach explained above is currently preferable until perhaps one day there is a mod that prioritises loading the `natives\NSW\` directory over `.pak` files.
