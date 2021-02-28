@@ -26,6 +26,6 @@ The above tools and files may be updated periodically.
 ## Unpacking the `.pak` files
 1. Find the `re_chunk_000.pak` file in the `romfs` folder you extracted in the previous section and move it to the same directory as `REtool.exe`
 2. Move the `mhrise.list` file you downloaded in the same directory as `REtool.exe`
-3. Open a command line in the same directory as `re_chunk_000.pak` as follows: hold down the Shift key and right click on empty space in the Explorer window, then select `Open PowerShell window here`
+3. Open a command line in the same directory as `REtool.exe` as follows: hold down the Shift key and right click on empty space in the Explorer window, then select `Open PowerShell window here`
 4. Copy and paste the following command in the command line: `.\REtool.exe -h mhrise.list -x -skipUnknowns re_chunk_000.pak`. Then press the Enter key to execute the command
 5. Done. You should find the `re_chunk_000` directory with all known game data files inside the same directory as `REtool.exe`
