@@ -2,7 +2,7 @@
 If you're coming from Monster Hunter: World modding, you might expect that you can simply drop your mods in a folder and call it a day. Unfortunately things are a tiny bit more involved for the time being. The game prioritises the `.pak` container files and only checks the `natives\NSW` folder if a referenced file doesn't exist in the `.pak` files. The most sensible solution to this problem is creating a new patch file with your mods that will take priority over any other `.pak`.
 
 ## Requirements
-* [Rise Pak Patch Tool](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/files/RisePakPatch.zip)
+* [Rise Pak Patch Tool](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/files/RisePakPatch.zip)
 
 The above tools and files may be updated periodically.
 
