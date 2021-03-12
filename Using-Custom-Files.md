@@ -20,7 +20,7 @@ This means we should build a custom `re_chunk_000.pak.patch_003.pak` (from now: 
 ## Building a custom `.pak` patch
 1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`)
 2. Open a command line in the same directory as `RisePakPatch.exe` as follows: hold down the Shift key and right click on empty space in the Explorer window, then select `Open PowerShell window here`
-3. Enter the following command in the command line: `.\RisePakPatch.exe your-mod-folder`. Then press the Enter key to execute the command (alternatively to step 2 and 3, you can just drag and drop your mod folder on `RisePakPatch.exe`)
+3. Enter the following command in the command line: `.\RisePakPatch.exe your-mod-folder re_chunk_00x.pak.patch_00y.pak`. Then press the Enter key to execute the command
 4. Done. You should find your `re_chunk_00x.pak.patch_00y.pak` file inside the same directory as `RisePakPatch.exe`
 
 ## Using a custom `.pak` patch with Ryujinx
