@@ -12,23 +12,25 @@ To understand how to take advantage of the games loading system for `.pak` files
 1. `rom:/re_chunk_000.pak`
 2. `rom:/re_chunk_000.pak.patch_000.pak`
 3. `rom:/re_chunk_000.pak.patch_001.pak`
+4. `rom:/re_chunk_000.pak.patch_002.pak` (added in demo v1.0.2)
+5. `rom:/re_chunk_000.pak.patch_003.pak` (added in demo v1.0.2)
 
-This means we should build a custom `re_chunk_000.pak.patch_001.pak` as it will take priority over any other `.pak` file. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
+This means we should build a custom `re_chunk_000.pak.patch_003.pak` (from now: `re_chunk_00x.pak.patch_00y.pak` for future compatibility of this tutorial) as it will take priority over any other `.pak` file. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
 
 ## Building a custom `.pak` patch
 1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`)
 2. Open a command line in the same directory as `RisePakPatch.exe` as follows: hold down the Shift key and right click on empty space in the Explorer window, then select `Open PowerShell window here`
 3. Enter the following command in the command line: `.\RisePakPatch.exe your-mod-folder`. Then press the Enter key to execute the command (alternatively to step 2 and 3, you can just drag and drop your mod folder on `RisePakPatch.exe`)
-4. Done. You should find your `re_chunk_000.pak.patch_001.pak` file inside the same directory as `RisePakPatch.exe`
+4. Done. You should find your `re_chunk_00x.pak.patch_00y.pak` file inside the same directory as `RisePakPatch.exe`
 
 ## Using a custom `.pak` patch with Ryujinx
-[**Ryujinx**](https://github.com/Ryujinx/Ryujinx) is an experimental Nintendo Switch emulator with mod support, making it ideal for comfortably testing and debugging your mods on PC. Follow the official guide [here](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-mods) and then move the previously built `re_chunk_000.pak.patch_001.pak` file in the newly created `romfs` directory.
+[**Ryujinx**](https://github.com/Ryujinx/Ryujinx) is an experimental Nintendo Switch emulator with mod support, making it ideal for comfortably testing and debugging your mods on PC. Follow the official guide [here](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-mods) and then move the previously built `re_chunk_00x.pak.patch_00y.pak` file in the newly created `romfs` directory.
 
 ## Using a custom `.pak` patch with Yuzu
-[**Yuzu**](https://github.com/yuzu-emu/yuzu) is another experimental Nintendo Switch emulator with mod support. Follow the official guide [here](https://yuzu-emu.org/help/feature/game-modding/) and then move the previously built `re_chunk_000.pak.patch_001.pak` file in the newly created `romfs` directory.
+[**Yuzu**](https://github.com/yuzu-emu/yuzu) is another experimental Nintendo Switch emulator with mod support. Follow the official guide [here](https://yuzu-emu.org/help/feature/game-modding/) and then move the previously built `re_chunk_00x.pak.patch_00y.pak` file in the newly created `romfs` directory.
 
 ## Using a custom `.pak` patch on Nintendo Switch
-[**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_000.pak.patch_001.pak` file to the directory `atmosphere\contents\<title-id>\romfs` on your SD card. The title ID for the Monster Hunter Rise demo is `010093a01305c000`.
+[**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_00x.pak.patch_00y.pak` file to the directory `atmosphere\contents\<title-id>\romfs` on your SD card. The title ID for the Monster Hunter Rise demo is `010093a01305c000`.
 
 ## Other ways to use custom files
 As alluded to in the introduction, there are other ways to use custom files in Monster Hunter Rise which come with their individual drawbacks.
