@@ -23,7 +23,8 @@ The above tools and files may be updated periodically.
 ### hactool commands (Base game)
 **NSP**:
 1. `./hactool.exe -k prod.keys -tpfs0 -x --outdir="unpacked" base_game.nsp`
-2. `./hactool.exe -k prod.keys -tnca --romfsdir=romfs unpacked/name_of_biggest_nca.nca`
+2. Drag and drop the `.tik` file in the folder `unpacked` onto `GetTitlekey.exe` to retrieve the title key for the next step.
+3. `./hactool.exe -k prod.keys -tnca --titlekey=pastekeyhere --romfsdir=romfs unpacked/name_of_biggest_nca.nca`
 
 **XCI**: 
 1. `./hactool.exe -k prod.keys -txci --securedir="unpacked" base_game.xci`
@@ -34,7 +35,7 @@ The above tools and files may be updated periodically.
 1. `./hactool.exe -k prod.keys -tpfs0 -x --outdir="unpacked_base" base_game.nsp`
 2. `./hactool.exe -k prod.keys -tpfs0 -x --outdir="unpacked_patch" patch.nsp`
 3. Drag and drop the `.tik` file in the folder `unpacked_patch` onto `GetTitlekey.exe` to retrieve the title key for the next step.
-4. `./hactool.exe -k prod.keys --basenca=unpacked_base/name_of_biggest_nca.nca --titlekey=pastekey --romfsdir=romfs unpacked_patch/name_of_biggest_nca.nca`
+4. `./hactool.exe -k prod.keys --basenca=unpacked_base/name_of_biggest_nca.nca --titlekey=pastekeyhere --romfsdir=romfs unpacked_patch/name_of_biggest_nca.nca`
 
 **XCI**:
 1. `./hactool.exe -k prod.keys -txci --securedir="unpacked_base" base_game.xci`
