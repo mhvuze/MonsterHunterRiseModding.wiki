@@ -34,7 +34,7 @@ The above tools and files may be updated periodically.
 **NSP**:
 1. `./hactool.exe -k prod.keys -tpfs0 -x --outdir="unpacked_base" base_game.nsp`
 2. Drag and drop the `.tik` file in the folder `unpacked_base` onto `GetTitlekey.exe` to retrieve the title key for the next step.
-3. `./hactool -k prod.keys --titlekey= pastekeyhere --plaintext="unpacked_base/decryptedBase.nca" unpacked_base/name_of_biggest_nca.nca`
+3. `./hactool -k prod.keys --titlekey=pastekeyhere --plaintext="unpacked_base/decryptedBase.nca" unpacked_base/name_of_biggest_nca.nca`
 4. `./hactool.exe -k prod.keys -tpfs0 -x --outdir="unpacked_patch" patch.nsp`
 5. Drag and drop the `.tik` file in the folder `unpacked_patch` onto `GetTitlekey.exe` to retrieve the title key for the next step.
 6. `./hactool.exe -k prod.keys --basenca=unpacked_base/decryptedBase.nca --titlekey=pastekeyhere --romfsdir=romfs unpacked_patch/name_of_biggest_nca.nca`
