@@ -41,7 +41,9 @@ The above tools and files may be updated periodically.
 
 **XCI**:
 1. `./hactool.exe -k prod.keys -txci --securedir="unpacked_base" base_game.xci`
-2. Follow steps 4 to 6 from the NSP section above.
+2. `./hactool.exe -k prod.keys -tpfs0 -x --outdir="unpacked_patch" patch.nsp`
+3. Drag and drop the `.tik` file in the folder `unpacked_patch` onto `GetTitlekey.exe` to retrieve the title key for the next step.
+4. `./hactool.exe -k prod.keys --basenca=unpacked_base/name_of_biggest_nca.nca --titlekey=pastekeyhere --romfsdir=romfs unpacked_patch/name_of_biggest_nca.nca`
 
 ## Unpacking the `.pak` files
 1. Find the `.pak` file in the `romfs` folder you extracted in the previous section and move it to the same directory as `REtool.exe`
