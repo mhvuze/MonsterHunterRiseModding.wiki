@@ -9,13 +9,13 @@ The above tools and files may be updated periodically.
 ## `.pak` load order
 To understand how to take advantage of the games loading system for `.pak` files, we have to look at the load order.
 
-1. `rom:/re_chunk_000.pak`
-2. `rom:/re_chunk_000.pak.patch_000.pak`
-3. `rom:/re_chunk_000.pak.patch_001.pak`
-4. `rom:/re_chunk_000.pak.patch_002.pak` (added in demo v1.0.2)
-5. `rom:/re_chunk_000.pak.patch_003.pak` (added in demo v1.0.2)
+1. `rom:/re_chunk_000.pak` (full v1.0.0, demo v1.0.0)
+2. `rom:/re_chunk_000.pak.patch_000.pak` (full v1.0.0, demo v1.0.0)
+3. `rom:/re_chunk_000.pak.patch_001.pak` (full v1.0.0, demo v1.0.0)
+4. `rom:/re_chunk_000.pak.patch_002.pak` (demo v1.0.2)
+5. `rom:/re_chunk_000.pak.patch_003.pak` (demo v1.0.2)
 
-This means we should build a custom `re_chunk_000.pak.patch_003.pak` (from now: `re_chunk_00x.pak.patch_00y.pak` for future compatibility of this tutorial) as it will take priority over any other `.pak` file. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
+This means we should build a custom `re_chunk_000.pak.patch_001.pak` for demo/full game v1.0.0 (from now: `re_chunk_00x.pak.patch_00y.pak` for future compatibility of this tutorial) as it will take priority over any other `.pak` file. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
 
 ## Building a custom `.pak` patch
 1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`)
