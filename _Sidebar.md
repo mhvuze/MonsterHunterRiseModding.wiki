@@ -8,3 +8,7 @@
   * [Using Custom Files](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files)
 
 </details>
+
+# Miscellaneous
+
+  * [Mod Collection (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Mod-Collection-(Switch))
