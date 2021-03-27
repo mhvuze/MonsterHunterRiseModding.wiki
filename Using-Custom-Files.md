@@ -30,7 +30,7 @@ This means we should build a custom `re_chunk_000.pak.patch_001.pak` for demo/fu
 [**Yuzu**](https://github.com/yuzu-emu/yuzu) is another experimental Nintendo Switch emulator with mod support. Follow the official guide [here](https://yuzu-emu.org/help/feature/game-modding/) and then move the previously built `re_chunk_00x.pak.patch_00y.pak` file in the newly created `romfs` directory.
 
 ## Using a custom `.pak` patch on Nintendo Switch
-[**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_00x.pak.patch_00y.pak` file to the directory `atmosphere\contents\<title-id>\romfs` on your SD card. The title ID for the Monster Hunter Rise Demo is `010093A01305C000`, Monster Hunter Rise is `0100B04011742000` (US) / `0100559011740000` (Asia).
+[**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere) custom firmware for Nintendo Switch supports **LayeredFS** and therefore allows you to use game mods as well. Move the previously built `re_chunk_00x.pak.patch_00y.pak` file to the directory `atmosphere\contents\<title-id>\romfs` on your SD card. The title ID for the Monster Hunter Rise Demo is `010093A01305C000`, Monster Hunter Rise is `0100B04011742000` (US) / `0100559011740000` (Asia). Change `romfs` to `exefs` if you want to use ExeFS patches.
 
 ## Other ways to use custom files
 As alluded to in the introduction, there are other ways to use custom files in Monster Hunter Rise which come with their individual drawbacks.
