@@ -12,4 +12,4 @@ For guidance on how to install RomFS mods, carefully read, understand and follow
 ### RomFS mods
 | Mod | Description | Applies to | Credit |
 | --- | ----------- | ---------- | ------ |
-| [Xbox One/PS4 controller prompts]() | Changes the controller prompts to Xbox One/PS4. | `1.0.0+` | NSA Cloud
+| [Xbox One/PS4 controller prompts](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/mods/Rise_PS4_and_Xbox_Buttons_Mod.zip) | Changes the controller prompts to Xbox One/PS4. | `1.0.0+` | NSA Cloud
