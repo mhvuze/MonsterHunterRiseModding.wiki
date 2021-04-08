@@ -13,3 +13,4 @@ For guidance on how to install RomFS mods, carefully read, understand and follow
 | Mod | Description | Applies to | Credit |
 | --- | ----------- | ---------- | ------ |
 | [Xbox One/PS4 controller prompts](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/mods/Rise_PS4_and_Xbox_Buttons_Mod.zip) | Changes the controller prompts to Xbox One/PS4. | `1.0.0+` | NSA Cloud
+| [RE Engine Logo Replacement](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/mods/Rise_RE_Engine_Clip_Replacement.zip) | Replaces the 4 second RE Engine clip with a shorter dummy video file. | `1.0.0+` | MHVuze
