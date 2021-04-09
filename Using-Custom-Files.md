@@ -16,7 +16,9 @@ To understand how to take advantage of the games loading system for `.pak` files
 5. `rom:/re_chunk_000.pak.patch_003.pak` (full v1.1.1, demo v1.0.2)
 6. `rom:/re_chunk_000.pak.patch_004.pak` (full v1.1.2)
 
-This means we should build a custom `re_chunk_000.pak.patch_001.pak` for demo/full game v1.0.0 (from now: `re_chunk_00x.pak.patch_00y.pak` for future compatibility of this tutorial) as it will take priority over any other `.pak` file. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
+Example: We use the full game v1.1.2. This means we should build a custom `re_chunk_000.pak.patch_004.pak` (or rename our existing one). It will take priority over any other `.pak` file.
+
+Said file will be called `re_chunk_00x.pak.patch_00y.pak` for future compatibility of this tutorial. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
 
 ## Building a custom `.pak` patch
 1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`)
