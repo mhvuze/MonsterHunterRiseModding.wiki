@@ -22,9 +22,9 @@ Said file will be called `re_chunk_00x.pak.patch_00y.pak` for future compatibili
 
 ## Building a custom `.pak` patch
 1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`). You can place this mod folder anywhere on your PC
-2. Open a command line in the same directory as `RisePakPatch.exe` as follows: hold down the Shift key and right click on empty space in the Explorer window, then select `Open PowerShell window here`
-3. Enter the following command in the command line: `.\RisePakPatch.exe your-mod-folder re_chunk_00x.pak.patch_00y.pak`. Then press the Enter key to execute the command
-4. Done. You should find your `re_chunk_00x.pak.patch_00y.pak` file inside the same directory as `RisePakPatch.exe`
+2. Drag and drop your mod folder on `build-pak-patch.bat` that came with the tool linked above
+3. Rename the resulting `re_chunk_00x.pak.patch_00y.pak` accordingly
+4. Done. Now proceed with moving the file to the correct location, see below depending on your use case
 
 ## Using a custom `.pak` patch with Ryujinx
 [**Ryujinx**](https://github.com/Ryujinx/Ryujinx) is an experimental Nintendo Switch emulator with mod support, making it ideal for comfortably testing and debugging your mods on PC. Follow the official guide [here](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-mods) and then move the previously built `re_chunk_00x.pak.patch_00y.pak` file in the newly created `romfs` directory.
