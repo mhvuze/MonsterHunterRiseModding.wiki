@@ -30,6 +30,10 @@ Said file will be called `re_chunk_00x.pak.patch_00y.pak` for future compatibili
 ## Using a custom `.pak` patch with Ryujinx
 [**Ryujinx**](https://github.com/Ryujinx/Ryujinx) is an experimental Nintendo Switch emulator with mod support, making it ideal for comfortably testing and debugging your mods on PC. Follow the official guide [here](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-mods) and then move the previously built `re_chunk_00x.pak.patch_00y.pak` file in the newly created `romfs` directory.
 
+Click on the thumbnail below to watch a video of the process of building a custom `.pak` file and placing it appropriately for Ryujinx.
+
+[![Video of building and installing pak file for Ryujinx](http://i3.ytimg.com/vi/P5Bcdt9CM1Q/maxresdefault.jpg)](https://youtu.be/P5Bcdt9CM1Q)
+
 ## Using a custom `.pak` patch with Yuzu
 [**Yuzu**](https://github.com/yuzu-emu/yuzu) is another experimental Nintendo Switch emulator with mod support. Follow the official guide [here](https://yuzu-emu.org/help/feature/game-modding/) and then move the previously built `re_chunk_00x.pak.patch_00y.pak` file in the newly created `romfs` directory.
 
