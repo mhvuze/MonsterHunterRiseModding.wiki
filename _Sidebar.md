@@ -11,5 +11,5 @@
 
 # Collections
 
-  * [Tool Collection (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection-(Switch))
+  * [Tool Collection](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection)
   * [Mod Collection (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Mod-Collection-(Switch))
