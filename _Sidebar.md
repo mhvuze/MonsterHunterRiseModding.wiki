@@ -9,6 +9,7 @@
 
 </details>
 
-# Miscellaneous
+# Collections
 
+  * [Tool Collection (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection-(Switch))
   * [Mod Collection (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Mod-Collection-(Switch))
