@@ -7,7 +7,7 @@ For guidance on how to install RomFS mods, carefully read, understand and follow
 | [60 FPS](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/1.1.2/60fps.rar) | Unlocks the game frame rate to 60 FPS. | `1.1.2` | theboy181 (commission: MHVuze)
 | [1x resolution](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/1.1.2/1080p.rar) | Renders the game at 1x resolution (1080p docked, 720p handheld). | `1.1.2` | theboy181 (commission: MHVuze)
 | [1440p](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/1.1.2/2K.rar) | Renders the game at 2560x1440. | `1.1.2` | theboy181
-| [2160p](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/1.1.2/2K.rar) | Renders the game at 3840x2160. Enable the 6GB DRAM hack in Ryujinx to avoid crashes. | `1.1.2` | theboy181
+| [2160p](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/1.1.2/4K.rar) | Renders the game at 3840x2160. Enable the 6GB DRAM hack in Ryujinx to avoid crashes. | `1.1.2` | theboy181
 
 ### RomFS mods
 | Mod | Description | Applies to | Credit |
