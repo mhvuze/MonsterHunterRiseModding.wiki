@@ -15,8 +15,9 @@ To understand how to take advantage of the games loading system for `.pak` files
 4. `rom:/re_chunk_000.pak.patch_002.pak` (full v1.1.1, demo v1.0.2)
 5. `rom:/re_chunk_000.pak.patch_003.pak` (full v1.1.1, demo v1.0.2)
 6. `rom:/re_chunk_000.pak.patch_004.pak` (full v1.1.2)
+7. `rom:/re_chunk_000.pak.patch_005.pak` (full v2.0.0)
 
-Example: We use the full game v1.1.2. This means we should build a custom `re_chunk_000.pak.patch_004.pak` (or rename our existing one). It will take priority over any other `.pak` file.
+Example: We use the full game v2.0.0. This means we should build a custom `re_chunk_000.pak.patch_005.pak` (or try renaming our existing one). It will take priority over any other `.pak` file.
 
 Said file will be called `re_chunk_00x.pak.patch_00y.pak` for future compatibility of this tutorial. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
 
