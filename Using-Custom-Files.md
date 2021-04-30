@@ -23,7 +23,7 @@ Said file will be called `re_chunk_00x.pak.patch_00y.pak` for future compatibili
 
 ## Building a custom `.pak` patch
 1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`). You can place this mod folder anywhere on your PC
-2. Unpack the zip file you downloaded above next to your mod folder
+2. Unpack the zip file for Rise Pak Patch you downloaded [above](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files#requirements) next to your mod folder
 3. Drag and drop your mod folder on `build-pak-patch.bat`
 4. Rename the resulting `re_chunk_00x.pak.patch_00y.pak` accordingly
 5. Done. Now proceed with moving the file to the correct location, see below depending on your use case
