@@ -22,11 +22,12 @@ Example: We use the full game v2.0.0. This means we should build a custom `re_ch
 Said file will be called `re_chunk_00x.pak.patch_00y.pak` for future compatibility of this tutorial. Please note that this load order and the amount of containers being loaded might change depending on Capcom's update policy.
 
 ## Building a custom `.pak` patch
-1. Create a mod folder that contains your modified files. Pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\your-mod-folder\natives\NSW\systems\gui\SystemDialog.gui.400022`). You can place this mod folder anywhere on your PC
-2. Unpack the zip file for Rise Pak Patch you downloaded [above](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files#requirements) next to your mod folder
-3. Drag and drop your mod folder on `build-pak-patch.bat`
-4. Rename the resulting `re_chunk_00x.pak.patch_00y.pak` accordingly
-5. Done. Now proceed with moving the file to the correct location, see below depending on your use case
+1. Create a mod folder that contains your modified files. We will name it "examplefolder". You can place this mod folder anywhere on your PC
+2. If you are downloading mods by somebody else, make sure to just drag and drop the folder "natives" of said mod into "examplefolder". If you are creating own mods, pay attention to use the matching relative file path for each file based on where you found it in the extracted folder (e.g. `C:\...\examplefolder\natives\NSW\systems\gui\SystemDialog.gui.400022`)
+3. Unpack the zip file for Rise Pak Patch you downloaded [above](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files#requirements) next to your mod folder "examplefolder"
+5. Drag and drop your mod folder "examplefolder" on `build-pak-patch.bat`
+6. Rename the resulting `re_chunk_00x.pak.patch_00y.pak` accordingly, see load order above
+7. Done. Now proceed with moving the file to the correct location, see below depending on your use case
 
 ## Using a custom `.pak` patch with Ryujinx
 [**Ryujinx**](https://github.com/Ryujinx/Ryujinx) is an experimental Nintendo Switch emulator with mod support, making it ideal for comfortably testing and debugging your mods on PC. Follow the official guide [here](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-mods) and then move the previously built `re_chunk_00x.pak.patch_00y.pak` file in the newly created `romfs` directory.
