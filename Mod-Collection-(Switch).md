@@ -9,7 +9,9 @@ For guidance on how to **install ExeFS patches**, check here for [Ryujinx](https
 | [2160p](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/1.1.2/4K.rar) | Renders the game at 3840x2160. Enable the 6GB DRAM hack in Ryujinx in `Options → Settings → System → Hacks` to avoid crashes. | `1.1.2` | theboy181
 
 ### RomFS mods
-For guidance on how to **install RomFS mods**, carefully read, understand and follow the instructions [here](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files). 
+For guidance on how to **install RomFS mods**, carefully read, understand and follow the instructions [here](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files).
+
+**Note:** These mods might cause your game not to load, crash, or otherwise behave erroneous after a game update. Always keep a backup of your save data and remove the mods before updating.
 
 | Mod | Description | Applies to | Credit |
 | --- | ----------- | ---------- | ------ |
