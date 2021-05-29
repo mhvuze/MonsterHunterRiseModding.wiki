@@ -9,6 +9,9 @@ For guidance on how to **install ExeFS patches**, check here for [Ryujinx](https
 | [2160p](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/2.0.0/4K.rar) | Renders the game at 3840x2160. Enable the 6GB DRAM hack in Ryujinx in `Options → Settings → System → Hacks` to avoid crashes. | `2.0.0` | theboy181
 | [21:9 AR](https://github.com/theboy181/switch-ptchtxt-mods/raw/main/MONSTER%20HUNTER%20RISE/%5B0100B04011742000%5D/2.0.0/21-9.rar) | Changes aspect ratio to 21:9. | `2.0.0` | theboy181 (commission: nihil)
 
+#### Known issues
+* [2160p] For some reason, the game crashed in the cutscene after the Apex Arzuros Rampage urgent quest on my system. I reproduced the issue 4 times, so be sure to disable the mod for that quest. Tested on game version 2.0.0.
+
 ### RomFS mods
 For guidance on how to **install RomFS mods**, carefully read, understand and follow the instructions [here](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files).
 
