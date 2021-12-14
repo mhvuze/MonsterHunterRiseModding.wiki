@@ -9,6 +9,14 @@
 
 </details>
 
+# IDs:
+<details>
+  <summary>File & In Game IDs</summary>
+
+  * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
+
+</details>
+
 # Collections
 
   * [Tool Collection](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection)
