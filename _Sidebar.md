@@ -13,6 +13,7 @@
 <details>
   <summary>File & In Game IDs</summary>
 
+  * [Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Item-IDs)
   * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
 
 </details>
