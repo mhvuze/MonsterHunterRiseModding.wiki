@@ -1,18 +1,14 @@
 # Item IDs
-AllItemMixFlag: `80000000`
-
-MainCategoryStartBit: `26`
-
-SubCategoryStartBit: `20`
-
-SubCategoryStartBitMask: `000FFFFF`
+snow.data.ContentsIdSystem:
+- AllItemMixFlag: `80000000`
+- MainCategoryStartBit: `26`
+- SubCategoryStartBit: `20`
+- SubCategoryStartBitMask: `000FFFFF`
 
 snow.data.ContentsIdSystem.MainCategoryType:
-
 - `04000000` Item
 
 snow.data.ContentsIdSystem.SubCategoryType:
-
 - `04000000` I_Unclassified
 - `04100000` I_Normal
 - `04200000` I_EnviromentCreature
