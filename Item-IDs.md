@@ -1,18 +1,18 @@
 # Item IDs
 snow.data.ContentsIdSystem:
-- AllItemMixFlag: `80000000`
+- AllItemMixFlag: `0x80000000`
 - MainCategoryStartBit: `26`
 - SubCategoryStartBit: `20`
-- SubCategoryStartBitMask: `000FFFFF`
+- SubCategoryStartBitMask: `0x000FFFFF`
 
 snow.data.ContentsIdSystem.MainCategoryType:
-- `04000000` Item
+- `0x04000000` Item
 
 snow.data.ContentsIdSystem.SubCategoryType:
-- `04000000` I_Unclassified
-- `04100000` I_Normal
-- `04200000` I_EnviromentCreature
-- `04300000` I_Max
+- `0x04000000` I_Unclassified
+- `0x04100000` I_Normal
+- `0x04200000` I_EnviromentCreature
+- `0x04300000` I_Max
 
 | raw ID | Hex ID | SubCategory<br>Mask ID | Inner Enum Name | Name | Item type | Item Group |
 | --- | --- | --- | --- | --- | --- | --- |
