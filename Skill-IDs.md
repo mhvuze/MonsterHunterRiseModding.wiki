@@ -650,3 +650,105 @@
 | 511 | HyakuryuSkill_510 |  |
 | 512 | HyakuryuSkill_511 |  |
 | 260 | Max |  |
+
+# Canteen Skill IDs
+| Canteen<br>Skill ID | Inner Enum Name | Name |
+| --- | --- | --- |
+| 0 | Pl_KitchenSkill_None | <COLOR FF0000>#Rejected#</COLOR> KitchenSkill_None_Name |
+| 1 | Pl_KitchenSkill_000 | Dango Polisher |
+| 2 | Pl_KitchenSkill_001 | Dango Rider |
+| 3 | Pl_KitchenSkill_002 | Dango Adrenaline |
+| 4 | Pl_KitchenSkill_003 | Dango Carver (Lo) |
+| 5 | Pl_KitchenSkill_004 | Dango Carver (Hi) |
+| 6 | Pl_KitchenSkill_005 | Dango Medic (Lo) |
+| 7 | Pl_KitchenSkill_006 | Dango Medic (Hi) |
+| 8 | Pl_KitchenSkill_007 | Dango Fighter |
+| 9 | Pl_KitchenSkill_008 | Dango Pyro |
+| 10 | Pl_KitchenSkill_009 | Dango Specialist |
+| 11 | Pl_KitchenSkill_010 | Dango Defender (Lo) |
+| 12 | Pl_KitchenSkill_011 | Dango Defender (Hi) |
+| 13 | Pl_KitchenSkill_012 | Dango Harvester |
+| 14 | Pl_KitchenSkill_013 | Dango Marksman |
+| 15 | Pl_KitchenSkill_014 | Dango Fortune Caller |
+| 16 | Pl_KitchenSkill_015 | Dango Miracle Worker |
+| 17 | Pl_KitchenSkill_016 | Dango Deflector |
+| 18 | Pl_KitchenSkill_017 | Dango Weakener |
+| 19 | Pl_KitchenSkill_018 | Dango Calculator |
+| 20 | Pl_KitchenSkill_019 | Dango Temper |
+| 21 | Pl_KitchenSkill_020 | Dango Wall Runner |
+| 22 | Pl_KitchenSkill_021 | Dango Slugger |
+| 23 | Pl_KitchenSkill_022 | Dango Money Maker |
+| 24 | Pl_KitchenSkill_023 | Dango Bombardier |
+| 25 | Pl_KitchenSkill_024 | Dango Moxie |
+| 26 | Pl_KitchenSkill_025 | Dango Immunizer |
+| 27 | Pl_KitchenSkill_026 | Dango Trainer |
+| 28 | Pl_KitchenSkill_027 | Dango Booster |
+| 29 | Pl_KitchenSkill_028 | Dango Feet |
+| 30 | Pl_KitchenSkill_029 | Dango Bulker |
+| 31 | Pl_KitchenSkill_030 | Dango Insurance |
+| 32 | Pl_KitchenSkill_031 | Dango Reviver |
+| 33 | Pl_KitchenSkill_032 | Dango Summoner |
+| 34 | Pl_KitchenSkill_033 | Dango Hurler |
+| 35 | Pl_KitchenSkill_034 | Dango Fire Res (Lo) |
+| 36 | Pl_KitchenSkill_035 | Dango Fire Res (Hi) |
+| 37 | Pl_KitchenSkill_036 | Dango Water Res (Lo) |
+| 38 | Pl_KitchenSkill_037 | Dango Water Res (Hi) |
+| 39 | Pl_KitchenSkill_038 | Dango Thunder Res (Lo) |
+| 40 | Pl_KitchenSkill_039 | Dango Thunder Res (Hi) |
+| 41 | Pl_KitchenSkill_040 | Dango Ice Res (Lo) |
+| 42 | Pl_KitchenSkill_041 | Dango Ice Res (Hi) |
+| 43 | Pl_KitchenSkill_042 | Dango Dragon Res (Lo) |
+| 44 | Pl_KitchenSkill_043 | Dango Dragon Res (Hi) |
+| 45 | Pl_KitchenSkill_044 | Dango Gatherer |
+| 46 | Pl_KitchenSkill_045 | Dango Glutton |
+| 47 | Pl_KitchenSkill_046 | Dango Bird Caller |
+| 48 | Pl_KitchenSkill_047 |  |
+| 49 | Pl_KitchenSkill_048 |  |
+| 50 | Pl_KitchenSkill_049 |  |
+| 51 | Pl_KitchenSkill_050 |  |
+| 52 | Pl_KitchenSkill_051 |  |
+| 53 | Pl_KitchenSkill_052 |  |
+| 54 | Pl_KitchenSkill_053 |  |
+| 55 | Pl_KitchenSkill_054 |  |
+| 56 | Pl_KitchenSkill_055 |  |
+| 57 | Pl_KitchenSkill_056 |  |
+| 58 | Pl_KitchenSkill_057 |  |
+| 59 | Pl_KitchenSkill_058 |  |
+| 60 | Pl_KitchenSkill_059 |  |
+| 61 | Pl_KitchenSkill_060 |  |
+| 62 | Pl_KitchenSkill_061 |  |
+| 63 | Pl_KitchenSkill_062 |  |
+| 64 | Pl_KitchenSkill_063 |  |
+| 48 | Max |  |
+
+# Hunting Horn Melody Effect IDs
+| Melody Effect ID | Inner Enum Name | Name |
+| --- | --- | --- |
+| 0 | Concert_000 | Self-improvement |
+| 1 | Concert_001 | Attack Up |
+| 2 | Concert_002 | Defense Up |
+| 3 | Concert_003 | Affinity Up |
+| 4 | Concert_004 | Elemental Attack Boost |
+| 5 | Concert_005 | Attack and Defense Up |
+| 6 | Concert_006 | Attack and Affinity Up |
+| 7 | Concert_007 | Knockbacks Negated |
+| 8 | Concert_008 | Earplugs (S) |
+| 9 | Concert_009 | Earplugs (L) |
+| 10 | Concert_010 | Tremors Negated |
+| 11 | Concert_011 | Wind Pressure Negated |
+| 12 | Concert_012 | Stun Negated |
+| 13 | Concert_013 | Blight Negated |
+| 14 | Concert_014 | Divine Protection |
+| 15 | Concert_015 | Health Recovery (S) |
+| 16 | Concert_016 | Health Recovery (L) |
+| 17 | Concert_017 | Health Recovery (S) + Antidote |
+| 18 | Concert_018 | Health Regeneration |
+| 19 | Concert_019 | Stamina Use Reduced |
+| 20 | Concert_020 | Stamina Recovery Up |
+| 21 | Concert_021 | Sharpness Loss Reduced |
+| 22 | Concert_022 | Environment Damage Negated |
+| 23 | Concert_023 | Sonic Wave |
+| 24 | Concert_024 | Sonic Barrier |
+| 25 | Concert_025 | Infernal Melody |
+| 26 | Concert_Max |  |
+| 26 | Concert_Invalid |  |
