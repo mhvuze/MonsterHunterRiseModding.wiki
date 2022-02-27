@@ -1,6 +1,6 @@
 # Weapon Effects
 ## Charge Blade
-Contributed by Yian Konchu#3380.
+Contributed by Yian Konchu#3380 (MrNiggles).
 |EFX Path|EFX Description       |
 |--------|----------------------|
 |efd_0004_c-axe_00_0000.efx|??? Same as Switch Axe|
@@ -24,7 +24,7 @@ Contributed by Yian Konchu#3380.
 |efd_0004_c-axe_50_0100.efx|shield glow           |
 
 ## Switch Axe
-Contributed by NSACloud2#5771 and Yian Konchu#3380.
+Contributed by NSACloud2#5771 and Yian Konchu#3380 (MrNiggles).
 |EFX Path|EFX Description       |
 |--------|----------------------|
 |efd_0004_s-axe_00_0000.efx|??? EFX looks like ribbon efx, but can't find where it's used|
@@ -44,7 +44,7 @@ Contributed by NSACloud2#5771 and Yian Konchu#3380.
 |efd_0004_s-axe_50_0000.efx|Heavy Slam Sparks (does not apply to invincible gambit slam or forward overhead slash)|
 
 ## Shared Effects
-Contributed by Yian Konchu#3380.
+Contributed by Yian Konchu#3380 (MrNiggles).
 |EFX Path|EFX Description       |
 |--------|----------------------|
 |efd_0004_cm_05_0000.efx|charged glow for every weapon. GS, CB double slash, SnS (charged slash, not perfect rush), bow/HBG charged shots, lance charge swipes, etc|
