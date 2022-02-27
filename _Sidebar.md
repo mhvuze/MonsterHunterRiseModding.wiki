@@ -1,29 +1,35 @@
 # [Home](https://github.com/mhvuze/MonsterHunterRiseModding/wiki)
 
-# General Tutorials
-<details>
-  <summary>General Tutorials (Switch)</summary>
-
-  * [Extracting Game Files](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files)
-  * [Using Custom Files](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files)
-
-</details>
+# Getting Started
+   * [Tool Collection](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection)
 
 # IDs:
 <details>
   <summary>File & In Game IDs</summary>
 
   * [Armor IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Armor-IDs)
+  * [EFX IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/EFX-IDs)
+  * [Endemic Life IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Endemic-Life-IDs)
   * [Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Item-IDs)
   * [Monster IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-IDs)
+  * [MotList IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/MotList-IDs)
   * [Palamute Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Palamute-Equipment-IDs)
+  * [Set Model IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Set-Model-IDs)
   * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
   * [Stage IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Stage-IDs)
   * [Weapon IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Weapon-IDs)
 
 </details>
 
-# Collections
+# Quest Editing
+<details>
+  <summary>Quest Editing Tutorials</summary>
 
-  * [Tool Collection](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection)
+  * [Standard Quest Reward Structure](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Standard-Quest-Reward-Structure)
+
+</details>
+
+# Switch Modding
+  * [Extracting Game Files (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files)
+  * [Using Custom Files (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files)
   * [Mod Collection (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Mod-Collection-(Switch))
