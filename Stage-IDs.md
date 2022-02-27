@@ -1,7 +1,7 @@
 ### Village
 **natives\STM\stage\v01**
 
-Contributed by Yian Konchu#3380
+Contributed by Yian Konchu#3380 (MrNiggles)
 |ID |Stage Name            |
 |---|----------------------|
 |a00|Steelworks            |
