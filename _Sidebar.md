@@ -16,6 +16,7 @@
   * [Armor IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Armor-IDs)
   * [Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Item-IDs)
   * [Monster IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-IDs)
+  * [Palamute Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Palamute-Equipment-IDs)
   * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
   * [Weapon IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Weapon-IDs)
 
