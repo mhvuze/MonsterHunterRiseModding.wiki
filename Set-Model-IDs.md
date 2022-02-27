@@ -1,4 +1,4 @@
-Contributed by Yian Konchu#3380.
+Contributed by Yian Konchu#3380 (MrNiggles).
 
 **natives\STM\stage\v01\setmodel**
 |ID |Set Model Description        |
