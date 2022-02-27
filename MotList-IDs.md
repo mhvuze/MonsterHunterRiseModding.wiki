@@ -189,7 +189,7 @@ Contributed by ampo#7188
 |611       | Sharping             |
 
 ## Switch Axe
-Contributed by Yian Konchu#3380.
+Contributed by Yian Konchu#3380 (MrNiggles).
 |MotList ID|Action Description    |
 |----------|----------------------|
 |[0] 001_Loop|axe idle (loop)       |
