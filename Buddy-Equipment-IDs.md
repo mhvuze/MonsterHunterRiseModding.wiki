@@ -1,22 +1,22 @@
 Contributed by Dytser#1197
-
+## Palico Equipment IDs
 |ID |Equipment Name        |
 |---|----------------------|
-|3  |Kulu Ya Ku            |
-|4  |Pukei Pukei           |
-|5  |Barroth               |
-|6  |Jouratodus            |
-|7  |Tobi Kadachi          |
-|8  |Anjanath              |
-|9  |Rathian               |
-|16 |Rathalos              |
-|17 |Diablos               |
-|22 |Teostra               |
-|23 |Kushala               |
-|26 |Bazel                 |
-|27 |Death Stench          |
-|28 |Bone                  |
-|29 |Alloy                 |
+|003|Kulu Ya Ku            |
+|004|Pukei Pukei           |
+|005|Barroth               |
+|006|Jouratodus            |
+|007|Tobi Kadachi          |
+|008|Anjanath              |
+|009|Rathian               |
+|016|Rathalos              |
+|017|Diablos               |
+|022|Teostra               |
+|023|Kushala               |
+|026|Bazel                 |
+|027|Death Stench          |
+|028|Bone                  |
+|029|Alloy                 |
 |101|Izuchi                |
 |102|Aknosom               |
 |103|Tetra                 |
