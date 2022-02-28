@@ -8,12 +8,12 @@
   <summary>File & In Game IDs</summary>
 
   * [Armor IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Armor-IDs)
+  * [Buddy Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Buddy-Equipment-IDs)
   * [EFX IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/EFX-IDs)
   * [Endemic Life IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Endemic-Life-IDs)
   * [Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Item-IDs)
   * [Monster IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-IDs)
   * [MotList IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/MotList-IDs)
-  * [Buddy Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Buddy-Equipment-IDs)
   * [Set Model IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Set-Model-IDs)
   * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
   * [Stage IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Stage-IDs)
