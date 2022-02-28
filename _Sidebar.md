@@ -13,7 +13,7 @@
   * [Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Item-IDs)
   * [Monster IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-IDs)
   * [MotList IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/MotList-IDs)
-  * [Palamute Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Palamute-Equipment-IDs)
+  * [Buddy Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Buddy-Equipment-IDs)
   * [Set Model IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Set-Model-IDs)
   * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
   * [Stage IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Stage-IDs)
