@@ -1,5 +1,209 @@
 Contributed by Dytser#1197
 
+## Palico Weapon IDs
+| Weapon ID | Weapon Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1C100000 | F Kamura Bokken | 0 | OtWeapon_Airou_000 | 50 | ota137 | 0 | Felyne Kamura | 0 |
+| 1C100001 | F Bone Wedge | 1 | OtWeapon_Airou_001 | 54 | ota141 | 1 | Felyne Acorn | 1 |
+| 1C100002 | F Paw Punch | 2 | OtWeapon_Airou_002 | 55 | ota142 | 2 | Felyne Paws | 2 |
+| 1C100003 | F Bone Hammer | 3 | OtWeapon_Airou_003 | 13 | ota028 | 3 | Felyne Bone | 3 |
+| 1C100004 | F Iron Sword | 4 | OtWeapon_Airou_004 | 14 | ota029 | 4 | Felyne Alloy | 4 |
+| 1C100005 | F Grilled Hammer | 5 | OtWeapon_Airou_005 | 43 | ota130 | 5 | Felyne Gargwa | 5 |
+| 1C100006 | F Alta Net | 6 | OtWeapon_Airou_006 | 45 | ota132 | 6 | Felyne Altaroth | 6 |
+| 1C100007 | F Bnaha Dagger | 7 | OtWeapon_Airou_007 | 46 | ota133 | 7 | Felyne Bnahabra | 7 |
+| 1C100008 | F Fish Stick | 8 | OtWeapon_Airou_008 | 47 | ota134 | 8 | Felyne Popo | 8 |
+| 1C100009 | F Arzuros Mace | 9 | OtWeapon_Airou_009 | 26 | ota112 | 9 | Felyne Arzuros | 9 |
+| 1C10000A | F Baggi Cudgel | 10 | OtWeapon_Airou_010 | 27 | ota113 | 10 | Felyne Baggi | 10 |
+| 1C10000B | F Lagombi Staff | 11 | OtWeapon_Airou_011 | 28 | ota114 | 11 | Felyne Lagombi | 11 |
+| 1C10000C | F Izuchi Sickle | 12 | OtWeapon_Airou_012 | 15 | ota101 | 12 | Felyne Izuchi | 12 |
+| 1C10000D | F Shroom Rod | 13 | OtWeapon_Airou_013 | 57 | ota144 | 13 | Felyne Chaos | 13 |
+| 1C10000E | F Edel Rod | 14 | OtWeapon_Airou_014 | 58 | ota145 | 14 | Felyne Edel | 14 |
+| 1C10000F | F Slagtoth Leaf | 15 | OtWeapon_Airou_015 | 42 | ota129 | 15 | Felyne Slagtoth | 15 |
+| 1C100010 | F Jaggi Knife | 16 | OtWeapon_Airou_016 | 44 | ota131 | 16 | Felyne Jaggi | 16 |
+| 1C100011 | F Rheno Hammer | 17 | OtWeapon_Airou_017 | 48 | ota135 | 17 | Felyne Rhenoplos | 17 |
+| 1C100012 | F Tetra Water Shot | 18 | OtWeapon_Airou_018 | 17 | ota103 | 18 | Felyne Tetra | 18 |
+| 1C100013 | F Khezu Whaccine | 19 | OtWeapon_Airou_019 | 31 | ota117 | 19 | Felyne Khezu | 19 |
+| 1C100014 | F Kulu Lute | 20 | OtWeapon_Airou_020 | 0 | ota003 | 20 | Felyne Kulu | 20 |
+| 1C100015 | F Barroth Mace | 21 | OtWeapon_Airou_021 | 2 | ota005 | 21 | Felyne Barroth | 21 |
+| 1C100016 | F Wroggi Guitar | 22 | OtWeapon_Airou_022 | 29 | ota115 | 22 | Felyne Wroggi | 22 |
+| 1C100017 | F Ludroth Paw | 23 | OtWeapon_Airou_023 | 30 | ota116 | 23 | Felyne Ludroth | 23 |
+| 1C100018 | F Aknosom Rapier | 24 | OtWeapon_Airou_024 | 16 | ota102 | 24 | Felyne Aknosom | 24 |
+| 1C100019 | F D. Stench Scythe | 25 | OtWeapon_Airou_025 | 12 | ota027 | 25 | Felyne D. Stench | 25 |
+| 1C10001A | F Mosgharl Broom | 26 | OtWeapon_Airou_026 | 56 | ota143 | 26 | Felyne Mosgharl | 26 |
+| 1C10001B | F Somnacanth Rod | 27 | OtWeapon_Airou_027 | 19 | ota105 | 27 | Felyne Somna | 27 |
+| 1C10001C | F Barioth Knife | 28 | OtWeapon_Airou_028 | 34 | ota120 | 28 | Felyne Barioth | 28 |
+| 1C10001D | F Rathian Rapier | 29 | OtWeapon_Airou_029 | 6 | ota009 | 29 | Felyne Rathian | 29 |
+| 1C10001E | F Pukei Bow | 30 | OtWeapon_Airou_030 | 1 | ota004 | 30 | Felyne Pukei | 30 |
+| 1C10001F | F Kadachi Fork | 31 | OtWeapon_Airou_031 | 4 | ota007 | 31 | Felyne Kadachi | 31 |
+| 1C100020 | F Volvi Lantern | 32 | OtWeapon_Airou_032 | 32 | ota118 | 32 | Felyne Volvidon | 32 |
+| 1C100021 | F Basarios Axe | 33 | OtWeapon_Airou_033 | 33 | ota119 | 33 | Felyne Basarios | 33 |
+| 1C100022 | F Bishaten Fan | 34 | OtWeapon_Airou_034 | 18 | ota104 | 34 | Felyne Bishaten | 34 |
+| 1C100023 | F Jelly Shade | 35 | OtWeapon_Airou_035 | 51 | ota138 | 35 | Felyne Jelly | 35 |
+| 1C100024 | F Narga Shuriken | 36 | OtWeapon_Airou_036 | 35 | ota121 | 36 | Felyne Nargacuga | 36 |
+| 1C100025 | F Mewsurper's Peal | 37 | OtWeapon_Airou_037 | 37 | ota123 | 37 | Felyne Zinogre | 37 |
+| 1C100026 | F Anja Bonehammer | 38 | OtWeapon_Airou_038 | 5 | ota008 | 38 | Felyne Anjanath | 38 |
+| 1C100027 | F Mizutsune Parasol | 39 | OtWeapon_Airou_039 | 36 | ota122 | 39 | Felyne Mizutsune | 39 |
+| 1C100028 | F Rathalos Blade | 40 | OtWeapon_Airou_040 | 7 | ota016 | 40 | Felyne Rathalos | 40 |
+| 1C100029 | F Sinister Spear | 41 | OtWeapon_Airou_041 | 20 | ota106 | 41 | Felyne Sinister | 41 |
+| 1C10002A | F Mystic Bell | 42 | OtWeapon_Airou_042 | 52 | ota139 | 42 | Felyne Mystic | 42 |
+| 1C10002B | F Goss Hammer | 43 | OtWeapon_Airou_043 | 21 | ota107 | 43 | Felyne Goss Harag | 43 |
+| 1C10002C | F Diablos Hammer | 44 | OtWeapon_Airou_044 | 8 | ota017 | 44 | Felyne Diablos | 44 |
+| 1C10002D | F Tigrex Whammer | 45 | OtWeapon_Airou_045 | 38 | ota124 | 45 | Felyne Tigrex | 45 |
+| 1C10002E | F Almudron Mech | 46 | OtWeapon_Airou_046 | 22 | ota108 | 46 | Felyne Almudron | 46 |
+| 1C100030 | F Rampage Bokken | 48 | OtWeapon_Airou_048 | 61 | ota148 | 48 | Felyne Rampage | 47 |
+| 1C100031 | F Kamura Bokken S | 49 | OtWeapon_Airou_049 | 50 | ota137 | 49 | Felyne Kamura S | 48 |
+| 1C100032 | F Bone Wedge S | 50 | OtWeapon_Airou_050 | 54 | ota141 | 50 | Felyne Acorn S | 49 |
+| 1C100033 | F Paw Punch S | 51 | OtWeapon_Airou_051 | 55 | ota142 | 51 | Felyne Paws S | 50 |
+| 1C100034 | F Bone Hammer S | 52 | OtWeapon_Airou_052 | 13 | ota028 | 52 | Felyne Bone S | 51 |
+| 1C100035 | F Carbalite Sword | 53 | OtWeapon_Airou_053 | 14 | ota029 | 53 | Felyne Alloy S | 52 |
+| 1C100036 | F Fingerlicker | 54 | OtWeapon_Airou_054 | 43 | ota130 | 54 | Felyne Gargwa S | 53 |
+| 1C100037 | F Alta Net S | 55 | OtWeapon_Airou_055 | 45 | ota132 | 55 | Felyne Altaroth S | 54 |
+| 1C100038 | F Bnaha Dagger S | 56 | OtWeapon_Airou_056 | 46 | ota133 | 56 | Felyne Bnahabra S | 55 |
+| 1C100039 | F Fish Stick S | 57 | OtWeapon_Airou_057 | 47 | ota134 | 57 | Felyne Popo S | 56 |
+| 1C10003A | F Izuchi Sickle S | 58 | OtWeapon_Airou_058 | 15 | ota101 | 58 | Felyne Izuchi S | 57 |
+| 1C10003B | F Arzuros Mace S | 59 | OtWeapon_Airou_059 | 26 | ota112 | 59 | Felyne Arzuros S | 58 |
+| 1C10003C | F Baggi Cudgel S | 60 | OtWeapon_Airou_060 | 27 | ota113 | 60 | Felyne Baggi S | 59 |
+| 1C10003D | F Lagombi Staff S | 61 | OtWeapon_Airou_061 | 28 | ota114 | 61 | Felyne Lagombi S | 60 |
+| 1C10003E | F Aknosom Rapier S | 62 | OtWeapon_Airou_062 | 16 | ota102 | 62 | Felyne Aknosom S | 61 |
+| 1C10003F | F Kulu Lute S | 63 | OtWeapon_Airou_063 | 0 | ota003 | 63 | Felyne Kulu S | 62 |
+| 1C100040 | F Tetra Water Shot S | 64 | OtWeapon_Airou_064 | 17 | ota103 | 64 | Felyne Tetra S | 63 |
+| 1C100041 | F Wroggi Guitar S | 65 | OtWeapon_Airou_065 | 29 | ota115 | 65 | Felyne Wroggi S | 64 |
+| 1C100042 | F Khezu Whaccine S | 66 | OtWeapon_Airou_066 | 31 | ota117 | 66 | Felyne Khezu S | 65 |
+| 1C100043 | F Mighty Shroom Rod | 67 | OtWeapon_Airou_067 | 57 | ota144 | 67 | Felyne Chaos S | 66 |
+| 1C100044 | F Edel Rod S | 68 | OtWeapon_Airou_068 | 58 | ota145 | 68 | Felyne Edel S | 67 |
+| 1C100045 | F Slagtoth Leaf S | 69 | OtWeapon_Airou_069 | 42 | ota129 | 69 | Felyne Slagtoth S | 68 |
+| 1C100046 | F Jaggi Knife S | 70 | OtWeapon_Airou_070 | 44 | ota131 | 70 | Felyne Jaggi S | 69 |
+| 1C100047 | F Rheno Hammer S | 71 | OtWeapon_Airou_071 | 48 | ota135 | 71 | Felyne Rhenoplos S | 70 |
+| 1C100048 | F Ludroth Paw S | 72 | OtWeapon_Airou_072 | 30 | ota116 | 72 | Felyne Ludroth S | 71 |
+| 1C100049 | F Barroth Mace S | 73 | OtWeapon_Airou_073 | 2 | ota005 | 73 | Felyne Barroth S | 72 |
+| 1C10004A | F Volvi Lantern S | 74 | OtWeapon_Airou_074 | 32 | ota118 | 74 | Felyne Volvidon S | 73 |
+| 1C10004B | F Bishaten Fan S | 75 | OtWeapon_Airou_075 | 18 | ota104 | 75 | Felyne Bishaten S | 74 |
+| 1C10004C | F Pukei Bow S | 76 | OtWeapon_Airou_076 | 1 | ota004 | 76 | Felyne Pukei S | 75 |
+| 1C10004D | F Basarios Axe S | 77 | OtWeapon_Airou_077 | 33 | ota119 | 77 | Felyne Basarios S | 76 |
+| 1C10004E | F Queen Rapier | 78 | OtWeapon_Airou_078 | 6 | ota009 | 78 | Felyne Rathian S | 77 |
+| 1C10004F | F Jyura Sword | 79 | OtWeapon_Airou_079 | 3 | ota006 | 79 | Felyne Jyuratodus | 78 |
+| 1C100050 | F D. Stench Scythe S | 80 | OtWeapon_Airou_080 | 12 | ota027 | 80 | Felyne D. Stench S | 79 |
+| 1C100051 | F Mosgharl Broom S | 81 | OtWeapon_Airou_081 | 56 | ota143 | 81 | Felyne Mosgharl S | 80 |
+| 1C100052 | F Ibushi War Fan | 82 | OtWeapon_Airou_082 | 24 | ota110 | 82 | Felyne Ibushi | 81 |
+| 1C100053 | F Mewsurper's Roar | 83 | OtWeapon_Airou_083 | 37 | ota123 | 83 | Felyne Zinogre S | 82 |
+| 1C100054 | F Somnacanth Rod S | 84 | OtWeapon_Airou_084 | 19 | ota105 | 84 | Felyne Somna S | 83 |
+| 1C100055 | F Barioth Knife S | 85 | OtWeapon_Airou_085 | 34 | ota120 | 85 | Felyne Barioth S | 84 |
+| 1C100056 | F Kadachi Fork S | 86 | OtWeapon_Airou_086 | 4 | ota007 | 86 | Felyne Kadachi S | 85 |
+| 1C100057 | F Anja Bonehammer S | 87 | OtWeapon_Airou_087 | 5 | ota008 | 87 | Felyne Anjanath S | 86 |
+| 1C100058 | F Narga Shuriken S | 88 | OtWeapon_Airou_088 | 35 | ota121 | 88 | Felyne Nargacuga S | 87 |
+| 1C100059 | F Blazing Blade | 89 | OtWeapon_Airou_089 | 7 | ota016 | 89 | Felyne Rathalos S | 88 |
+| 1C10005A | F Crimson Parasol | 90 | OtWeapon_Airou_090 | 36 | ota122 | 90 | Felyne Mizutsune S | 89 |
+| 1C10005B | F Jelly Shade S | 91 | OtWeapon_Airou_091 | 51 | ota138 | 91 | Felyne Jelly S | 90 |
+| 1C10005C | Cat-aclysm Knell | 92 | OtWeapon_Airou_092 | 52 | ota139 | 92 | Felyne Cat-aclysm | 91 |
+| 1C10005D | F Goss Hammer S | 93 | OtWeapon_Airou_093 | 21 | ota107 | 93 | Felyne Goss S | 92 |
+| 1C10005E | F Tigerlily | 94 | OtWeapon_Airou_094 | 20 | ota106 | 94 | Felyne Sinister S | 93 |
+| 1C10005F | F Almudron Branch S | 95 | OtWeapon_Airou_095 | 22 | ota108 | 95 | Felyne Almudron S | 94 |
+| 1C100060 | F Diablos Hammer S | 96 | OtWeapon_Airou_096 | 8 | ota017 | 96 | Felyne Diablos S | 95 |
+| 1C100061 | F Tigrex Whammer S | 97 | OtWeapon_Airou_097 | 38 | ota124 | 97 | Felyne Tigrex S | 96 |
+| 1C100062 | F Golden Gadget | 98 | OtWeapon_Airou_098 | 39 | ota125 | 98 | Felyne Puppeteer | 97 |
+| 1C100063 | F Rakna Tome | 99 | OtWeapon_Airou_099 | 23 | ota109 | 99 | Felyne Rakna | 98 |
+| 1C100064 | F Narwa Drum | 100 | OtWeapon_Airou_100 | 25 | ota111 | 100 | Felyne Narwa | 99 |
+| 1C100065 | F Bazelgeuse Mace | 101 | OtWeapon_Airou_101 | 11 | ota026 | 101 | Felyne Bazelgeuse | 100 |
+| 1C100066 | F Genie Breath | 102 | OtWeapon_Airou_102 | 40 | ota127 | 102 | Felyne Genie | 101 |
+| 1C100067 | F Kushala Wand | 103 | OtWeapon_Airou_103 | 10 | ota023 | 103 | Felyne Kushala | 102 |
+| 1C100068 | F Kaiser Mace | 104 | OtWeapon_Airou_104 | 9 | ota022 | 104 | Felyne Kaiser | 103 |
+| 1C100069 | F Reddnaught Sword | 105 | OtWeapon_Airou_105 | 41 | ota128 | 105 | Felyne Valstrax | 104 |
+| 1C10006B | F Rampage Bokken S | 107 | OtWeapon_Airou_107 | 61 | ota148 | 107 | Felyne Rampage S | 105 |
+| 1C100077 | F Azure Era Fan | 119 | OtWeapon_Airou_119 | 73 | ota160 | 119 | Azure Era | 106 |
+
+## Palamute Weapon IDs
+| Weapon ID | Weapon Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1C200000 | C Kamura Blade | 0 | OtWeapon_Dog_000 | 65576 | otd042 | 65536 | Canyne Kamura | 0 |
+| 1C200001 | C Bone Hammer | 1 | OtWeapon_Dog_001 | 65580 | otd046 | 65537 | Canyne Bone | 1 |
+| 1C200002 | C Alloy Sword | 2 | OtWeapon_Dog_002 | 65581 | otd047 | 65538 | Canyne Alloy | 2 |
+| 1C200003 | C Arzuros Rifle | 3 | OtWeapon_Dog_003 | 65547 | otd012 | 65539 | Canyne Arzuros | 3 |
+| 1C200004 | C Baggi Baton | 4 | OtWeapon_Dog_004 | 65548 | otd013 | 65540 | Canyne Baggi | 4 |
+| 1C200005 | C Lagombi Doll | 5 | OtWeapon_Dog_005 | 65549 | otd014 | 65541 | Canyne Lagombi | 5 |
+| 1C200006 | C Izuchi Sickle | 6 | OtWeapon_Dog_006 | 65536 | otd001 | 65542 | Canyne Izuchi | 6 |
+| 1C200007 | C Two-Bash Shroom | 7 | OtWeapon_Dog_007 | 65584 | otd050 | 65543 | Canyne Chaos | 7 |
+| 1C200008 | C Edel Rod | 8 | OtWeapon_Dog_008 | 65585 | otd051 | 65544 | Canyne Edel | 8 |
+| 1C200009 | C Tetranadon Oar | 9 | OtWeapon_Dog_009 | 65538 | otd003 | 65545 | Canyne Tetra | 9 |
+| 1C20000A | C Khezu Arma | 10 | OtWeapon_Dog_010 | 65554 | otd019 | 65546 | Canyne Khezu | 10 |
+| 1C20000B | C Kulu-Ya-Ku Jar | 11 | OtWeapon_Dog_011 | 65550 | otd015 | 65547 | Canyne Kulu | 11 |
+| 1C20000C | C Barroth Mace | 12 | OtWeapon_Dog_012 | 65553 | otd018 | 65548 | Canyne Barroth | 12 |
+| 1C20000D | C Wroggi Spiker | 13 | OtWeapon_Dog_013 | 65551 | otd016 | 65549 | Canyne Wroggi | 13 |
+| 1C20000E | C Ludroth Chakram | 14 | OtWeapon_Dog_014 | 65552 | otd017 | 65550 | Canyne Ludroth | 14 |
+| 1C20000F | C Aknosom Pennon | 15 | OtWeapon_Dog_015 | 65537 | otd002 | 65551 | Canyne Aknosom | 15 |
+| 1C200010 | C D. Stench Scythe | 16 | OtWeapon_Dog_016 | 65582 | otd048 | 65552 | Canyne D.Stench | 16 |
+| 1C200011 | C Mosgharl Wraith | 17 | OtWeapon_Dog_017 | 65583 | otd049 | 65553 | Canyne Mosgharl | 17 |
+| 1C200012 | C Somnacanth Wand | 18 | OtWeapon_Dog_018 | 65540 | otd005 | 65554 | Canyne Somna | 18 |
+| 1C200013 | C Barioth Fang | 19 | OtWeapon_Dog_019 | 65559 | otd024 | 65555 | Canyne Barioth | 19 |
+| 1C200014 | C Rathian Axe | 20 | OtWeapon_Dog_020 | 65558 | otd023 | 65556 | Canyne Rathian | 20 |
+| 1C200015 | C Pukei Bow | 21 | OtWeapon_Dog_021 | 65556 | otd021 | 65557 | Canyne Pukei | 21 |
+| 1C200016 | C Kadachi Sail | 22 | OtWeapon_Dog_022 | 65560 | otd025 | 65558 | Canyne Kadachi | 22 |
+| 1C200017 | C Volvidon Stunner | 23 | OtWeapon_Dog_023 | 65555 | otd020 | 65559 | Canyne Volvidon | 23 |
+| 1C200018 | C Basarios Axe | 24 | OtWeapon_Dog_024 | 65557 | otd022 | 65560 | Canyne Basarios | 24 |
+| 1C200019 | C Bishaten Fan | 25 | OtWeapon_Dog_025 | 65539 | otd004 | 65561 | Canyne Bishaten | 25 |
+| 1C20001A | C Jelly Travel Bag | 26 | OtWeapon_Dog_026 | 65577 | otd043 | 65562 | Canyne Jelly | 26 |
+| 1C20001B | C Narga Shuriken | 27 | OtWeapon_Dog_027 | 65562 | otd027 | 65563 | Canyne Nargacuga | 27 |
+| 1C20001C | C Shockblade | 28 | OtWeapon_Dog_028 | 65565 | otd030 | 65564 | Canyne Zinogre | 28 |
+| 1C20001D | C Anjanath Club | 29 | OtWeapon_Dog_029 | 65561 | otd026 | 65565 | Canyne Anjanath | 29 |
+| 1C20001E | C Mizutsune Lantern | 30 | OtWeapon_Dog_030 | 65563 | otd028 | 65566 | Canyne Mizutsune | 30 |
+| 1C20001F | C Rathalos Sword | 31 | OtWeapon_Dog_031 | 65564 | otd029 | 65567 | Canyne Rathalos | 31 |
+| 1C200020 | C Sinister Blade | 32 | OtWeapon_Dog_032 | 65541 | otd006 | 65568 | Canyne Sinister | 32 |
+| 1C200021 | C Mystic Bell | 33 | OtWeapon_Dog_033 | 65578 | otd044 | 65569 | Canyne Mystic | 33 |
+| 1C200022 | C Goss Harag Club | 34 | OtWeapon_Dog_034 | 65542 | otd007 | 65570 | Canyne Goss Harag | 34 |
+| 1C200023 | C Diablos Hammer | 35 | OtWeapon_Dog_035 | 65567 | otd032 | 65571 | Canyne Diablos | 35 |
+| 1C200024 | C Tigrex Maul | 36 | OtWeapon_Dog_036 | 65566 | otd031 | 65572 | Canyne Tigrex | 36 |
+| 1C200025 | C Almudron Wings | 37 | OtWeapon_Dog_037 | 65543 | otd008 | 65573 | Canyne Almudron | 37 |
+| 1C200027 | C Rampage Sword | 39 | OtWeapon_Dog_039 | 65589 | otd055 | 65575 | Canyne Rampage | 38 |
+| 1C200028 | C Kamura Blade S | 40 | OtWeapon_Dog_040 | 65576 | otd042 | 65576 | Canyne Kamura S | 39 |
+| 1C200029 | C Bone Hammer S | 41 | OtWeapon_Dog_041 | 65580 | otd046 | 65577 | Canyne Bone S | 40 |
+| 1C20002A | C Alloy Sword S | 42 | OtWeapon_Dog_042 | 65581 | otd047 | 65578 | Canyne Alloy S | 41 |
+| 1C20002B | C Izuchi Sickle S | 43 | OtWeapon_Dog_043 | 65536 | otd001 | 65579 | Canyne Izuchi S | 42 |
+| 1C20002C | C Arzuros Rifle S | 44 | OtWeapon_Dog_044 | 65547 | otd012 | 65580 | Canyne Arzuros S | 43 |
+| 1C20002D | C Baggi Baton S | 45 | OtWeapon_Dog_045 | 65548 | otd013 | 65581 | Canyne Baggi S | 44 |
+| 1C20002E | C Lagombi Doll S | 46 | OtWeapon_Dog_046 | 65549 | otd014 | 65582 | Canyne Lagombi S | 45 |
+| 1C20002F | C Aknosom Pennon S | 47 | OtWeapon_Dog_047 | 65537 | otd002 | 65583 | Canyne Aknosom S | 46 |
+| 1C200030 | C Kulu-Ya-Ku Jar S | 48 | OtWeapon_Dog_048 | 65550 | otd015 | 65584 | Canyne Kulu S | 47 |
+| 1C200031 | C Tetranadon Oar S | 49 | OtWeapon_Dog_049 | 65538 | otd003 | 65585 | Canyne Tetra S | 48 |
+| 1C200032 | C Wroggi Spiker S | 50 | OtWeapon_Dog_050 | 65551 | otd016 | 65586 | Canyne Wroggi S | 49 |
+| 1C200033 | C Khezu Arma S | 51 | OtWeapon_Dog_051 | 65554 | otd019 | 65587 | Canyne Khezu S | 50 |
+| 1C200034 | C One-Bash Shroom S | 52 | OtWeapon_Dog_052 | 65584 | otd050 | 65588 | Canyne Chaos S | 51 |
+| 1C200035 | C Edel Rod S | 53 | OtWeapon_Dog_053 | 65585 | otd051 | 65589 | Canyne Edel S | 52 |
+| 1C200036 | C Ludroth Chakram S | 54 | OtWeapon_Dog_054 | 65552 | otd017 | 65590 | Canyne Ludroth S | 53 |
+| 1C200037 | C Barroth Mace S | 55 | OtWeapon_Dog_055 | 65553 | otd018 | 65591 | Canyne Barroth S | 54 |
+| 1C200038 | C Volvidon Stunner S | 56 | OtWeapon_Dog_056 | 65555 | otd020 | 65592 | Canyne Volvidon S | 55 |
+| 1C200039 | C Bishaten Fan S | 57 | OtWeapon_Dog_057 | 65539 | otd004 | 65593 | Canyne Bishaten S | 56 |
+| 1C20003A | C Pukei Bow S | 58 | OtWeapon_Dog_058 | 65556 | otd021 | 65594 | Canyne Pukei S | 57 |
+| 1C20003B | C Basarios Axe S | 59 | OtWeapon_Dog_059 | 65557 | otd022 | 65595 | Canyne Basarios S | 58 |
+| 1C20003C | C Rathian Axe S | 60 | OtWeapon_Dog_060 | 65558 | otd023 | 65596 | Canyne Rathian S | 59 |
+| 1C20003D | C Jyuratodus Sword | 61 | OtWeapon_Dog_061 | 65568 | otd033 | 65597 | Canyne Jyuratodus | 60 |
+| 1C20003E | C D. Stench Scythe S | 62 | OtWeapon_Dog_062 | 65582 | otd048 | 65598 | Canyne D.Stench S | 61 |
+| 1C20003F | C Mosgharl Wraith S | 63 | OtWeapon_Dog_063 | 65583 | otd049 | 65599 | Canyne Mosgharl S | 62 |
+| 1C200040 | C Ibushi's Sword | 64 | OtWeapon_Dog_064 | 65545 | otd010 | 65600 | Canyne Ibushi | 63 |
+| 1C200041 | C Shockblade S | 65 | OtWeapon_Dog_065 | 65565 | otd030 | 65601 | Canyne Zinogre S | 64 |
+| 1C200042 | C Somnacanth Wand S | 66 | OtWeapon_Dog_066 | 65540 | otd005 | 65602 | Canyne Somna S | 65 |
+| 1C200043 | C Barioth Fang S | 67 | OtWeapon_Dog_067 | 65559 | otd024 | 65603 | Canyne Barioth S | 66 |
+| 1C200044 | C Kadachi Sail S | 68 | OtWeapon_Dog_068 | 65560 | otd025 | 65604 | Canyne Kadachi S | 67 |
+| 1C200045 | C Anjanath Club S | 69 | OtWeapon_Dog_069 | 65561 | otd026 | 65605 | Canyne Anjanath S | 68 |
+| 1C200046 | C Narga Shuriken S | 70 | OtWeapon_Dog_070 | 65562 | otd027 | 65606 | Canyne Nargacuga S | 69 |
+| 1C200047 | C Rathalos Sword S | 71 | OtWeapon_Dog_071 | 65564 | otd029 | 65607 | Canyne Rathalos S | 70 |
+| 1C200048 | C Mizu Lantern S | 72 | OtWeapon_Dog_072 | 65563 | otd028 | 65608 | Canyne Mizutsune S | 71 |
+| 1C200049 | C Jelly Travel Bag S | 73 | OtWeapon_Dog_073 | 65577 | otd043 | 65609 | Canyne Jelly S | 72 |
+| 1C20004A | Barking Bell | 74 | OtWeapon_Dog_074 | 65578 | otd044 | 65610 | Canyne Barking | 73 |
+| 1C20004B | C Goss Harag Club S | 75 | OtWeapon_Dog_075 | 65542 | otd007 | 65611 | Canyne Goss S | 74 |
+| 1C20004C | C Sinister Blade S | 76 | OtWeapon_Dog_076 | 65541 | otd006 | 65612 | Canyne Sinister S | 75 |
+| 1C20004D | C Almudron Wings S | 77 | OtWeapon_Dog_077 | 65543 | otd008 | 65613 | Canyne Almudron S | 76 |
+| 1C20004E | C Diablos Hammer S | 78 | OtWeapon_Dog_078 | 65567 | otd032 | 65614 | Canyne Diablos S | 77 |
+| 1C20004F | C Tigrex Maul S | 79 | OtWeapon_Dog_079 | 65566 | otd031 | 65615 | Canyne Tigrex S | 78 |
+| 1C200050 | C Golden Drum | 80 | OtWeapon_Dog_080 | 65569 | otd034 | 65616 | Canyne Golden | 79 |
+| 1C200051 | C Rakna Lamp | 81 | OtWeapon_Dog_081 | 65544 | otd009 | 65617 | Canyne Rakna | 80 |
+| 1C200052 | C Narwa's Staff | 82 | OtWeapon_Dog_082 | 65546 | otd011 | 65618 | Canyne Narwa | 81 |
+| 1C200053 | C Bazelgeuse Mace | 83 | OtWeapon_Dog_083 | 65573 | otd039 | 65619 | Canyne Bazelgeuse | 82 |
+| 1C200054 | C Mizuha Wand | 84 | OtWeapon_Dog_084 | 65571 | otd037 | 65620 | Canyne Mizuha | 83 |
+| 1C200055 | C Daora's Scythe | 85 | OtWeapon_Dog_085 | 65570 | otd036 | 65621 | Canyne Kushala | 84 |
+| 1C200056 | C Kaiser Horn | 86 | OtWeapon_Dog_086 | 65572 | otd038 | 65622 | Canyne Kaiser | 85 |
+| 1C200057 | C Crimson Sword | 87 | OtWeapon_Dog_087 | 65574 | otd040 | 65623 | Canyne Valstrax | 86 |
+| 1C200059 | C Rampage Sword S | 89 | OtWeapon_Dog_089 | 65589 | otd055 | 65625 | Canyne Rampage S | 87 |
+| 1C200064 | C Azure Era Wyrmblade | 100 | OtWeapon_Dog_100 | 65601 | otd067 | 65636 | Azure Era | 88 |
+
 ## Palico Armor IDs
 | Armor ID | Armor Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
