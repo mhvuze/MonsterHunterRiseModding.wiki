@@ -31,6 +31,8 @@
 | Tool | Description | Platforms | Credit |
 | --- | ----------- | ----------- | ------ |
 | [MHR EFX 010 Template](https://github.com/NSACloud/MHR-EFX-Template) | An 010 Editor template for the *.efx files found within Rise. | Switch & PC | NSACloud
+| [MHR EFX Translator](https://github.com/NSACloud/MHR-EFX-Translator) | A tool to translate Monster Hunter Rise EFX entry names from Japanese to English. | Switch & PC | NSACloud
+
 
 ### General Tools
 | Tool | Description | Platforms | Credit |
