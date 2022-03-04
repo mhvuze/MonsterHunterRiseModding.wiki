@@ -3,7 +3,7 @@
 # Getting Started
    * [Tool Collection](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection)
 
-# IDs:
+# IDs
 <details>
   <summary>File & In Game IDs</summary>
 
@@ -21,6 +21,14 @@
 
 </details>
 
+# Effects Editing
+<details>
+  <summary>EFX Tutorials</summary>
+
+  * [Translating EFX Entry Names to English](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Translating-EFX-Entry-Names-to-English)
+
+</details>
+
 # Quest Editing
 <details>
   <summary>Quest Editing Tutorials</summary>
@@ -30,6 +38,10 @@
 </details>
 
 # Switch Modding
+<details>
+   <summary>Switch Modding</summary>
+
   * [Extracting Game Files (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files)
   * [Using Custom Files (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Using-Custom-Files)
   * [Mod Collection (Switch)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Mod-Collection-(Switch))
+</details>
