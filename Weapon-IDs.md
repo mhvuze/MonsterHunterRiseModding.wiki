@@ -87,7 +87,7 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08100006 | W_GreatSword_006 | 08100006 | G_Swd025 | 15 | Colossal Axeblade |
 | 08100007 | W_GreatSword_007 | 08100015 | G_Swd060 | 41 | Chrome Razor I |
 | 08100008 | W_GreatSword_008 | 08100015 | G_Swd060 | 42 | Chrome Quietus |
-| 08100009 | W_GreatSword_009 | 08100008 | G_Swd027 | 58 | Bone Blade I |
+| 08100009 | W_GreatSword_009 | 08100008 | G_Swd027 | 58 | Bone Cleaver I |
 | 0810000A | W_GreatSword_010 | 08100008 | G_Swd027 | 59 | Bone Slasher |
 | 0810000B | W_GreatSword_011 | 08100009 | G_Swd028 | 60 | Jawblade I |
 | 0810000C | W_GreatSword_012 | 08100009 | G_Swd028 | 61 | Giant Jawblade |
@@ -210,6 +210,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08100081 | W_GreatSword_129 | 0810001C | G_Swd067 | 80 | Jaggi Greatblade |
 | 08100082 | W_GreatSword_130 | 0810002C | G_Swd086 | 130 | Rampage Cleaver IV |
 | 08100083 | W_GreatSword_131 | 0810002C | G_Swd086 | 131 | Rampage Cleaver V |
+| 08100084 | W_GreatSword_132 | 0810002E | G_Swd088 | 133 | Defender Great Sword I |
+| 08100085 | W_GreatSword_133 | 0810002E | G_Swd088 | 134 | Champion Great Sword |
 
 # Sword & Shield
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -352,6 +354,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08200087 | W_ShortSword_135 | 0820002B | S_Swd086 | 113 | Banned Rajang Club |
 | 08200088 | W_ShortSword_136 | 0820002E | S_Swd089 | 136 | Rampage Sword IV |
 | 08200089 | W_ShortSword_137 | 0820002E | S_Swd089 | 137 | Rampage Sword V |
+| 0820008A | W_ShortSword_138 | 08200030 | S_Swd091 | 139 | Defender Sword I |
+| 0820008B | W_ShortSword_139 | 08200030 | S_Swd091 | 140 | Champion Sword |
 
 # Hammer
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -497,6 +501,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 0830008A | W_Hammer_138 | 0830002C | Ham086 | 112 | Mane Malice Rajang |
 | 0830008B | W_Hammer_139 | 0830002E | Ham089 | 139 | Rampage Hammer IV |
 | 0830008C | W_Hammer_140 | 0830002E | Ham089 | 140 | Rampage Hammer V |
+| 0830008D | W_Hammer_141 | 0830002F | Ham090 | 142 | Defender Hammer I |
+| 0830008E | W_Hammer_142 | 0830002F | Ham090 | 143 | Champion Hammer |
 
 # Lance
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -635,6 +641,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08400083 | W_Lance_131 | 08400002 | Lan006 | 112 | Bazel Myniad Lance |
 | 08400084 | W_Lance_132 | 0840002A | Lan085 | 132 | Rampage Spear IV |
 | 08400085 | W_Lance_133 | 0840002A | Lan085 | 133 | Rampage Spear V |
+| 08400086 | W_Lance_134 | 0840002C | Lan087 | 135 | Defender Lance I |
+| 08400087 | W_Lance_135 | 0840002C | Lan087 | 136 | Champion Lance |
 
 # Long Sword
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -778,6 +786,10 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08500088 | W_LongSword_136 | 08500001 | L_Swd006 | 118 | Bazel Varga Rookslayer |
 | 08500089 | W_LongSword_137 | 0850002D | L_Swd089 | 137 | Rampage Blade IV |
 | 0850008A | W_LongSword_138 | 0850002D | L_Swd089 | 138 | Rampage Blade V |
+| 0850008B | W_LongSword_139 | 0850002F | L_Swd091 | 142 | Defender Long Sword I |
+| 0850008C | W_LongSword_140 | 0850002F | L_Swd091 | 143 | Champion Long Sword |
+| 0850008D | W_LongSword_141 | 0850002E | L_Swd090 | 140 | Azure Star Blade I |
+| 0850008E | W_LongSword_142 | 0850002E | L_Swd090 | 141 | Azure Star "Dragon Dance" |
 
 # Switch Axe
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -921,6 +933,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08600088 | W_SlashAxe_136 | 08600008 | S_Axe037 | 113 | Bazelrush Rookslayer |
 | 08600089 | W_SlashAxe_137 | 0860002B | S_Axe087 | 137 | Rampage Slicer IV |
 | 0860008A | W_SlashAxe_138 | 0860002B | S_Axe087 | 138 | Rampage Slicer V |
+| 0860008B | W_SlashAxe_139 | 0860002C | S_Axe088 | 140 | Defender Switch Axe I |
+| 0860008C | W_SlashAxe_140 | 0860002C | S_Axe088 | 141 | Champion Switch Axe |
 
 # Gunlance
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1061,6 +1075,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08700085 | W_GunLance_133 | 08700009 | G_Lan040 | 115 | Bazel Destroyer |
 | 08700086 | W_GunLance_134 | 0870002A | G_Lan084 | 134 | Rampage Gunlance IV |
 | 08700087 | W_GunLance_135 | 0870002A | G_Lan084 | 135 | Rampage Gunlance V |
+| 08700088 | W_GunLance_136 | 0870002B | G_Lan085 | 137 | Defender Gunlance I |
+| 08700089 | W_GunLance_137 | 0870002B | G_Lan085 | 138 | Champion Gunlance |
 
 # Dual Blades
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1163,8 +1179,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 0880005F | W_DualBlades_095 | 0880000A | D_Bld030 | 73 | Kadachi Twinblades I |
 | 08800060 | W_DualBlades_096 | 0880000A | D_Bld030 | 74 | Kadachi Twinblades II |
 | 08800061 | W_DualBlades_097 | 0880000A | D_Bld030 | 75 | Shockblades |
-| 08800062 | W_DualBlades_098 | 0880000B | D_Bld031 | 55 | Flammenschild |
-| 08800063 | W_DualBlades_099 | 0880000B | D_Bld031 | 56 | Flammenschild |
+| 08800062 | W_DualBlades_098 | 0880000B | D_Bld031 | 55 | Flammenschild I |
+| 08800063 | W_DualBlades_099 | 0880000B | D_Bld031 | 56 | Flammenschild II |
 | 08800064 | W_DualBlades_100 | 0880000B | D_Bld031 | 57 | Gnashing Flammenschild |
 | 08800065 | W_DualBlades_101 | 08800020 | D_Bld072 | 43 | Hidden Gemini I |
 | 08800066 | W_DualBlades_102 | 08800020 | D_Bld072 | 44 | Hidden Gemini II |
@@ -1198,6 +1214,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08800082 | W_DualBlades_130 | 08800002 | D_Bld006 | 101 | Bazelhawk Rookslayer |
 | 08800083 | W_DualBlades_131 | 0880002A | D_Bld083 | 131 | Rampage Twinblades IV |
 | 08800084 | W_DualBlades_132 | 0880002A | D_Bld083 | 132 | Rampage Twinblades V |
+| 08800085 | W_DualBlades_133 | 0880002C | D_Bld085 | 134 | Defender Dual Blades I |
+| 08800086 | W_DualBlades_134 | 0880002C | D_Bld085 | 135 | Champion Dual Blades |
 
 # Hunting Horn
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1335,6 +1353,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08900082 | W_Horn_130 | 08900002 | Hrn006 | 106 | Bazelreid Rookslayer |
 | 08900083 | W_Horn_131 | 0890002C | Hrn087 | 131 | Rampage Agitato IV |
 | 08900084 | W_Horn_132 | 0890002C | Hrn087 | 132 | Rampage Agitato V |
+| 08900085 | W_Horn_133 | 0890002D | Hrn088 | 134 | Defender Horn I |
+| 08900086 | W_Horn_134 | 0890002D | Hrn088 | 135 | Champion Horn |
 
 # Insect Glaive
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1468,6 +1488,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08A0007E | W_InsectGlaive_126 | 08A00025 | I_Gla079 | 102 | Metalmangler |
 | 08A0007F | W_InsectGlaive_127 | 08A00029 | I_Gla083 | 127 | Rampage Glaive IV |
 | 08A00080 | W_InsectGlaive_128 | 08A00029 | I_Gla083 | 128 | Rampage Glaive V |
+| 08A00081 | W_InsectGlaive_129 | 08A0002A | I_Gla084 | 130 | Defender Glaive I |
+| 08A00082 | W_InsectGlaive_130 | 08A0002A | I_Gla084 | 131 | Champion Glaive |
 
 # Charge Blade
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1559,7 +1581,7 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08B00054 | W_ChargeAxe_084 | 08B00003 | C_Axe012 | 10 | Weissritter I |
 | 08B00055 | W_ChargeAxe_085 | 08B00003 | C_Axe012 | 11 | Weissritter II |
 | 08B00056 | W_ChargeAxe_086 | 08B00003 | C_Axe012 | 12 | Weissritter III |
-| 08B00057 | W_ChargeAxe_087 | 08B00003 | C_Axe012 | 13 | Paladire |
+| 08B00057 | W_ChargeAxe_087 | 08B00003 | C_Axe012 | 13 | Pavadira |
 | 08B00058 | W_ChargeAxe_088 | 08B00008 | C_Axe029 | 45 | Kadachi Slasher I |
 | 08B00059 | W_ChargeAxe_089 | 08B00008 | C_Axe029 | 46 | Kadachi Slasher II |
 | 08B0005A | W_ChargeAxe_090 | 08B00008 | C_Axe029 | 47 | Kadachi Otenta |
@@ -1592,6 +1614,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08B00075 | W_ChargeAxe_117 | 08B00022 | C_Axe076 | 89 | Ikaji Immortal |
 | 08B00076 | W_ChargeAxe_118 | 08B00026 | C_Axe081 | 118 | Rampage C. Blade IV |
 | 08B00077 | W_ChargeAxe_119 | 08B00026 | C_Axe081 | 119 | Rampage C. Blade V |
+| 08B00078 | W_ChargeAxe_120 | 08B00027 | C_Axe082 | 121 | Defender Charge Blade I |
+| 08B00079 | W_ChargeAxe_121 | 08B00027 | C_Axe082 | 122 | Champion Charge Blade |
 
 # Light Bowgun
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1681,9 +1705,9 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08C00052 | W_LightBowgun_082 | 08C00002 | L_Bg012 | 71 | Blizzard Cannon I |
 | 08C00053 | W_LightBowgun_083 | 08C00002 | L_Bg012 | 72 | Blizzard Cannon II |
 | 08C00054 | W_LightBowgun_084 | 08C00002 | L_Bg012 | 73 | Blizzard Volley |
-| 08C00055 | W_LightBowgun_085 | 08C00004 | L_Bg033 | 53 | Flammenkanone I |
-| 08C00056 | W_LightBowgun_086 | 08C00004 | L_Bg033 | 54 | Flammenkanone II |
-| 08C00057 | W_LightBowgun_087 | 08C00004 | L_Bg033 | 55 | Furious Flammenkanone |
+| 08C00055 | W_LightBowgun_085 | 08C00004 | L_Bg033 | 53 | Flammengewehr I |
+| 08C00056 | W_LightBowgun_086 | 08C00004 | L_Bg033 | 54 | Flammengewehr II |
+| 08C00057 | W_LightBowgun_087 | 08C00004 | L_Bg033 | 55 | Furious Flammengewehr |
 | 08C00058 | W_LightBowgun_088 | 08C0001A | L_Bg073 | 7 | Hidden Eye I |
 | 08C00059 | W_LightBowgun_089 | 08C0001A | L_Bg073 | 8 | Hidden Eye II |
 | 08C0005A | W_LightBowgun_090 | 08C0001A | L_Bg073 | 9 | Night Owl |
@@ -1713,6 +1737,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08C00072 | W_LightBowgun_114 | 08C00005 | L_Bg034 | 97 | Bazelfetter Rookslayer |
 | 08C00073 | W_LightBowgun_115 | 08C00024 | L_Bg084 | 115 | Rampage L. Bowgun IV |
 | 08C00074 | W_LightBowgun_116 | 08C00024 | L_Bg084 | 116 | Rampage L. Bowgun V |
+| 08C00075 | W_LightBowgun_117 | 08C00025 | L_Bg085 | 118 | Defender Light Bowgun I |
+| 08C00076 | W_LightBowgun_118 | 08C00025 | L_Bg085 | 119 | Champion Light Bowgun |
 
 # Heavy Bowgun
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1837,6 +1863,8 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08D00075 | W_HeavyBowgun_117 | 08D00025 | H_Bg082 | 89 | Rajang's Rage |
 | 08D00076 | W_HeavyBowgun_118 | 08D00026 | H_Bg083 | 118 | Rampage H. Bowgun IV |
 | 08D00077 | W_HeavyBowgun_119 | 08D00026 | H_Bg083 | 119 | Rampage H. Bowgun V |
+| 08D00078 | W_HeavyBowgun_120 | 08D00027 | H_Bg084 | 121 | Defender Heavy Bowgun I |
+| 08D00079 | W_HeavyBowgun_121 | 08D00027 | H_Bg084 | 122 | Champion Heavy Bowgun |
 
 # Bow
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
@@ -1986,6 +2014,10 @@ snow.data.ContentsIdSystem.WeaponId:
 | 08E0008E | W_Bow_142 | 08E0002B | Bow084 | 111 | Beastking Thunderbow |
 | 08E0008F | W_Bow_143 | 08E0002E | Bow088 | 143 | Rampage Bow IV |
 | 08E00090 | W_Bow_144 | 08E0002E | Bow088 | 144 | Rampage Bow V |
+| 08E00091 | W_Bow_145 | 08E00030 | Bow090 | 148 | Defender Bow I |
+| 08E00092 | W_Bow_146 | 08E00030 | Bow090 | 149 | Champion Bow |
+| 08E00093 | W_Bow_147 | 08E0002F | Bow089 | 146 | Azure Era Wyrmbow I |
+| 08E00094 | W_Bow_148 | 08E0002F | Bow089 | 147 | Azure Era "Soaring Dragon" |
 
 # Kinsect
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
