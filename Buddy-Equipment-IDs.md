@@ -1,5 +1,42 @@
 Contributed by Dytser#1197
 
+**Table of content**
+- [Palico Weapon IDs](#Palico-Weapon-IDs)
+- [Palamute Weapon IDs](#Palamute-Weapon-IDs)
+- [Palico Armor IDs](#Palico-Armor-IDs)
+- [Palamute Armor IDs](#Palamute-Armor-IDs)
+
+snow.data.ContentsIdSystem:
+- AllItemMixFlag: `0x80000000`
+- MainCategoryStartBit: `26`
+- SubCategoryStartBit: `20`
+- SubCategoryStartBitMask: `0x000FFFFF`
+
+snow.data.ContentsIdSystem.MainCategoryType:
+- `0x1C000000` OtomoWeapon
+- `0x20000000` OtomoArmor
+
+snow.data.ContentsIdSystem.SubCategoryType:
+- `0x1C000000` OtWeapon_None 
+- `0x1C100000` OtWeapon_Airou 
+- `0x1C200000` OtWeapon_Dog 
+- `0x1C300000` OtWeapon_Max 
+- `0x20000000` OtArmor_None 
+- `0x20100000` OtArmor_Airou_Head 
+- `0x20200000` OtArmor_Airou_Chest 
+- `0x20300000` OtArmor_Dog_Head 
+- `0x20400000` OtArmor_Dog_Chest 
+- `0x20500000` OtArmor_Max 
+
+snow.data.DataDef.OtWeaponId:
+- `0x20000000` OtArmor_None
+- `0x20000001` OtArmor_None_Max
+- `0x2010007A` OtArmor_Airou_Head_Max
+- `0x2020007A` OtArmor_Airou_Chest_Max
+- `0x20300068` OtArmor_Dog_Head_Max
+- `0x20400068` OtArmor_Dog_Chest_Max
+- `0x20400069` OtArmor_Error
+
 ## Palico Weapon IDs
 | Weapon ID | Weapon Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
