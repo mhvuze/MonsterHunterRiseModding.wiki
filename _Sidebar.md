@@ -12,6 +12,7 @@
   * [EFX IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/EFX-IDs)
   * [Endemic Life IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Endemic-Life-IDs)
   * [Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Item-IDs)
+  * [NPC IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/NPC-IDs)
   * [Monster IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-IDs)
   * [MotList IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/MotList-IDs)
   * [Set Model IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Set-Model-IDs)
