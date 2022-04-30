@@ -19,6 +19,7 @@
   * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
   * [Stage IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Stage-IDs)
   * [Weapon IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Weapon-IDs)
+  * [Quest IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Quest-IDs)
 
 </details>
 
