@@ -103,7 +103,7 @@ Contributed by Yian Konchu#3380 (MrNiggles).
 |efd_0004_h-bg_20_0000.efx|wyvern shot muzzle flame (during the charge, not the explosion)|
 
 
-##Hunting Horn
+## Hunting Horn
 Contributed by Yian Konchu#3380 (MrNiggles).
 |EFX Path                 |EFX Description           |
 |-------------------------|--------------------------|
@@ -111,7 +111,7 @@ Contributed by Yian Konchu#3380 (MrNiggles).
 |efd_0004_hrn_00_0010.efx |distortion from performance (R2 on PS4, RT for X360)|
 |efd_0004_hrn_00_4000.efx |distortion from earthshaker hits|
 
-##Insect Glaive
+## Insect Glaive
 Contributed by Yian Konchu#3380 (MrNiggles).
 |EFX Path                 |EFX Description           |
 |-------------------------|--------------------------|
@@ -141,7 +141,7 @@ Contributed by Yian Konchu#3380 (MrNiggles).
 |efd_0004_lan_10_0000.efx |anchor rage aura          |
 
 
-##Light Bowgun
+## Light Bowgun
 Contributed by Yian Konchu#3380 (MrNiggles).
 |EFX Path                 |EFX Description           |
 |-------------------------|--------------------------|
