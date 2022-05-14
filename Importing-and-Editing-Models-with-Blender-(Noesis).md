@@ -1,4 +1,5 @@
-_WIP, will fix later_
+# **THIS GUIDE IS NOT FINISHED YET**
+**It will be finished when the Blender RE Mesh Noesis Wrapper addon is released.**
 ## Introduction
 This guide assumes that you have basic knowledge of using Blender.
 ## Requirements
@@ -11,9 +12,9 @@ This guide assumes that you have basic knowledge of using Blender.
 ## Setting Up
 If you haven't extracted the .pak file yet, you have to do that first. See [Extracting Game Files](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files-(PC)) page.
 
-Install Noesis and drag the RE Mesh plugin into the plugins folder.
+Install Noesis anywhere. Extract the Noesis RE Mesh Plugin from the download. Then drag fmt_RE_MESH.py into the python folder inside the plugins folder where Noesis is installed. 
 
-Install Blender if it isn't installed already. Back up the folder located at: ***Blender Install Folder* /*Blender Version*/scripts/addons/io_scene_fbx**
+Install Blender if it isn't installed already. Back up the folder located at: ***Blender Install Folder*/*Blender Version*/scripts/addons/io_scene_fbx**
 
 Drag the files from the FBX Importer patch into that folder.
 
