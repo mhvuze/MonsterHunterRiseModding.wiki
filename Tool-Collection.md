@@ -10,6 +10,7 @@
 ### Modeling Tools
 | Tool | Description | Platforms | Credit |
 | --- | ----------- | ----------- | ------ |
+| [Blender RE Mesh Noesis Wrapper](https://github.com/NSACloud/Blender-RE-Mesh-Noesis-Wrapper) | An addon for Blender that allows for importing and exporting of Monster Hunter Rise mesh files via the Noesis RE_MESH plugin. | Switch & PC | NSA Cloud, alphaZomega
 | [Noesis RE_MESH Plugin](https://residentevilmodding.boards.net/thread/14726/re8-mhrise-modding-tools) | A plugin for Noesis that allows for importing and exporting of Monster Hunter Rise mesh files (.mesh.2008058288). | Switch & PC | alphaZomega
 | [Chain 010 Template](https://www.mediafire.com/file/ydcma85n9o0kbb9/REE_Chain+v1.3.rar/file) | An 010 template for editing physics bone (.chain.35) files. | Switch & PC | alphaZomega
 | [Motlist Tool](https://residentevilmodding.boards.net/thread/14132/motlist-maxscript-custom-animations-engine) | 3DS Max tool for importing and exporting animations (.motlist.85). | Switch & PC | alphaZomega, PredatorCZ, Che, Jackal, Scobalula
