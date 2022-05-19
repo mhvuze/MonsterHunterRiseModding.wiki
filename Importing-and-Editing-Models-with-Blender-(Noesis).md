@@ -1,5 +1,5 @@
 # **THIS GUIDE IS NOT FINISHED YET**
-**It will be finished when the Blender RE Mesh Noesis Wrapper addon is released.**
+**It will be cleaned up and finished soon.**
 ## Introduction
 This guide assumes that you have basic knowledge of using Blender.
 ## Requirements
@@ -7,7 +7,7 @@ This guide assumes that you have basic knowledge of using Blender.
 * [Noesis RE Mesh Plugin](https://residentevilmodding.boards.net/thread/14726/re8-mhrise-modding-tools)
 * [Blender 2.8 or higher](https://www.blender.org/download/)
 * [Blender FBX Importer Patch](https://www.nexusmods.com/witcher3/mods/6118)
-* [Blender RE Mesh Noesis Wrapper]()
+* [Blender RE Mesh Noesis Wrapper](https://github.com/NSACloud/Blender-RE-Mesh-Noesis-Wrapper)
 
 ## Setting Up
 If you haven't extracted the .pak file yet, you have to do that first. See [Extracting Game Files](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files-(PC)) page.
@@ -19,6 +19,9 @@ Install Blender if it isn't installed already. Back up the folder located at: **
 Drag the files from the FBX Importer patch into that folder.
 
 In Blender, navigate to File > Preferences > Addons > Install From Zip File, then click on the zip file for the RE Mesh Wrapper. Make sure the box next to the addon is checked, then change the Noesis path to the path of Noesis.exe.
+
+![Addon Preferences](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/img/guides/models/REMeshNoesisWrapper/REMESH_wrapper_preferences.png)
+
 
 ## Importing Models
 To import Monster Hunter Rise meshes go to File > Import > RE Mesh (.mesh) (Noesis). Then navigate to the mesh file you want to import.
