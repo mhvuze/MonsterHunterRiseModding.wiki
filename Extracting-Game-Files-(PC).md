@@ -18,9 +18,11 @@ To extract the pak file, drag it onto **extract-rise-pak.bat**. This will extrac
 
 ![retool output](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/img/guides/files/extractingFiles/extract-rise-pak_output.png)
 
-To save space, you can remove the files you don't want to extract from the list file before extracting.  See [here](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files-(PC)#filtering-specific-file-types) for details on how to do that.
+To save space, you can remove the files you don't want to extract from the list file before extracting.
 
-To cancel extracting, press CTRL + C. If you want to extract only certain files, cancel extracting, right click the .list file and select "Edit".
+To cancel extracting, press CTRL + C. 
+
+If you want to extract only certain files, cancel extracting and edit the list file. See [here](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files-(PC)#filtering-specific-file-types) for details on how to do that.
 
 The extracted files will be placed in the "re_chunk_000" folder where RE Tool is.
 
