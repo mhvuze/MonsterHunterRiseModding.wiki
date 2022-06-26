@@ -18,7 +18,7 @@ To extract the pak file, drag it onto **extract-rise-pak.bat**. This will extrac
 
 ![retool output](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/img/guides/files/extractingFiles/extract-rise-pak_output.png)
 
-To save space, you can remove the files you don't want to extract from the list file before extracting. 
+To save space, you can remove the files you don't want to extract from the list file before extracting.  See [here](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files-(PC)#filtering-specific-file-types) for details on how to do that.
 
 To cancel extracting, press CTRL + C. If you want to extract only certain files, cancel extracting, right click the .list file and select "Edit".
 
@@ -36,6 +36,7 @@ To download the latest versions, delete RETool.exe and mhrisePC.list.
 
 The extract-rise-pak.bat file will redownload the latest version automatically.
 
+
 ## Frequently Used File Paths
 
 * Weapon Models - **natives/STM/player/weapon/mod/TYPE/**
@@ -51,3 +52,30 @@ Higher quality textures are located in **natives/STM/streaming**.
 * Textures - .tex
 * Sounds - .bnk and .pck
 * Motion Values - .rcol
+
+## Filtering Specific File Types
+
+If you want to extract only certain types of files to save space and time extracting, open mhrisePC.list with [Notepad++](https://notepad-plus-plus.org/downloads/)
+
+In order to filter out certain file types, the paths for those files have to be removed from the list file.
+
+To do that, we will be making use of Notepad++'s marking feature.
+
+Press CTRL + F to open the Find window. Click the Mark tab.
+
+Check the "Bookmark line" box and enter the file extension that you want to filter, then hit "Mark All". Repeat this for each file extension. 
+
+![Marking file types](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/img/guides/files/extractingFiles/filteringFileTypes.png)
+
+The three largest file types by amount of space taken are:
+1.  tex - Textures - ~17 GB (60%)
+2.  pck - Streamed Audio - ~5 GB (16%)
+3.  mmtr - Shaders - ~2 GB(7%)
+
+Skipping extracting these file types will save a significant amount of space if they are not needed.
+
+After you have marked all file types you want to remove, go to Search > Bookmark and select "Remove Bookmarked Lines".
+
+![Removing list items](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/img/guides/files/extractingFiles/removingListItems.png)
+
+Save the list file and drag the pak file onto **extract-rise-pak.bat** to extract the pak using the newly edited list file.
