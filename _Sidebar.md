@@ -2,6 +2,7 @@
 
 # Getting Started
    * [Tool Collection](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Tool-Collection)
+   * [Extracting Game Files (PC)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Extracting-Game-Files-(PC))
 
 # IDs
 <details>
