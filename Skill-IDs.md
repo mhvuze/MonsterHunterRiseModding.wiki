@@ -113,25 +113,23 @@
 | 109 | Pl_EquipSkill_108 | Wind Alignment |
 | 110 | Pl_EquipSkill_109 | Thunder Alignment |
 | 111 | Pl_EquipSkill_110 | Stormsoul |
-| 112 | Pl_EquipSkill_111 |   |
-| 113 | Pl_EquipSkill_112 |   |
-| 114 | Pl_EquipSkill_113 |   |
-| 115 | Pl_EquipSkill_114 |   |
-| 116 | Pl_EquipSkill_115 |   |
-| 117 | Pl_EquipSkill_116 |   |
-| 118 | Pl_EquipSkill_117 |   |
-| 119 | Pl_EquipSkill_118 |   |
-| 120 | Pl_EquipSkill_119 |   |
-| 121 | Pl_EquipSkill_120 |   |
-| 122 | Pl_EquipSkill_121 |   |
-| 123 | Pl_EquipSkill_122 |   |
-| 124 | Pl_EquipSkill_123 |   |
-| 125 | Pl_EquipSkill_124 |   |
-| 126 | Pl_EquipSkill_125 |   |
-| 127 | Pl_EquipSkill_126 |   |
-| 128 | Pl_EquipSkill_127 |   |
-| 112 | Max |   |
-| 113 | Error |   |
+| 112 | Pl_EquipSkill_200 | Blood Rite |
+| 113 | Pl_EquipSkill_201 | Dereliction |
+| 114 | Pl_EquipSkill_202 | Furious |
+| 115 | Pl_EquipSkill_203 | Mail of Hellfire |
+| 116 | Pl_EquipSkill_204 | Coalescence |
+| 117 | Pl_EquipSkill_205 | Bloodlust |
+| 118 | Pl_EquipSkill_206 | Unknown |
+| 122 | Pl_EquipSkill_209 | Redirection |
+| 123 | Pl_EquipSkill_210 | Spiribird's Call |
+| 124 | Pl_EquipSkill_211 | Charge Master |
+| 125 | Pl_EquipSkill_212 | Foray |
+| 126 | Pl_EquipSkill_213 | Tune-Up |
+| 127 | Pl_EquipSkill_214 | Grinder (S) |
+| 128 | Pl_EquipSkill_215 | Bladescale Hone |
+| 129 | Pl_EquipSkill_216 | Wall Runner (Boost) |
+| 133 | Pl_EquipSkill_217 | Quick Breath |
+| 131 | Pl_EquipSkill_219 | Chain Crit |
 
 # Rampage Skill IDs
 | Rampage<br>Skill ID | Inner Enum Name | Skill Name |
