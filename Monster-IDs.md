@@ -49,7 +49,7 @@
 | EmType108_00 | 0000006C | EnemyIndex043 | 43 | Jyuratodus |
 | EmType109_00 | 0000006D | EnemyIndex044 | 44 | Tobi-Kadachi |
 | EmType118_00 | 00000076 | EnemyIndex045 | 45 | Bazelgeuse |
-| EmType131_00 | 00000083 | EnemyIndex046 | 46 | Training frog |
+| EmType131_00 | 00000083 | EnemyIndex046 | 46 | Giant Mechanized Toa |
 | EmsType003_00 | 00001003 | EnemyIndex047 | 47 | Kelbi (Male) |
 | EmsType003_05 | 00001503 | EnemyIndex048 | 48 | Kelbi (Female) |
 | EmsType007_00 | 00001007 | EnemyIndex049 | 49 | Felyne |
@@ -74,42 +74,42 @@
 | EmsType044_00 | 0000102C | EnemyIndex068 | 68 | Zamite |
 | EmsType049_00 | 00001031 | EnemyIndex069 | 69 | Jagras |
 | EmsType051_00 | 00001033 | EnemyIndex070 | 70 | Kestodon (Male) |
-| EmsType051_05 | 00001533 | EnemyIndex071 | 71 | Kestodon (Female)	 |
+| EmsType051_05 | 00001533 | EnemyIndex071 | 71 | Kestodon (Female) |
 | EmsType090_00 | 0000105A | EnemyIndex072 | 72 | Bombadgy |
 | EmsType091_00 | 0000105B | EnemyIndex073 | 73 | Izuchi (Male) |
-| EmsType091_05 | 0000155B | EnemyIndex074 | 74 | Izuchi (Female)	 |
+| EmsType091_05 | 0000155B | EnemyIndex074 | 74 | Izuchi (Female) |
 | EmsType092_00 | 0000105C | EnemyIndex075 | 75 | Rachnoid |
 |  |  | EnemyIndex076 | 76 |  |
 |  |  | EnemyIndex077 | 77 |  |
-|  |  | EnemyIndex078 | 78 |  |
-|  |  | EnemyIndex079 | 79 |  |
-|  |  | EnemyIndex080 | 80 |  |
+| EmType019_00 | 00000013 | EnemyIndex078 | 78 | Daimyo Hermitaur |
+| EmType020_00 | 00000014 | EnemyIndex079 | 79 | Shogun Ceanataur |
+| EmType023_05 | 00000517 | EnemyIndex080 | 80 | Furious Rajang |
 |  |  | EnemyIndex081 | 81 |  |
-|  |  | EnemyIndex082 | 82 |  |
-|  |  | EnemyIndex083 | 83 |  |
-|  |  | EnemyIndex084 | 84 |  |
-|  |  | EnemyIndex085 | 85 |  |
+| EmType071_00 | 00000047 | EnemyIndex082 | 82 | Gore Magala |
+| EmType072_00 | 00000048 | EnemyIndex083 | 83 | Shagaru Magala |
+| EmType077_00 | 0000004D | EnemyIndex084 | 84 | Seregios |
+| EmType081_00 | 00000051 | EnemyIndex085 | 85 | Astalos |
 |  |  | EnemyIndex086 | 86 |  |
-|  |  | EnemyIndex087 | 87 |  |
-|  |  | EnemyIndex088 | 88 |  |
-|  |  | EnemyIndex089 | 89 |  |
-|  |  | EnemyIndex090 | 90 |  |
-|  |  | EnemyIndex091 | 91 |  |
+| EmType089_05 | 00000559 | EnemyIndex087 | 87 | Scorned Magnamalo |
+| EmType090_01 | 0000015A | EnemyIndex088 | 88 | Blood Orange Bishaten |
+| EmType093_01 | 0000015D | EnemyIndex089 | 89 | Aurora Somnacanth |
+| EmType094_01 | 0000015E | EnemyIndex090 | 90 | Pyre Rakna-Kadaki |
+| EmType095_01 | 0000015F | EnemyIndex091 | 91 | Magma Almudron |
 |  |  | EnemyIndex092 | 92 |  |
-|  |  | EnemyIndex093 | 93 |  |
-|  |  | EnemyIndex094 | 94 |  |
-|  |  | EnemyIndex095 | 95 |  |
-|  |  | EnemyIndex096 | 96 |  |
-|  |  | EnemyIndex097 | 97 |  |
+| EmType132_00 | 00000084 | EnemyIndex093 | 93 | Malzeno |
+| EmType133_00 | 00000085 | EnemyIndex094 | 94 | Lunagaron |
+| EmType134_00 | 00000086 | EnemyIndex095 | 95 | Garangolm |
+| EmType135_00 | 00000087 | EnemyIndex096 | 96 | Gaismagorm |
+| EmType136_00 | 00000088 | EnemyIndex097 | 97 | Espinas |
 |  |  | EnemyIndex098 | 98 |  |
-|  |  | EnemyIndex099 | 99 |  |
-|  |  | EnemyIndex100 | 100 |  |
-|  |  | EnemyIndex101 | 101 |  |
-|  |  | EnemyIndex102 | 102 |  |
-|  |  | EnemyIndex103 | 103 |  |
-|  |  | EnemyIndex104 | 104 |  |
-|  |  | EnemyIndex105 | 105 |  |
-|  |  | EnemyIndex106 | 106 |  |
+| EmsType005_00 | 00001005 | EnemyIndex099 | 99 | Hornetaur |
+| EmsType006_00 | 00001006 | EnemyIndex100 | 100 | Vespoid |
+| EmsType009_00 | 00001009 | EnemyIndex101 | 101 | Velociprey |
+| EmsType020_00 | 00001014 | EnemyIndex102 | 102 | Hermitaur |
+| EmsType021_00 | 00001015 | EnemyIndex103 | 103 | Ceanataur |
+| EmsType092_01 | 0000115C | EnemyIndex104 | 104 | Pyrantula |
+| EmsType093_00 | 0000105D | EnemyIndex105 | 105 | Gowngoat |
+| EmsType094_00 | 0000105E | EnemyIndex106 | 106 | Boggi |
 |  |  | EnemyIndex107 | 107 |  |
 |  |  | EnemyIndex108 | 108 |  |
 |  |  | EnemyIndex109 | 109 |  |
@@ -132,5 +132,36 @@
 |  |  | EnemyIndex126 | 126 |  |
 |  |  | EnemyIndex127 | 127 |  |
 |  |  | EnemyIndex128 | 128 |  |
-|  |  | TotalNum | 76 |  |
+|  |  | EnemyIndex129 | 129 |  |
+|  |  | EnemyIndex130 | 130 |  |
+|  |  | EnemyIndex131 | 131 |  |
+|  |  | EnemyIndex132 | 132 |  |
+|  |  | EnemyIndex133 | 133 |  |
+|  |  | EnemyIndex134 | 134 |  |
+|  |  | EnemyIndex135 | 135 |  |
+|  |  | EnemyIndex136 | 136 |  |
+|  |  | EnemyIndex137 | 137 |  |
+|  |  | EnemyIndex138 | 138 |  |
+|  |  | EnemyIndex139 | 139 |  |
+|  |  | EnemyIndex140 | 140 |  |
+|  |  | EnemyIndex141 | 141 |  |
+|  |  | EnemyIndex142 | 142 |  |
+|  |  | EnemyIndex143 | 143 |  |
+|  |  | EnemyIndex144 | 144 |  |
+|  |  | EnemyIndex145 | 145 |  |
+|  |  | EnemyIndex146 | 146 |  |
+|  |  | EnemyIndex147 | 147 |  |
+|  |  | EnemyIndex148 | 148 |  |
+|  |  | EnemyIndex149 | 149 |  |
+|  |  | EnemyIndex150 | 150 |  |
+|  |  | EnemyIndex151 | 151 |  |
+|  |  | EnemyIndex152 | 152 |  |
+|  |  | EnemyIndex153 | 153 |  |
+|  |  | EnemyIndex154 | 154 |  |
+|  |  | EnemyIndex155 | 155 |  |
+|  |  | EnemyIndex156 | 156 |  |
+|  |  | EnemyIndex157 | 157 |  |
+|  |  | EnemyIndex158 | 158 |  |
+|  |  | EnemyIndex159 | 159 |  |
+|  |  | TotalNum | 107 |  |
 |  |  | IndexInvalid | 65535 |  |
