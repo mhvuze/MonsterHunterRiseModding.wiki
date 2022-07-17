@@ -68,6 +68,10 @@ Otherwise people without it will crash, or desync and get disconnected.
 # Quest Editor
 While the Quest File format is quite simple and easy to edit, there are a lot of numbers which don't immediately make sense when looking at them. As such, there is also an editor for the quest files.
 
+## Requirements
+* [.NET 6.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime)
+  * Desktop Apps -> Download x64
+
 ## Usage Guide
 The quest editor is pretty straight forward. Simply download one of the releases and launch the `RiseQuestEditor.exe`. 
 
