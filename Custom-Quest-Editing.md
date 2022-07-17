@@ -56,6 +56,15 @@ If you wish to edit already existing quests, you can do so by exporting a quest.
 
 Overwriting existing quests is as simple as setting the ID of your quest to the one of the quest you want to replace. The Quest Loader will recognize this and overwrite the existing quest.
 
+## Multiplayer
+Multiplayer is supported by default, however all players need to have
+* The quest loader,
+* The custom quest.
+  
+Otherwise people without it will crash, or desync and get disconnected.
+
+**DO NOT POST CUSTOM QUESTS IN PUBLIC LOBBIES! YOU WILL CRASH OTHER PEOPLE!**
+
 # Quest Editor
 While the Quest File format is quite simple and easy to edit, there are a lot of numbers which don't immediately make sense when looking at them. As such, there is also an editor for the quest files.
 
