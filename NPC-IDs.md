@@ -1,4 +1,5 @@
 Contributed by Yian Konchu#3380 (MrNiggles).
+Updated IDs for sunbreak by Slickrick174138.
 
 **natives\STM\npc\mod**
 
@@ -47,3 +48,32 @@ Contributed by Yian Konchu#3380 (MrNiggles).
 |npc305_00                |felynes with Kamura innerwear (like your housekeeper)|
 |npc311_00                |tetranadon training dummy |
 |npc314_00                |felynes without clothes (informant in your house, that one obsessed with fish...)|
+| npc501_00 | Fiorayne (Dame) |
+| npc502_00 | Galleus (Admiral) |
+| npc503_00 | Bahari (Scientist) |
+| npc504_00 | Tadori (Doctor) |
+| npc601_00 | Chichae (Quest Damsel) |
+| npc602_00 | Minayle (Smithy) |
+| npc603_00 | Bis (Buddy Smithy) |
+| npc605_00 | Arlow (Arena Master) |
+| npc606_00 | Nagi (Buddy Agent) |
+| npc607_00 | Oboro (Merchant) |
+| npc612_00 | Courier
+| npc613_00 | Sue (Palico Researcher) |
+| npc615_00 | Luchika (Dame)
+| npc617_00 | Jae / Ertz (Sir) |
+| npc701_00 | Calgo (Male Researcher) |
+| npc702_00 | Gatlyn / Culan (Female Researcher) |
+| npc709_00 | Red Hell Hunter |
+| npc710_00 | Black Hell Hunter |
+| npc711_00 | Unabara (Rookie) |
+| npc712_00 | Pharo, the Proud |
+| npc713_00 | ?? Azuki, the Cook or Wandering Felyne Supy ?? (Unsure, but these are the only other NPCs that I could find, by process of elimination) |
+| npc714_00 | Fran, the Stalwart |
+| npc715_00 | Sailors
+| npc720_00 | Sailor Palicos
+| npc723_00 | Pasapato (Historian) |
+| npc736_00 | Cahoot (Snowy)
+| npc745_00 | Selva, the Chevalier |
+| npc746_00 | Paz, the Chevalier (Diva) |
+| npc755_00 | Cahoot (Baby) |
