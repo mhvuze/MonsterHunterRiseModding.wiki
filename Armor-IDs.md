@@ -1656,3 +1656,48 @@ snow.data.DataDef.PlArmorId:
 | 0C3001CD | #Rejected# | 461 | A_Arm | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
 | 0C4001CD | #Rejected# | 461 | A_Waist | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
 | 0C5001CD | Elgado Pants | 461 | A_Leg | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | True |
+| 0C100191 | Pride Helm | 401 | A_Head | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
+| 0C200191 | Pride Mail | 401 | A_Chest | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
+| 0C300191 | Pride Vambraces | 401 | A_Arm | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
+| 0C400191 | Pride Coil | 401 | A_Waist | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
+| 0C500191 | Pride Greaves | 401 | A_Leg | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
+| 0C1001AD | Golden Lunehelm | 429 | A_Head | 153 | pl335 | 428 | Golden Lune | 0x00000000 | 19102 | True |
+| 0C2001AD | Golden Lunemail | 429 | A_Chest | 153 | pl335 | 428 | Golden Lune | 0x00000000 | 19102 | True |
+| 0C3001AD | Golden Lunebraces | 429 | A_Arm | 153 | pl335 | 428 | Golden Lune | 0x00000000 | 19102 | True |
+| 0C4001AD | Golden Lunecoil | 429 | A_Waist | 153 | pl335 | 428 | Golden Lune | 0x00000000 | 19102 | True |
+| 0C5001AD | Golden Lunegreaves | 429 | A_Leg | 153 | pl335 | 428 | Golden Lune | 0x00000000 | 19102 | True |
+| 0C1001AC | Silver Solhelm | 428 | A_Head | 154 | pl336 | 429 | Silver Sol | 0x00000000 | 19103 | True |
+| 0C2001AC | Silver Solmail | 428 | A_Chest | 154 | pl336 | 429 | Silver Sol | 0x00000000 | 19103 | True |
+| 0C3001AC | Silver Solbraces | 428 | A_Arm | 154 | pl336 | 429 | Silver Sol | 0x00000000 | 19103 | True |
+| 0C4001AC | Silver Solcoil | 428 | A_Waist | 154 | pl336 | 429 | Silver Sol | 0x00000000 | 19103 | True |
+| 0C5001AC | Silver Solgreaves | 428 | A_Leg | 154 | pl336 | 429 | Silver Sol | 0x00000000 | 19103 | True |
+| 0C1001AF | Lambent Casque | 431 | A_Head | 158 | pl340 | 431 | Lucent Narga | 0x00000000 | 19104 | True |
+| 0C2001AF | Lambent Hauberk | 431 | A_Chest | 158 | pl340 | 431 | Lucent Narga | 0x00000000 | 19104 | True |
+| 0C3001AF | Lambent Wristrays | 431 | A_Arm | 158 | pl340 | 431 | Lucent Narga | 0x00000000 | 19104 | True |
+| 0C4001AF | Lambent Sash | 431 | A_Waist | 158 | pl340 | 431 | Lucent Narga | 0x00000000 | 19104 | True |
+| 0C5001AF | Lambent Gaiters | 431 | A_Leg | 158 | pl340 | 431 | Lucent Narga | 0x00000000 | 19104 | True |
+| 0C1001C0 | Summer Hat | 448 | A_Head | 213 | pl395 | 448 | Summer | 0x00000000 | 3009000 | True |
+| 0C2001C0 | Summer Top | 448 | A_Chest | 213 | pl395 | 448 | Summer | 0x00000000 | 3009000 | True |
+| 0C3001C0 | Summer Bracelets | 448 | A_Arm | 213 | pl395 | 448 | Summer | 0x00000000 | 3009000 | True |
+| 0C4001C0 | Summer Belt | 448 | A_Waist | 213 | pl395 | 448 | Summer | 0x00000000 | 3009000 | True |
+| 0C5001C0 | Summer Pants | 448 | A_Leg | 213 | pl395 | 448 | Summer | 0x00000000 | 3009000 | True |
+| 0C1001B2 | Lien Headgear | 434 | A_Head | 181 | pl363 | 434 | Lien | 0x00000000 | 3009200 | True |
+| 0C2001B2 | Lien Vest | 434 | A_Chest | 181 | pl363 | 434 | Lien | 0x00000000 | 3009200 | True |
+| 0C3001B2 | Lien Braces | 434 | A_Arm | 181 | pl363 | 434 | Lien | 0x00000000 | 3009200 | True |
+| 0C4001B2 | Lien Coil | 434 | A_Waist | 181 | pl363 | 434 | Lien | 0x00000000 | 3009200 | True |
+| 0C5001B2 | Lien Pants | 434 | A_Leg | 181 | pl363 | 434 | Lien | 0x00000000 | 3009200 | True |
+| 0C1001CE | Fiorayne Face | 462 | A_Head | 225 | pl407 | 462 | Fiorayne | 0x00000000 | 3009100 | True |
+| 0C2001CE | Fiorayne Body | 462 | A_Chest | 225 | pl407 | 462 | Fiorayne | 0x00000000 | 3009100 | True |
+| 0C3001CE | Fiorayne Arms | 462 | A_Arm | 225 | pl407 | 462 | Fiorayne | 0x00000000 | 3009100 | True |
+| 0C4001CE | Fiorayne Waist | 462 | A_Waist | 225 | pl407 | 462 | Fiorayne | 0x00000000 | 3009100 | True |
+| 0C5001CE | Fiorayne Legs | 462 | A_Leg | 225 | pl407 | 462 | Fiorayne | 0x00000000 | 3009100 | True |
+| 0C1001CF | Utsushi Face | 463 | A_Head | 226 | pl408 | 463 | Utsushi | 0x00000000 | 3009101 | True |
+| 0C2001CF | Utsushi Body | 463 | A_Chest | 226 | pl408 | 463 | Utsushi | 0x00000000 | 3009101 | True |
+| 0C3001CF | Utsushi Arms | 463 | A_Arm | 226 | pl408 | 463 | Utsushi | 0x00000000 | 3009101 | True |
+| 0C4001CF | Utsushi Waist | 463 | A_Waist | 226 | pl408 | 463 | Utsushi | 0x00000000 | 3009101 | True |
+| 0C5001CF | Utsushi Legs | 463 | A_Leg | 226 | pl408 | 463 | Utsushi | 0x00000000 | 3009101 | True |
+| 0C1001E1 | Qurio Crown | 481 | A_Head | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | True |
+| 0C2001E1 | #Rejected# | 481 | A_Chest | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | False |
+| 0C3001E1 | #Rejected# | 481 | A_Arm | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | False |
+| 0C4001E1 | #Rejected# | 481 | A_Waist | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | False |
+| 0C5001E1 | #Rejected# | 481 | A_Leg | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | False |
