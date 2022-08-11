@@ -119,7 +119,9 @@
 | 115 | Pl_EquipSkill_203 | Mail of Hellfire |
 | 116 | Pl_EquipSkill_204 | Coalescence |
 | 117 | Pl_EquipSkill_205 | Bloodlust |
-| 118 | Pl_EquipSkill_206 | Unknown |
+| 118 | Pl_EquipSkill_206 | Defiance |
+| 119 | Pl_EquipSkill_207 | Sneak Attack |
+| 120 | Pl_EquipSkill_208 | Adrenaline Rush |
 | 122 | Pl_EquipSkill_209 | Redirection |
 | 123 | Pl_EquipSkill_210 | Spiribird's Call |
 | 124 | Pl_EquipSkill_211 | Charge Master |
@@ -129,7 +131,13 @@
 | 128 | Pl_EquipSkill_215 | Bladescale Hone |
 | 129 | Pl_EquipSkill_216 | Wall Runner (Boost) |
 | 133 | Pl_EquipSkill_217 | Quick Breath |
+| 130 | Pl_EquipSkill_218 | Element Exploit |
 | 131 | Pl_EquipSkill_219 | Chain Crit |
+| 132 | Pl_EquipSkill_220 | Guts |
+| 134 | Pl_EquipSkill_221 | Status Trigger |
+| 135 | Pl_EquipSkill_222 | Unknown |
+| 136 | Pl_EquipSkill_223 | Unknown |
+| 121 | Pl_EquipSkill_224 | Unknown |
 
 # Rampage Skill IDs
 | Rampage<br>Skill ID | Inner Enum Name | Skill Name |
