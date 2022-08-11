@@ -1315,6 +1315,9 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68159729 | 041008F1 | 1301 | 041008F1 | Bazelgeuse Shard | Material | Others |
 | 68159730 | 041008F2 | 1302 | 041008F2 | Bazelgeuse Hardclaw | Material | Others |
 | 68159731 | 041008F3 | 1303 | 041008F3 | Bazelgeuse Flail | Material | Others |
+| 68159732 | 041008F4 | 1304 | 041008F4 | Flickering Silvershell | Material | Others |
+| 68159733 | 041008F5 | 1305 | 041008F5 | Scorching Silverwing | Material | Others |
+| 68159734 | 041008F6 | 1306 | 041008F6 | Distilled Blast Fluid | Material | Others |
 | 68159735 | 041008F7 | 1307 | 041008F7 | Bazelgeuse Mantle | Material | Others |
 | 68159736 | 041008F8 | 1308 | 041008F8 | Malzeno Cortex | Material | Others |
 | 68159737 | 041008F9 | 1309 | 041008F9 | Malzeno Fellwing | Material | Others |
@@ -1404,6 +1407,19 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68159821 | 0410094D | 1393 | 0410094D | Large Wyvern Gem | Material | Others |
 | 68159822 | 0410094E | 1394 | 0410094E | Large Elder Dragon Gem | Material | Others |
 | 68159823 | 0410094F | 1395 | 0410094F | Old Dragon Treasure | PayOff | Others |
+| 68160250 | 04100AFA | 1396 | 04100AFA | Gold Rathian Shard | Material | Others |
+| 68160251 | 04100AFB | 1397 | 04100AFB | Gold Rathian Cortex | Material | Others |
+| 68160252 | 04100AFC | 1398 | 04100AFC | Gold Rathian Surspike | Material | Others |
+| 68160253 | 04100AFD | 1399 | 04100AFD | Silver Rathalos Shard | Material | Others |
+| 68160254 | 04100AFE | 1400 | 04100AFE | Silver Rathalos Cortex | Material | Others |
+| 68160255 | 04100AFF | 1401 | 04100AFF | Silver Rathalos Fellwing | Material | Others |
+| 68160256 | 04100B00 | 1402 | 04100B00 | Silver Rathalos Lash | Material | Others |
+| 68160257 | 04100B01 | 1403 | 04100B01 | Lucent Narga Shard | Material | Others |
+| 68160258 | 04100B02 | 1404 | 04100B02 | Lucent Narga Dapple | Material | Others |
+| 68160259 | 04100B03 | 1405 | 04100B03 | Lucent Narga Hardfang | Material | Others |
+| 68160260 | 04100B04 | 1406 | 04100B04 | Lucent Narga Tailspear | Material | Others |
+| 68160261 | 04100B05 | 1407 | 04100B05 | Lucent Narga Razor | Material | Others |
+| 68160262 | 04100B06 | 1408 | 04100B06 | Cloudy Moonshard | Material | Others |
 | 68159824 | 04100950 | 1416 | 04100950 | Heavy Rathian Scrap | OffcutsMaterial | Others |
 | 68157499 | 0410003B | 1417 | 0410003B | #Rejected# | Material | Others |
 | 68159826 | 04100952 | 1418 | 04100952 | Heavy Rathalos Scrap | OffcutsMaterial | Others |
@@ -1473,6 +1489,7 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68157499 | 0410003B | 1482 | 0410003B | #Rejected# | Material | Others |
 | 68160271 | 04100B0F | 1483 | 04100B0F | Malzeno Shard | Material | Others |
 | 68160272 | 04100B10 | 1484 | 04100B10 | Malzeno Hardhorn | Material | Others |
+| 68157499 | 0410003B | 1485 | 0410003B | #Rejected# | Material | Others |
 | 68160103 | 04100A67 | 1486 | 04100A67 | Espinas Hardhorn | Material | Others |
 | 68160104 | 04100A68 | 1487 | 04100A68 | Espinas Mantle | Material | Others |
 | 68160106 | 04100A6A | 1488 | 04100A6A | Large Beast Gem | Material | Others |
@@ -1550,12 +1567,16 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68159927 | 041009B7 | 1560 | 041009B7 | Seregios Scroll | Antique | Others |
 | 68159928 | 041009B8 | 1561 | 041009B8 | Astalos Scroll | Antique | Others |
 | 68159929 | 041009B9 | 1562 | 041009B9 | Furious Rajang Scroll | Antique | Others |
+| 68159930 | 041009BA | 1563 | 041009BA | Seething Bazelgeuse Scroll | Antique | Others |
 | 68159931 | 041009BB | 1564 | 041009BB | The Archdemon | Antique | Others |
 | 68159932 | 041009BC | 1565 | 041009BC | Scorned Magnamalo Scroll | Antique | Others |
 | 68159933 | 041009BD | 1566 | 041009BD | Blood Orange Bishaten Scroll | Antique | Others |
 | 68159934 | 041009BE | 1567 | 041009BE | Aurora Somnacanth Scroll | Antique | Others |
 | 68159935 | 041009BF | 1568 | 041009BF | Pyre Rakna-Kadaki Scroll | Antique | Others |
 | 68159936 | 041009C0 | 1569 | 041009C0 | Magma Almudron Scroll | Antique | Others |
+| 68159939 | 041009C3 | 1572 | 041009C3 | Lucent Nargacuga Scroll | Antique | Others |
+| 68159940 | 041009C4 | 1573 | 041009C4 | Gold Rathian Scroll | Antique | Others |
+| 68159941 | 041009C5 | 1574 | 041009C5 | Silver Rathalos Scroll | Antique | Others |
 | 68159942 | 041009C6 | 1575 | 041009C6 | Flag Ornament | Antique | Others |
 | 68159943 | 041009C7 | 1576 | 041009C7 | Sun Princess | Antique | Others |
 | 68159944 | 041009C8 | 1577 | 041009C8 | The Oppression | Antique | Others |
@@ -1584,6 +1605,9 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160240 | 04100AF0 | 1600 | 04100AF0 | Gowngoat Bobbler | Antique | Others |
 | 68160241 | 04100AF1 | 1601 | 04100AF1 | Massive Copal | Antique | Others |
 | 68160242 | 04100AF2 | 1602 | 04100AF2 | Gargolda Statue | Antique | Others |
+| 68159961 | 041009D9 | 1603 | 041009D9 | Amber Essence | Material | Others |
+| 68159962 | 041009DA | 1604 | 041009DA | Amber Essence+ | Material | Others |
+| 68159963 | 041009DB | 1605 | 041009DB | Prime Amber Essence | Material | Others |
 | 68157499 | 0410003B | 1606 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1607 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1608 | 0410003B | #Rejected# | Material | Others |
@@ -1712,6 +1736,7 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68157499 | 0410003B | 1731 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1732 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1733 | 0410003B | #Rejected# | Material | Others |
+| 68160093 | 04100A5D | 1735 | 04100A5D | Light Foreign Drawings | Material | Others |
 | 68157499 | 0410003B | 1742 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1743 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1744 | 0410003B | #Rejected# | Material | Others |
@@ -1816,7 +1841,9 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160244 | 04100AF4 | 1843 | 04100AF4 | Royal Order Certificate III | Material | Others |
 | 68160245 | 04100AF5 | 1844 | 04100AF5 | Adamant Jewel | Material | Others |
 | 68160246 | 04100AF6 | 1845 | 04100AF6 | Sovereign Jewel | Material | Others |
+| 68160247 | 04100AF7 | 1846 | 04100AF7 | Anomaly Jewel | Material | Others |
 | 68160248 | 04100AF8 | 1847 | 04100AF8 | King Armor Sphere | Material | Others |
+| 68160249 | 04100AF9 | 1848 | 04100AF9 | True Armor Sphere | Material | Others |
 | 68157499 | 0410003B | 1849 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1850 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1851 | 0410003B | #Rejected# | Material | Others |
@@ -1844,6 +1871,7 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160301 | 04100B2D | 1873 | 04100B2D | Garangolm Fist | Material | Others |
 | 68160302 | 04100B2E | 1874 | 04100B2E | Garangolm Shard | Material | Others |
 | 68160303 | 04100B2F | 1875 | 04100B2F | Consumption Parasite | Material | Others |
+| 68160304 | 04100B30 | 1876 | 04100B30 | Heavy Seething Scrap | OffcutsMaterial | Others |
 | 68160305 | 04100B31 | 1877 | 04100B31 | Heavy Resentment Scrap | OffcutsMaterial | Others |
 | 68160306 | 04100B32 | 1878 | 04100B32 | Platinum Egg | Material | Others |
 | 68160307 | 04100B33 | 1879 | 04100B33 | Elgado Ticket | Material | Others |
@@ -1853,3 +1881,18 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160311 | 04100B37 | 1883 | 04100B37 | Gowngoat Thickfur | Material | Others |
 | 68160312 | 04100B38 | 1884 | 04100B38 | Basarios Lash | Material | Others |
 | 68160313 | 04100B39 | 1885 | 04100B39 | Large Herbivore Bone | Material | Others |
+| 68160314 | 04100B3A | 1886 | 04100B3A | Gold Rathian Weave | Material | Others |
+| 68160315 | 04100B3B | 1887 | 04100B3B | Rath Gleam | Material | Others |
+| 68160316 | 04100B3C | 1888 | 04100B3C | Afflicted Dire Scale | Material | Others |
+| 68160317 | 04100B3D | 1889 | 04100B3D | Afflicted Dire Bone | Material | Others |
+| 68160318 | 04100B3E | 1890 | 04100B3E | Afflicted Dire Horn | Material | Others |
+| 68160324 | 04100B44 | 1896 | 04100B44 | Afflicted Hardbone | Material | Others |
+| 68160325 | 04100B45 | 1897 | 04100B45 | Afflicted Hide+ | Material | Others |
+| 68160326 | 04100B46 | 1898 | 04100B46 | Afflicted Monster Hardbone | Material | Others |
+| 68160327 | 04100B47 | 1899 | 04100B47 | Afflicted Dragon Blood | Material | Others |
+| 68160328 | 04100B48 | 1900 | 04100B48 | Afflicted Scale+ | Material | Others |
+| 68160329 | 04100B49 | 1901 | 04100B49 | Afflicted Carapace | Material | Others |
+| 68160330 | 04100B4A | 1902 | 04100B4A | Afflicted Fang+ | Material | Others |
+| 68160331 | 04100B4B | 1903 | 04100B4B | Afflicted Claw+ | Material | Others |
+| 68160340 | 04100B54 | 1912 | 04100B54 | Investigation Coin | Material | Others |
+| 68160364 | 04100B6C | 1936 | 04100B6C | Crimson Crystal Ticket | Material | Others |
