@@ -79,12 +79,12 @@
 | EmsType091_00 | 0000105B | EnemyIndex073 | 73 | Izuchi (Male) |
 | EmsType091_05 | 0000155B | EnemyIndex074 | 74 | Izuchi (Female) |
 | EmsType092_00 | 0000105C | EnemyIndex075 | 75 | Rachnoid |
-|  |  | EnemyIndex076 | 76 |  |
-|  |  | EnemyIndex077 | 77 |  |
+| EmType001_02 | 00000201 | EnemyIndex076 | 76 | Gold Rathian |
+| EmType002_02 | 00000202 | EnemyIndex077 | 77 | Silver Rathalos |
 | EmType019_00 | 00000013 | EnemyIndex078 | 78 | Daimyo Hermitaur |
 | EmType020_00 | 00000014 | EnemyIndex079 | 79 | Shogun Ceanataur |
 | EmType023_05 | 00000517 | EnemyIndex080 | 80 | Furious Rajang |
-|  |  | EnemyIndex081 | 81 |  |
+| EmType037_02 | 00000225 | EnemyIndex081 | 81 | Lucent Nargacuga |
 | EmType071_00 | 00000047 | EnemyIndex082 | 82 | Gore Magala |
 | EmType072_00 | 00000048 | EnemyIndex083 | 83 | Shagaru Magala |
 | EmType077_00 | 0000004D | EnemyIndex084 | 84 | Seregios |
@@ -95,7 +95,7 @@
 | EmType093_01 | 0000015D | EnemyIndex089 | 89 | Aurora Somnacanth |
 | EmType094_01 | 0000015E | EnemyIndex090 | 90 | Pyre Rakna-Kadaki |
 | EmType095_01 | 0000015F | EnemyIndex091 | 91 | Magma Almudron |
-|  |  | EnemyIndex092 | 92 |  |
+| EmType118_05 | 00000576 | EnemyIndex092 | 92 | Seething Bazelgeuse |
 | EmType132_00 | 00000084 | EnemyIndex093 | 93 | Malzeno |
 | EmType133_00 | 00000085 | EnemyIndex094 | 94 | Lunagaron |
 | EmType134_00 | 00000086 | EnemyIndex095 | 95 | Garangolm |
@@ -163,5 +163,5 @@
 |  |  | EnemyIndex157 | 157 |  |
 |  |  | EnemyIndex158 | 158 |  |
 |  |  | EnemyIndex159 | 159 |  |
-|  |  | TotalNum | 107 |  |
+|  |  | TotalNum | 116 |  |
 |  |  | IndexInvalid | 65535 |  |
