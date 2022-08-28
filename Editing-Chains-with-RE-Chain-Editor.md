@@ -39,7 +39,7 @@ To get started, create a Chain Header. Most of the time, the default settings ar
 After creating a chain Header, create a chain settings object. It will be parented to the header automatically. Apply a preset in the RE Chain menu or configure the chain settings the way you want it. If you want wind to affect the chain, create a wind settings object. Parent the chain settings to the wind settings object by holding shift and dragging it onto wind settings object. Configure as needed or apply a preset.
 
 ## Creating Chains
-After you've created at least a Chain Header and chain settings object, you can start assigning chains. Click the "Switch to Pose Mode" button. Select the start bone in the chain and select the "Chain From Bone" button. This will create a chain group and node structure automatically. Repeat this for each chain you want to have on the armature.
+After you've created at least a chain header and chain settings object, you can start assigning chains. Click the "Switch to Pose Mode" button. Select the start bone in the chain and select the "Chain From Bone" button. This will create a chain group and node structure automatically. Repeat this for each chain you want to have on the armature.
 
 ## Adding Collisions
 If you want to add collisions to the chain, select a bone, pick a shape and select "Collision From Bone". Sphere and Capsule are the most frequently used. For other shapes, the shape in the editor is not representative of how they'll act in game. Colliders from other chain files will 
@@ -60,6 +60,8 @@ Chain objects must be parented in a certain hierarchy or you will not be able ex
 Everything gets parented to header automatically, so the only objects you have to parent are the chain settings and chain groups.
 
 The error messages will tell you exactly what's wrong with the chain structure.
+
+You can view the errors by going to Window > Toggle System Console.
 
 Refer to the image below for how the file should look.
 
@@ -87,14 +89,16 @@ Refer to the image below for how the file should look.
 # Real Time Chain Settings Editing
 Chain settings can be edited in game using Enhanced Model Viewer. This is very useful for fine tuning chain settings. 
 
-To edit chains in real time, open the RE Framework menu with Insert. Navigate to Script Generated UI > Enhanced Model Viewer > Collection. Click "Scan All". This should give a list of game objects. Look under the children section of the player object and find the object with the chain you're editing. In the components section of the object, there will be an entry named "Chain". Open it and expand the chain Group section. Then pick a group and enable custom settings. You can now edit the chain settings and see it's effect in real time. These changes are not permanent. Find suitable values and copy them into the editor. **Do not close the custom settings window or change areas. If you do, the settings will reset back to default.** Note that using EMV  to edit chains can interfere with reloading chain files. You may have to restart the game for chain files to be able to reload.
+https://github.com/alphazolam/EMV-Engine
+
+To edit chains in real time, open the RE Framework menu with Insert. Navigate to Script Generated UI > Collection. Click "Scan All". This should give a list of game objects. Look under the children section of the player object and find the object with the chain you're editing. In the Object section of the object, there will be an entry named "via.motion.Chain". Open it and expand the chain Group section. Then pick a group and enable custom settings. You can now edit the chain settings and see it's effect in real time. These changes are not permanent. Find suitable values and copy them into the editor. **Do not close the custom settings window or change areas. If you do, the settings will reset back to default.** Note that using EMV to edit chains can interfere with reloading chain files. You may have to restart the game for chain files to be able to reload.
 
 # Real Time Collision Editing
 Chain collision object settings can be edited in game using the Chain Viewer under Developer Tools in RE Framework. 
 
 This is useful for tweaking collisions to behave more nicely. 
 
-The radius and position can be changed to see how they behave. Once suitable values are found, copy them into the editor. "Pos" is named "Collision Offset" in the editor, "Pair Pos" is "End Collision Offset".
+The radius and position can be changed to see how they behave. Once suitable values are found, copy them into the editor. "Offset" is named "Collision Offset" in the editor, "Pair Offset" is "End Collision Offset".
 
 # Creating Presets
 Presets can be creating by selecting a chain object and pressing the "Save Selected As Preset" button. Presets are saved to the folder where the editor is installed. They can be shared freely, just be sure to keep the preset folder structure if you distribute them so that they don't get installed to the wrong place.
