@@ -36,7 +36,7 @@ Once you have your chain bones on the armature, go into object mode. On the righ
 To get started, create a Chain Header. Most of the time, the default settings are fine so it does not be configured.
 
 ## Create Chain / Wind Settings
-After creating a chain Header, create a chain settings object. It will be parented to the header automatically. Apply a preset in the RE Chain menu or configure the chain settings the way you want it. If you want wind to affect the chain, create a wind settings object. Parent the chain settings to the wind settings object by holding shift and dragging it onto wind settings object. Configure as needed or apply a preset.
+After creating a chain Header, create a chain settings object. It will be parented to the header automatically. Apply a preset in the RE Chain menu or configure the chain settings the way you want it. If you want wind to affect the chain, create a wind settings object. Parent the chain settings to the wind settings object by holding shift and dragging it onto wind settings object. Configure as needed or apply a preset. You do not have to set the ID values for wind settings or chain settings. Conflicting IDs will be fixed upon export.
 
 ## Creating Chains
 After you've created at least a chain header and chain settings object, you can start assigning chains. Click the "Switch to Pose Mode" button. Select the start bone in the chain and select the "Chain From Bone" button. This will create a chain group and node structure automatically. Repeat this for each chain you want to have on the armature.
