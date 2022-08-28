@@ -81,6 +81,8 @@ You can view the errors by going to Window > Toggle System Console.
 
 Refer to the image below for how the file should look.
 
+![ChainHierarchy.png](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/img/guides/models/REChainEditor/ChainHierarchy.png)
+
 # Frequently Used Chain Settings
 
 **Gravity (Chain Settings)** - Can be tweaked to acheive a wide variety of effects
