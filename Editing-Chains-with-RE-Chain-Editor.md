@@ -55,6 +55,8 @@ Lastly you'll want to configure angle limits on the nodes. This process involves
 
 ## Chain Hierarchy / Exporting
 
+Export the file by going to **File > Export > RE Chain**
+
 Chain objects must be parented in a certain hierarchy or you will not be able export the file.
 
 Everything gets parented to header automatically, so the only objects you have to parent are the chain settings and chain groups.
