@@ -24,6 +24,14 @@
 
 </details>
 
+# Model Editing
+<details>
+  <summary>Model Tutorials</summary>
+
+  * [Editing Chains with RE Chain Editor](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Editing-Chains-with-RE-Chain-Editor)
+
+</details>
+
 # Effects Editing
 <details>
   <summary>EFX Tutorials</summary>
