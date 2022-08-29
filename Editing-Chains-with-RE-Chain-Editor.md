@@ -49,7 +49,7 @@ After you've created at least a chain header and chain settings object, you can 
 ### Adding Collisions
 ![AddingCollisions.png](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/img/guides/models/REChainEditor/AddingCollisions.png)
 
-If you want to add collisions to the chain, select a bone, pick a shape and select "Collision From Bone". Sphere and Capsule are the most frequently used. For other shapes, the shape in the editor is not representative of how they'll act in game. Colliders from other chain files will 
+If you want to add collisions to the chain, select a bone, pick a shape and select "Collision From Bone". Sphere and Capsule are the most frequently used. For other shapes, the shape in the editor is not representative of how they'll act in game. Colliders from other chain files will not interact with other files.
 
 ### Staying Organized
 
@@ -85,7 +85,7 @@ Refer to the image below for how the file should look.
 
 # Frequently Used Chain Settings
 
-**Gravity (Chain Settings)** - Can be tweaked to acheive a wide variety of effects
+**Gravity (Chain Settings)** - Can be tweaked to achieve a wide variety of effects
 
 **Damping (Chain Settings)** - Reduces movement of chains
 
@@ -95,7 +95,7 @@ Refer to the image below for how the file should look.
 
 **Attribute Flags (Chain Group)** - Sets how chain groups interact with colliders and each other.
 
-**Angle Limit Radius (Chain Node)** - Set on each chain Node. Determines how much the node can deviate from it's start position.
+**Angle Limit Radius (Chain Node)** - Set on each chain node. Determines how much the node can deviate from it's start position.
 
 **Angle Limit Mode (Chain Node)** - Set on chain nodes. Determines how the angle Limit is applied to the node.
 
