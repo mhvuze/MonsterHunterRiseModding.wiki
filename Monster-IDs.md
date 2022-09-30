@@ -89,7 +89,7 @@
 | EmType072_00 | 00000048 | EnemyIndex083 | 83 | Shagaru Magala |
 | EmType077_00 | 0000004D | EnemyIndex084 | 84 | Seregios |
 | EmType081_00 | 00000051 | EnemyIndex085 | 85 | Astalos |
-|  |  | EnemyIndex086 | 86 |  |
+| EmType082_02 | 00000252 | EnemyIndex086 | 86 |  |
 | EmType089_05 | 00000559 | EnemyIndex087 | 87 | Scorned Magnamalo |
 | EmType090_01 | 0000015A | EnemyIndex088 | 88 | Blood Orange Bishaten |
 | EmType093_01 | 0000015D | EnemyIndex089 | 89 | Aurora Somnacanth |
@@ -101,7 +101,7 @@
 | EmType134_00 | 00000086 | EnemyIndex095 | 95 | Garangolm |
 | EmType135_00 | 00000087 | EnemyIndex096 | 96 | Gaismagorm |
 | EmType136_00 | 00000088 | EnemyIndex097 | 97 | Espinas |
-|  |  | EnemyIndex098 | 98 |  |
+| EmType136_01 | 00000188 | EnemyIndex098 | 98 | Flaming Espinas |
 | EmsType005_00 | 00001005 | EnemyIndex099 | 99 | Hornetaur |
 | EmsType006_00 | 00001006 | EnemyIndex100 | 100 | Vespoid |
 | EmsType009_00 | 00001009 | EnemyIndex101 | 101 | Velociprey |
@@ -111,7 +111,7 @@
 | EmsType093_00 | 0000105D | EnemyIndex105 | 105 | Gowngoat |
 | EmsType094_00 | 0000105E | EnemyIndex106 | 106 | Boggi |
 |  |  | EnemyIndex107 | 107 |  |
-|  |  | EnemyIndex108 | 108 |  |
+| EmType025_08 | 00000819 | EnemyIndex108 | 108 | Risen Chameleos |
 |  |  | EnemyIndex109 | 109 |  |
 |  |  | EnemyIndex110 | 110 |  |
 |  |  | EnemyIndex111 | 111 |  |
