@@ -1179,6 +1179,13 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68159586 | 04100862 | 1158 | 04100862 | Purple Mizutsune Tail | Material | Others |
 | 68159587 | 04100863 | 1159 | 04100863 | Distilled Bubblefoam | Material | Others |
 | 68159588 | 04100864 | 1160 | 04100864 | Mizutsune Mantle | Material | Others |
+| 68159589 | 04100865 | 1161 | 04100865 | Violet Mizu Shard | Material | Others |
+| 68159590 | 04100866 | 1162 | 04100866 | Violet Mizu Whitefell | Material | Others |
+| 68159591 | 04100867 | 1163 | 04100867 | Violet Mizu Hardclaw | Material | Others |
+| 68159592 | 04100868 | 1164 | 04100868 | Violet Mizu Fin | Material | Others |
+| 68159593 | 04100869 | 1165 | 04100869 | Violet Mizu Tail | Material | Others |
+| 68159594 | 0410086A | 1166 | 0410086A | White Synovial Fluid | Material | Others |
+| 68159595 | 0410086B | 1167 | 0410086B | Violet Mizu Mantle | Material | Others |
 | 68159596 | 0410086C | 1168 | 0410086C | Shimmering Shard | Material | Others |
 | 68159597 | 0410086D | 1169 | 0410086D | Glittering Shell | Material | Others |
 | 68159598 | 0410086E | 1170 | 0410086E | Valstrax Talon | Material | Others |
@@ -1420,6 +1427,13 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160260 | 04100B04 | 1406 | 04100B04 | Lucent Narga Tailspear | Material | Others |
 | 68160261 | 04100B05 | 1407 | 04100B05 | Lucent Narga Razor | Material | Others |
 | 68160262 | 04100B06 | 1408 | 04100B06 | Cloudy Moonshard | Material | Others |
+| 68160263 | 04100B07 | 1409 | 04100B07 | Flaming Espinas Shard | Material | Others |
+| 68160264 | 04100B08 | 1410 | 04100B08 | Flaming Espinas Cortex | Material | Others |
+| 68160265 | 04100B09 | 1411 | 04100B09 | Flaming Espinas Surspike | Material | Others |
+| 68160266 | 04100B0A | 1412 | 04100B0A | Flaming Espinas Sulfur | Material | Others |
+| 68160267 | 04100B0B | 1413 | 04100B0B | Flaming Espinas Hardhorn | Material | Others |
+| 68160268 | 04100B0C | 1414 | 04100B0C | Flaming Espinas Mantle | Material | Others |
+| 68160269 | 04100B0D | 1415 | 04100B0D | Flaming Espinas Lash | Material | Others |
 | 68159824 | 04100950 | 1416 | 04100950 | Heavy Rathian Scrap | OffcutsMaterial | Others |
 | 68157499 | 0410003B | 1417 | 0410003B | #Rejected# | Material | Others |
 | 68159826 | 04100952 | 1418 | 04100952 | Heavy Rathalos Scrap | OffcutsMaterial | Others |
@@ -1574,6 +1588,8 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68159934 | 041009BE | 1567 | 041009BE | Aurora Somnacanth Scroll | Antique | Others |
 | 68159935 | 041009BF | 1568 | 041009BF | Pyre Rakna-Kadaki Scroll | Antique | Others |
 | 68159936 | 041009C0 | 1569 | 041009C0 | Magma Almudron Scroll | Antique | Others |
+| 68159937 | 041009C1 | 1570 | 041009C1 | Flaming Espinas Scroll | Antique | Others |
+| 68159938 | 041009C2 | 1571 | 041009C2 | Violet Mizutsune Scroll | Antique | Others |
 | 68159939 | 041009C3 | 1572 | 041009C3 | Lucent Nargacuga Scroll | Antique | Others |
 | 68159940 | 041009C4 | 1573 | 041009C4 | Gold Rathian Scroll | Antique | Others |
 | 68159941 | 041009C5 | 1574 | 041009C5 | Silver Rathalos Scroll | Antique | Others |
@@ -1886,6 +1902,8 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160316 | 04100B3C | 1888 | 04100B3C | Afflicted Dire Scale | Material | Others |
 | 68160317 | 04100B3D | 1889 | 04100B3D | Afflicted Dire Bone | Material | Others |
 | 68160318 | 04100B3E | 1890 | 04100B3E | Afflicted Dire Horn | Material | Others |
+| 68160319 | 04100B3F | 1891 | 04100B3F | Afflicted Dire Shell | Material | Others |
+| 68160320 | 04100B40 | 1892 | 04100B40 | Afflicted Dire Claw | Material | Others |
 | 68160324 | 04100B44 | 1896 | 04100B44 | Afflicted Hardbone | Material | Others |
 | 68160325 | 04100B45 | 1897 | 04100B45 | Afflicted Hide+ | Material | Others |
 | 68160326 | 04100B46 | 1898 | 04100B46 | Afflicted Monster Hardbone | Material | Others |
@@ -1894,7 +1912,25 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160329 | 04100B49 | 1901 | 04100B49 | Afflicted Carapace | Material | Others |
 | 68160330 | 04100B4A | 1902 | 04100B4A | Afflicted Fang+ | Material | Others |
 | 68160331 | 04100B4B | 1903 | 04100B4B | Afflicted Claw+ | Material | Others |
+| 68160332 | 04100B4C | 1904 | 04100B4C | Afflicted Dire Scale+ | Material | Others |
+| 68160333 | 04100B4D | 1905 | 04100B4D | Afflicted Dire Hardbone | Material | Others |
+| 68160334 | 04100B4E | 1906 | 04100B4E | Afflicted Dire Horn+ | Material | Others |
+| 68160335 | 04100B4F | 1907 | 04100B4F | Afflicted Dire Carapace | Material | Others |
+| 68160336 | 04100B50 | 1908 | 04100B50 | Afflicted Dire Claw+ | Material | Others |
 | 68160340 | 04100B54 | 1912 | 04100B54 | Investigation Coin | Material | Others |
+| 68160341 | 04100B55 | 1913 | 04100B55 | Afflicted Slogbone | Material | Others |
+| 68160342 | 04100B56 | 1914 | 04100B56 | Afflicted Thickhide | Material | Others |
+| 68160343 | 04100B57 | 1915 | 04100B57 | Afflicted Monster Slogbone | Material | Others |
+| 68160344 | 04100B58 | 1916 | 04100B58 | Afflicted Pure Blood | Material | Others |
+| 68160345 | 04100B59 | 1917 | 04100B59 | Afflicted Shard | Material | Others |
+| 68160346 | 04100B5A | 1918 | 04100B5A | Afflicted Cortex | Material | Others |
+| 68160347 | 04100B5B | 1919 | 04100B5B | Afflicted Hardfang | Material | Others |
+| 68160348 | 04100B5C | 1920 | 04100B5C | Afflicted Hardclaw | Material | Others |
+| 68160359 | 04100B67 | 1931 | 04100B67 | Steam Ticket | Material | Others |
 | 68160364 | 04100B6C | 1936 | 04100B6C | Crimson Crystal Ticket | Material | Others |
-| 68160396 | 04100B8C | 1968 | 04100B8C | Marionette Spider | Consume | Drink |
-
+| 68160366 | 04100B6E | 1938 | 04100B6E | Ocean Ticket | Material | Others |
+| 68160367 | 04100B6F | 1939 | 04100B6F | Glasses Ticket | Material | Others |
+| 68160373 | 04100B75 | 1945 | 04100B75 | Goocoo Plush (Raincoat) | Antique | Others |
+| 68160374 | 04100B76 | 1946 | 04100B76 | Poogie Plush (Emperor's Duds) | Antique | Others |
+| 68160381 | 04100B7D | 1953 | 04100B7D | Chameleos Risegem | Material | Others |
+| 68160387 | 04100B83 | 1959 | 04100B83 | Risen Chameleos Scroll | Antique | Others |
