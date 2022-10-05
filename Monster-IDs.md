@@ -89,7 +89,7 @@
 | EmType072_00 | 00000048 | EnemyIndex083 | 83 | Shagaru Magala |
 | EmType077_00 | 0000004D | EnemyIndex084 | 84 | Seregios |
 | EmType081_00 | 00000051 | EnemyIndex085 | 85 | Astalos |
-| EmType082_02 | 00000252 | EnemyIndex086 | 86 |  |
+| EmType082_02 | 00000252 | EnemyIndex086 | 86 | Violet Mizutsune |
 | EmType089_05 | 00000559 | EnemyIndex087 | 87 | Scorned Magnamalo |
 | EmType090_01 | 0000015A | EnemyIndex088 | 88 | Blood Orange Bishaten |
 | EmType093_01 | 0000015D | EnemyIndex089 | 89 | Aurora Somnacanth |
