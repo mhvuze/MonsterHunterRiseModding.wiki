@@ -112,31 +112,32 @@
 | 109 | Pl_EquipSkill_108 | Wind Alignment |
 | 110 | Pl_EquipSkill_109 | Thunder Alignment |
 | 111 | Pl_EquipSkill_110 | Stormsoul |
-| 112 | Pl_EquipSkill_200 | Unknown |
-| 113 | Pl_EquipSkill_201 | Blood Rite |
-| 114 | Pl_EquipSkill_202 | Dereliction |
-| 115 | Pl_EquipSkill_203 | Furious |
-| 116 | Pl_EquipSkill_204 | Mail of Hellfire |
-| 117 | Pl_EquipSkill_205 | Coalescence |
-| 118 | Pl_EquipSkill_206 | Bloodlust |
-| 119 | Pl_EquipSkill_207 | Defiance |
-| 120 | Pl_EquipSkill_208 | Sneak Attack |
-| 122 | Pl_EquipSkill_209 | Unknown |
-| 123 | Pl_EquipSkill_210 | Redirection |
-| 124 | Pl_EquipSkill_211 | Spiribird's Call |
-| 125 | Pl_EquipSkill_212 | Charge Master |
-| 126 | Pl_EquipSkill_213 | Foray |
-| 127 | Pl_EquipSkill_214 | Tune-Up |
-| 128 | Pl_EquipSkill_215 | Grinder (S) |
-| 129 | Pl_EquipSkill_216 | Bladescale Hone |
-| 133 | Pl_EquipSkill_217 | Guts |
-| 130 | Pl_EquipSkill_218 | Wall Runner (Boost) |
-| 131 | Pl_EquipSkill_219 | Element Exploit |
-| 132 | Pl_EquipSkill_220 | Chain Crit |
-| 134 | Pl_EquipSkill_221 | Quick Breath |
-| 135 | Pl_EquipSkill_222 | Status Trigger |
-| 136 | Pl_EquipSkill_223 | Unknown |
-| 121 | Pl_EquipSkill_224 | Adrenaline Rush |
+| 112 | Pl_EquipSkill_200 | Blood Rite |
+| 113 | Pl_EquipSkill_201 | Dereliction |
+| 114 | Pl_EquipSkill_202 | Furious |
+| 115 | Pl_EquipSkill_203 | Mail of Hellfire |
+| 116 | Pl_EquipSkill_204 | Coalescence |
+| 117 | Pl_EquipSkill_205 | Bloodlust |
+| 118 | Pl_EquipSkill_206 | Defiance |
+| 119 | Pl_EquipSkill_207 | Sneak Attack |
+| 120 | Pl_EquipSkill_208 | Adrenaline Rush |
+| 122 | Pl_EquipSkill_209 | Redirection |
+| 123 | Pl_EquipSkill_210 | Spiribird's Call |
+| 124 | Pl_EquipSkill_211 | Charge Master |
+| 125 | Pl_EquipSkill_212 | Foray |
+| 126 | Pl_EquipSkill_213 | Tune-Up |
+| 127 | Pl_EquipSkill_214 | Grinder (S) |
+| 128 | Pl_EquipSkill_215 | Bladescale Hone |
+| 129 | Pl_EquipSkill_216 | Wall Runner (Boost) |
+| 133 | Pl_EquipSkill_217 | Quick Breath |
+| 130 | Pl_EquipSkill_218 | Element Exploit |
+| 131 | Pl_EquipSkill_219 | Burst |
+| 132 | Pl_EquipSkill_220 | Guts |
+| 134 | Pl_EquipSkill_221 | Status Trigger |
+| 135 | Pl_EquipSkill_222 | Intrepid Heart |
+| 136 | Pl_EquipSkill_223 | Buildup Boost |
+| 121 | Pl_EquipSkill_224 | Embolden |
+
 
 # Rampage Skill IDs
 | Rampage<br>Skill ID | Inner Enum Name | Skill Name |
