@@ -1896,3 +1896,5 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68160331 | 04100B4B | 1903 | 04100B4B | Afflicted Claw+ | Material | Others |
 | 68160340 | 04100B54 | 1912 | 04100B54 | Investigation Coin | Material | Others |
 | 68160364 | 04100B6C | 1936 | 04100B6C | Crimson Crystal Ticket | Material | Others |
+| 68160396 | 04100B8C | 1968 | 04100B8C | Marionette Spider | Consume | Drink |
+
