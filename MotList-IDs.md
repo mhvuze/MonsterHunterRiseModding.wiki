@@ -1,6 +1,8 @@
 **plc_Emotion_003.motlist**
 
 Contributed by Yian Konchu#3380 (MrNiggles).
+
+(Last 3 digits are mot IDs, so 003_001 = mot ID 1, 003_027 = mot ID 27)
 |Motlist ID             |Action                                          |
 |-----------------------|------------------------------------------------|
 |003_001                |Greeting                                        |
