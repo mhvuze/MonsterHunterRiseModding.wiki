@@ -1,3 +1,158 @@
+**plc_Emotion_003.motlist**
+
+Contributed by Yian Konchu#3380 (MrNiggles).
+|Motlist ID             |Action                                          |
+|-----------------------|------------------------------------------------|
+|003_001                |Greeting                                        |
+|003_002                |Wave Start                                      |
+|003_003_Loop           |Wave Loop                                       |
+|003_004                |Applaud Start                                   |
+|003_005_Loop           |Applaud Loop                                    |
+|003_006                |Good Work                                       |
+|003_008                |Point                                           |
+|003_010                |Call Start                                      |
+|003_011_Loop           |Call Loop                                       |
+|003_012                |Woohoo Start                                    |
+|003_013_Loop           |Woohoo Loop                                     |
+|003_014                |Joy 1 Start                                     |
+|003_015_Loop           |Joy 1 Loop                                      |
+|003_016                |Taunt Start                                     |
+|003_017_Loop           |Taunt Loop                                      |
+|003_018                |Stop Stop Stop Start                            |
+|003_019_Loop           |Stop Stop Stop Loop                             |
+|003_020                |High Five                                       |
+|003_022                |Refuse                                          |
+|003_024                |Apologize                                       |
+|003_026                |Show Off 1 Start                                |
+|003_027_Loop           |Show Off 1 Loop                                 |
+|003_028                |Show Off 1 End                                  |
+|003_029                |Show Off 2 Start                                |
+|003_030_Loop           |Show Off 2 Loop                                 |
+|003_031                |Show Off 2 End                                  |
+|003_032                |Oh Yeah Start                                   |
+|003_033_Loop           |Oh Yeah Loop                                    |
+|003_040                |Shadowbox Start                                 |
+|003_041_Loop           |Shadowbox Loop                                  |
+|003_042                |Shadowbox End                                   |
+|003_043                |Crossed Arms Start                              |
+|003_044_Loop           |Crossed Arms Loop                               |
+|003_045                |Crossed Arms End                                |
+|003_051                |Remorse Start                                   |
+|003_052_Loop           |Remorse Loop                                    |
+|003_053                |Remorse End                                     |
+|003_055                |For Honor Start                                 |
+|003_056_Loop           |For Honor Loop                                  |
+|003_057                |For Honor End                                   |
+|003_058                |Spirit Fingers Start                            |
+|003_059_Loop           |Spirit Fingers Loop                             |
+|003_060                |Spirit Fingers End                              |
+|003_061                |Spirit Fingers End 2 (Other Side)               |
+|003_062                |Prance Start                                    |
+|003_063_Loop           |Prance Loop                                     |
+|003_064                |Regret Start                                    |
+|003_065_Loop           |Regret Loop                                     |
+|003_066                |Kneel Start                                     |
+|003_067_Loop           |Kneel Loop                                      |
+|003_068                |Kneel End                                       |
+|003_069                |OMG Start                                       |
+|003_070_Loop           |#NAME?                                          |
+|003_071                |Bow                                             |
+|003_072                |Genuflect                                       |
+|003_073_Loop           |Genuflect Loop                                  |
+|003_074                |Flourish                                        |
+|003_075_Loop           |Flourish Loop                                   |
+|003_076                |Flourish End                                    |
+|003_077                |Shock                                           |
+|003_078                |Have Fun                                        |
+|003_079_Loop           |Have Fun Loop                                   |
+|003_080                |Have Fun End                                    |
+|003_081                |LOL Start                                       |
+|003_082_Loop           |LOL Loop                                        |
+|003_083                |LOL End                                         |
+|003_087                |Morale Boost Start                              |
+|003_088_Loop           |Morale Boost Loop                               |
+|003_089                |Morale Boost End                                |
+|003_090                |Ponder Start                                    |
+|003_091_Loop           |Ponder Loop                                     |
+|003_092                |Ponder End                                      |
+|003_100                |Standing To Sitting On Bench                    |
+|003_102                |Sitting On Bench To Standing Back Up            |
+|003_105                |Wave End                                        |
+|003_106                |Applaud End                                     |
+|003_107                |Taunt End                                       |
+|003_108                |OMG End                                         |
+|003_109                |Genuflect End                                   |
+|003_110                |Warm Up Start                                   |
+|003_111_Loop           |Warm Up Loop (Hands Up In The Air)              |
+|003_112                |Warm Up (Transition From 111 To 113)            |
+|003_113_Loop           |Warm Up Loop (X Arms And Bent Legs)             |
+|003_114_Loop           |Warm Up Flex                                    |
+|003_115                |Warm Up Transition (114 To 116)                 |
+|003_116_Loop           |Warm Up Potion Loop                             |
+|003_117                |Warm Up Pickaxe                                 |
+|003_118                |Warm Up Pickaxe                                 |
+|003_119                |Warm Up Pickaxe                                 |
+|003_120                |Warm Up Transition (119 To 121)                 |
+|003_121                |Warm Up Pick Up Start                           |
+|003_122_Loop           |Warm Up Pick Up Loop                            |
+|003_123                |Warm Up Bow Pull                                |
+|003_124                |Warm Up Start (Climbing Left/Right Motion?)     |
+|003_125_Loop           |Warm Up Loop (Climbing Left/Right Motion?)      |
+|003_126                |Transition From 125 To 127                      |
+|003_127                |Warm Up Sharpen                                 |
+|003_128                |Warm Up Sharpen                                 |
+|003_129                |Warm Up Hammer                                  |
+|003_130                |Warm Up Hammer                                  |
+|003_131                |Warm Up Hammer                                  |
+|003_132                |Warm Up Transition (131 To 133)                 |
+|003_133_Loop           |Warm Up Jumps                                   |
+|003_134                |Warm Up Transition (From 133 To 135)            |
+|003_135                | Warm Up Transition (To 136, X Arms To Standing)|
+|003_136                |Warm Up End                                     |
+|003_291 To 003_355     |Palico/Palamute Interactions                    |
+|003_400_Loop ~ 405_Loop|Cutsey Pose                                     |
+|003_406_Loop ~ 411_Loop|Powerful Pose                                   |
+|003_412_Loop ~ 417_Loop|Location Pose                                   |
+|003_418_Loop ~ 423_Loop|Group Pose                                      |
+|003_424_Loop ~ 429_Loop|Brawny Pose                                     |
+|003_430_Loop ~ 435_Loop|Heroic Pose                                     |
+|003_436_Loop ~ 441_Loop|Dancing Pose                                    |
+|003_442_Loop ~ 447_Loop|GS Weapon Pose (Base Game)                      |
+|003_448_Loop ~ 453_Loop|SnS Weapon Pose (Base Game)                     |
+|003_454_Loop ~ 459_Loop|DB Weapon Pose (Base Game)                      |
+|003_460_Loop ~ 465_Loop|LS Weapon Pose (Base Game)                      |
+|003_466_Loop ~ 471_Loop|Hammer Weapon Pose (Base Game)                  |
+|003_472_Loop ~ 477_Loop|HH Weapon Pose (Base Game)                      |
+|003_478_Loop ~ 483_Loop|Lance Weapon Pose (Base Game)                   |
+|003_484_Loop ~ 489_Loop|GL Weapon Pose (Base Game)                      |
+|003_490_Loop ~ 495_Loop|SA Weapon Pose (Base Game)                      |
+|003_496_Loop ~ 501_Loop|CB Weapon Pose (Base Game)                      |
+|003_502_Loop ~ 507_Loop|IG Weapon Pose (Base Game)                      |
+|003_508_Loop ~ 513_Loop|Bow Weapon Pose (Base Game)                     |
+|003_514_Loop ~ 519_Loop|HBG Weapon Pose (Base Game)                     |
+|003_520_Loop ~ 525_Loop|LBG Weapon Pose (Base Game)                     |
+|003_526_Loop ~ 531_Loop|Cool Pose                                       |
+|003_533_Loop ~ 536_Loop|Cutesy Pose 2                                   |
+|003_538_Loop ~ 543_Loop|Noble Pose                                      |
+|003_544_Loop ~ 549_Loop|Dancing Pose 2                                  |
+|003_552_Loop ~ 555_Loop|Heroic Pose 2                                   |
+|003_556_Loop ~ 558_Loop|GS Weapon Pose 2                                |
+|003_559_Loop ~ 561_Loop|SnS Weapon Pose 2                               |
+|003_562_Loop ~ 564_Loop|DB Weapon Pose 2                                |
+|003_565_Loop ~ 567_Loop|LS Weapon Pose 2                                |
+|003_568_Loop ~ 570_Loop|Hammer Weapon Pose 2                            |
+|003_571_Loop ~ 573_Loop|HH Weapon Pose 2                                |
+|003_574_Loop ~ 576_Loop|Lance Weapon Pose 2                             |
+|003_577_Loop ~ 579_Loop|GL Weapon Pose 2                                |
+|003_580_Loop ~ 582_Loop|SA Weapon Pose 2                                |
+|003_583_Loop ~ 585_Loop|CB Weapon Pose 2                                |
+|003_586_Loop ~ 588_Loop|IG Weapon Pose 2                                |
+|003_589_Loop ~ 591_Loop|Bow Weapon Pose 2                               |
+|003_592_Loop ~ 594_Loop|HBG Weapon Pose 2                               |
+|003_595_Loop ~ 597_Loop|LBG Weapon Pose 2                               |
+
+
+
 ## Charge Blade
 Contributed by ampo#7188
 |MotList ID|Action Description    |
@@ -403,3 +558,26 @@ Contributed by Yian Konchu#3380 (MrNiggles).
 |[208] 610 |whetstone motion end (sword mode)|
 |[209] 611_Loop|whestone start, used when sharpening from sheathed state|
 
+## Misc. Motlist Contents
+
+Contributed by Yian Konchu#3380 (MrNiggles).
+|File Name              |Contents                                        |
+|-----------------------|------------------------------------------------|
+|plc_DLCv1_019.motlist  |Fanfare, High Five Gestures, Attack Poses, Hurt Poses|
+|plc_DLCv2_020.motlist  |Ninjutsu, Delightful Dance Gestures, Idol Poses |
+|plc_DLCv3_021.motlist  |Blow A Kiss Gesture, Using The Wall Poses, Hide Poses|
+|plc_DLCv4_022.motlist  |Play Possum, Traditional Dance Gestures         |
+|plc_DLCv5_023.motlist  |Mew Mew Gestures                                |
+|plc_DLCv6_024.motlist  |Akuma Gestures And Poses                        |
+|plc_DLCv7_025.motlist  |Arthur                                          |
+|plc_DLCv8_026.motlist  |Wirebug Poses, Arthur (Has Same Motions As DLCv7_025)|
+|plc_DLCv9_027.motlist  |Kunai Poses                                     |
+|plc_DLCv10_028.motlist |Hot And Cold Poses                              |
+|plc_DLCv11_029.motlist |Sitting Poses                                   |
+|plc_DLCv12_030.motlist |Heart Poses                                     |
+|plc_DLCv13_031.motlist |Running Poses                                   |
+|plc_DLCv14_033.motlist |Graceful Dance Gestures, Chase Poses            |
+|plc_DLCv15_034.motlist |It's Over Gestures, For The Fans Gestures, MC Poses, Delightful Poses|
+|plc_DX_018.motlist     |Base Game Deluxe Gestures And Poses (Jumping, Samurai...)|
+|plc_DXv2_032.motlist   |Aim Gestures, Fight Poses                       |
+|plc_Edit_014.motlist   |Character Creation Motions (The Ones Used For Testing Voices)|
