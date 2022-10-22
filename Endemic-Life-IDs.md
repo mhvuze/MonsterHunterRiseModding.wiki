@@ -38,3 +38,12 @@ Contributed by Yian Konchu#3380 (MrNiggles)
 |ec037|cutterfly             |
 |ec038|gust crab             |
 |ec041|ring from sonic collab|
+|ec050                  |Regalfin         |
+|ec051                  |Gargolda         |
+|ec052                  |Slicercrab       |
+|ec053                  |Spearsquid       |
+|ec054                  |Thornytoad       |
+|ec055                  |Starburst Bug    |
+|ec056                  |Gold/Ruby Wirebug|
+|ec057                  |Marionette Spider|
+
