@@ -14,10 +14,10 @@ Contributed by Yian Konchu#3380 (MrNiggles).
 |003_008                |Point                                           |
 |003_010                |Call Start                                      |
 |003_011_Loop           |Call Loop                                       |
-|003_012                |Woohoo Start                                    |
-|003_013_Loop           |Woohoo Loop                                     |
-|003_014                |Joy 1 Start                                     |
-|003_015_Loop           |Joy 1 Loop                                      |
+|003_012                |Joy 1 Start                                     |
+|003_013_Loop           |Joy 1 Loop                                      |
+|003_014                |Joy 2 Start                                     |
+|003_015_Loop           |Joy 2 Loop                                      |
 |003_016                |Taunt Start                                     |
 |003_017_Loop           |Taunt Loop                                      |
 |003_018                |Stop Stop Stop Start                            |
@@ -31,8 +31,8 @@ Contributed by Yian Konchu#3380 (MrNiggles).
 |003_029                |Show Off 2 Start                                |
 |003_030_Loop           |Show Off 2 Loop                                 |
 |003_031                |Show Off 2 End                                  |
-|003_032                |Oh Yeah Start                                   |
-|003_033_Loop           |Oh Yeah Loop                                    |
+|003_032                |Woohoo Start                                    |
+|003_033_Loop           |Woohoo Loop                                     |
 |003_040                |Shadowbox Start                                 |
 |003_041_Loop           |Shadowbox Loop                                  |
 |003_042                |Shadowbox End                                   |
