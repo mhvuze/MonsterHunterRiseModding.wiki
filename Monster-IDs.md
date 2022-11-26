@@ -110,13 +110,13 @@
 | EmsType092_01 | 0000115C | EnemyIndex104 | 104 | Pyrantula |
 | EmsType093_00 | 0000105D | EnemyIndex105 | 105 | Gowngoat |
 | EmsType094_00 | 0000105E | EnemyIndex106 | 106 | Boggi |
-|  |  | EnemyIndex107 | 107 |  |
+| EmType024_08 | 00000818 | EnemyIndex107 | 107 | Risen Kushala Daora |
 | EmType025_08 | 00000819 | EnemyIndex108 | 108 | Risen Chameleos |
-|  |  | EnemyIndex109 | 109 |  |
+| EmType027_08 | 0000081B | EnemyIndex109 | 109 | Risen Teostra |
 |  |  | EnemyIndex110 | 110 |  |
 |  |  | EnemyIndex111 | 111 |  |
 |  |  | EnemyIndex112 | 112 |  |
-|  |  | EnemyIndex113 | 113 |  |
+| EmType071_05 | 00000547 | EnemyIndex113 | 113 | Chaotic Gore Magala |
 |  |  | EnemyIndex114 | 114 |  |
 |  |  | EnemyIndex115 | 115 |  |
 |  |  | EnemyIndex116 | 116 |  |
