@@ -44,25 +44,25 @@
 | 08100017 | W_GreatSword_023 | 0810000B | G_Swd050 | 9 | Kamura Cleaver IV |
 | 08100018 | W_GreatSword_024 | 0810000B | G_Swd050 | 10 | Kamura Cleaver V |
 | 08100019 | W_GreatSword_025 | 0810000B | G_Swd050 | 11 | Kamura Ninja Cleaver |
-| 0810001A | W_GreatSword_026 | 0810002C | G_Swd086 | 271 | Rampage Cleaver I |
-| 0810001B | W_GreatSword_027 | 0810002C | G_Swd086 | 272 | Rampage Cleaver II |
-| 0810001C | W_GreatSword_028 | 0810002C | G_Swd086 | 273 | Rampage Cleaver III |
-| 0810001D | W_GreatSword_029 | 0810002C | G_Swd086 | 276 | Rampage Cleaver S |
-| 0810001E | W_GreatSword_030 | 08100018 | G_Swd063 | 253 | Frozen Speartuna I |
-| 0810001F | W_GreatSword_031 | 08100018 | G_Swd063 | 254 | Frozen Speartuna II |
-| 08100020 | W_GreatSword_032 | 08100018 | G_Swd063 | 255 | Freezer Speartuna |
-| 08100021 | W_GreatSword_033 | 0810002D | G_Swd087 | 258 | Ninja Parasol I |
-| 08100022 | W_GreatSword_034 | 0810002D | G_Swd087 | 259 | Ninja Parasol II |
-| 08100023 | W_GreatSword_035 | 0810002D | G_Swd087 | 260 | Dragonslayer Parasol |
-| 08100024 | W_GreatSword_036 | 0810001A | G_Swd065 | 263 | Cat's Soul I |
-| 08100025 | W_GreatSword_037 | 0810001A | G_Swd065 | 264 | Cat's Soul II |
-| 08100026 | W_GreatSword_038 | 0810001A | G_Swd065 | 265 | Cat's Curse |
-| 08100027 | W_GreatSword_039 | 08100019 | G_Swd064 | 243 | Wyvern's Perch I |
-| 08100028 | W_GreatSword_040 | 08100019 | G_Swd064 | 244 | Wyvern's Perch II |
-| 08100029 | W_GreatSword_041 | 08100019 | G_Swd064 | 245 | Roguish Deathcap |
-| 0810002A | W_GreatSword_042 | 08100029 | G_Swd083 | 248 | Sleepy Shellblade I |
-| 0810002B | W_GreatSword_043 | 08100029 | G_Swd083 | 249 | Sleepy Shellblade II |
-| 0810002C | W_GreatSword_044 | 08100029 | G_Swd083 | 250 | Soporific Shellblade |
+| 0810001A | W_GreatSword_026 | 0810002C | G_Swd086 | 272 | Rampage Cleaver I |
+| 0810001B | W_GreatSword_027 | 0810002C | G_Swd086 | 273 | Rampage Cleaver II |
+| 0810001C | W_GreatSword_028 | 0810002C | G_Swd086 | 274 | Rampage Cleaver III |
+| 0810001D | W_GreatSword_029 | 0810002C | G_Swd086 | 277 | Rampage Cleaver S |
+| 0810001E | W_GreatSword_030 | 08100018 | G_Swd063 | 254 | Frozen Speartuna I |
+| 0810001F | W_GreatSword_031 | 08100018 | G_Swd063 | 255 | Frozen Speartuna II |
+| 08100020 | W_GreatSword_032 | 08100018 | G_Swd063 | 256 | Freezer Speartuna |
+| 08100021 | W_GreatSword_033 | 0810002D | G_Swd087 | 259 | Ninja Parasol I |
+| 08100022 | W_GreatSword_034 | 0810002D | G_Swd087 | 260 | Ninja Parasol II |
+| 08100023 | W_GreatSword_035 | 0810002D | G_Swd087 | 261 | Dragonslayer Parasol |
+| 08100024 | W_GreatSword_036 | 0810001A | G_Swd065 | 264 | Cat's Soul I |
+| 08100025 | W_GreatSword_037 | 0810001A | G_Swd065 | 265 | Cat's Soul II |
+| 08100026 | W_GreatSword_038 | 0810001A | G_Swd065 | 266 | Cat's Curse |
+| 08100027 | W_GreatSword_039 | 08100019 | G_Swd064 | 244 | Wyvern's Perch I |
+| 08100028 | W_GreatSword_040 | 08100019 | G_Swd064 | 245 | Wyvern's Perch II |
+| 08100029 | W_GreatSword_041 | 08100019 | G_Swd064 | 246 | Roguish Deathcap |
+| 0810002A | W_GreatSword_042 | 08100029 | G_Swd083 | 249 | Sleepy Shellblade I |
+| 0810002B | W_GreatSword_043 | 08100029 | G_Swd083 | 250 | Sleepy Shellblade II |
+| 0810002C | W_GreatSword_044 | 08100029 | G_Swd083 | 251 | Soporific Shellblade |
 | 0810002D | W_GreatSword_045 | 0810000C | G_Swd051 | 51 | Izuchi Blade I |
 | 0810002E | W_GreatSword_046 | 0810000C | G_Swd051 | 52 | Izuchi Blade II |
 | 0810002F | W_GreatSword_047 | 0810000C | G_Swd051 | 53 | Snapper Blade |
@@ -81,13 +81,13 @@
 | 0810003C | W_GreatSword_060 | 08100011 | G_Swd056 | 17 | Gossblade I |
 | 0810003D | W_GreatSword_061 | 08100011 | G_Swd056 | 18 | Gossblade II |
 | 0810003E | W_GreatSword_062 | 08100011 | G_Swd056 | 19 | Abominable Great Sword |
-| 0810003F | W_GreatSword_063 | 08100012 | G_Swd057 | 220 | Azure Elder Great Sword I |
-| 08100040 | W_GreatSword_064 | 08100012 | G_Swd057 | 221 | Azure Elder Great Sword II |
-| 08100041 | W_GreatSword_065 | 08100012 | G_Swd057 | 222 | Abyssal Galeblade |
-| 08100042 | W_GreatSword_066 | 08100013 | G_Swd058 | 224 | Thunderbolt Great Sword I |
-| 08100043 | W_GreatSword_067 | 08100013 | G_Swd058 | 225 | Abyssal Storm Cleaver |
-| 08100044 | W_GreatSword_068 | 0810002A | G_Swd084 | 239 | Redwing Claymore I |
-| 08100045 | W_GreatSword_069 | 0810002A | G_Swd084 | 240 | Reddnaught Claymore |
+| 0810003F | W_GreatSword_063 | 08100012 | G_Swd057 | 221 | Azure Elder Great Sword I |
+| 08100040 | W_GreatSword_064 | 08100012 | G_Swd057 | 222 | Azure Elder Great Sword II |
+| 08100041 | W_GreatSword_065 | 08100012 | G_Swd057 | 223 | Abyssal Galeblade |
+| 08100042 | W_GreatSword_066 | 08100013 | G_Swd058 | 225 | Thunderbolt Great Sword I |
+| 08100043 | W_GreatSword_067 | 08100013 | G_Swd058 | 226 | Abyssal Storm Cleaver |
+| 08100044 | W_GreatSword_068 | 0810002A | G_Swd084 | 240 | Redwing Claymore I |
+| 08100045 | W_GreatSword_069 | 0810002A | G_Swd084 | 241 | Reddnaught Claymore |
 | 08100046 | W_GreatSword_070 | 0810001B | G_Swd066 | 198 | Snowclad I |
 | 08100047 | W_GreatSword_071 | 0810001B | G_Swd066 | 199 | Snowclad II |
 | 08100048 | W_GreatSword_072 | 0810001B | G_Swd066 | 200 | Lagombi Charlotte |
@@ -136,20 +136,20 @@
 | 08100073 | W_GreatSword_115 | 08100025 | G_Swd078 | 167 | Quarrel Hornsword I |
 | 08100074 | W_GreatSword_116 | 08100025 | G_Swd078 | 168 | Quarrel Hornsword II |
 | 08100075 | W_GreatSword_117 | 08100025 | G_Swd078 | 169 | Feud Hornsword |
-| 08100076 | W_GreatSword_118 | 08100000 | G_Swd001 | 227 | Icesteel Edge I |
-| 08100077 | W_GreatSword_119 | 08100000 | G_Swd001 | 228 | Daora's Decimator |
-| 08100078 | W_GreatSword_120 | 08100026 | G_Swd079 | 231 | Teostra Blade I |
-| 08100079 | W_GreatSword_121 | 08100026 | G_Swd079 | 232 | King Teostra Blade |
-| 0810007A | W_GreatSword_122 | 08100027 | G_Swd080 | 235 | Grand Shamshir I |
-| 0810007B | W_GreatSword_123 | 08100027 | G_Swd080 | 236 | Foreboding Shamshir |
-| 0810007C | W_GreatSword_124 | 08100028 | G_Swd081 | 214 | Demon Rod I |
-| 0810007D | W_GreatSword_125 | 08100028 | G_Swd081 | 215 | Demon Rod II |
-| 0810007E | W_GreatSword_126 | 08100028 | G_Swd081 | 216 | Great Demon Rod |
+| 08100076 | W_GreatSword_118 | 08100000 | G_Swd001 | 228 | Icesteel Edge I |
+| 08100077 | W_GreatSword_119 | 08100000 | G_Swd001 | 229 | Daora's Decimator |
+| 08100078 | W_GreatSword_120 | 08100026 | G_Swd079 | 232 | Teostra Blade I |
+| 08100079 | W_GreatSword_121 | 08100026 | G_Swd079 | 233 | King Teostra Blade |
+| 0810007A | W_GreatSword_122 | 08100027 | G_Swd080 | 236 | Grand Shamshir I |
+| 0810007B | W_GreatSword_123 | 08100027 | G_Swd080 | 237 | Foreboding Shamshir |
+| 0810007C | W_GreatSword_124 | 08100028 | G_Swd081 | 215 | Demon Rod I |
+| 0810007D | W_GreatSword_125 | 08100028 | G_Swd081 | 216 | Demon Rod II |
+| 0810007E | W_GreatSword_126 | 08100028 | G_Swd081 | 217 | Great Demon Rod |
 | 0810007F | W_GreatSword_127 | 0810001C | G_Swd067 | 173 | Hack Blade I |
 | 08100080 | W_GreatSword_128 | 0810001C | G_Swd067 | 174 | Hack Blade II |
 | 08100081 | W_GreatSword_129 | 0810001C | G_Swd067 | 175 | Jaggi Greatblade |
-| 08100082 | W_GreatSword_130 | 0810002C | G_Swd086 | 274 | Rampage Cleaver IV |
-| 08100083 | W_GreatSword_131 | 0810002C | G_Swd086 | 275 | Rampage Cleaver V |
+| 08100082 | W_GreatSword_130 | 0810002C | G_Swd086 | 275 | Rampage Cleaver IV |
+| 08100083 | W_GreatSword_131 | 0810002C | G_Swd086 | 276 | Rampage Cleaver V |
 | 08100084 | W_GreatSword_132 | 0810002E | G_Swd088 | 1 | Defender Great Sword I |
 | 08100085 | W_GreatSword_133 | 0810002E | G_Swd088 | 2 | Champion Great Sword |
 | 0810012C | W_GreatSword_300 | 0810002F | G_Swd100 | 12 | Kamura Warrior Cleaver |
@@ -255,37 +255,37 @@
 | 08100193 | W_GreatSword_403 | 08100010 | G_Swd055 | 206 | Sinister Shadowblade+ |
 | 08100194 | W_GreatSword_404 | 08100010 | G_Swd055 | 207 | Mighty Soulquencher |
 | 08100195 | W_GreatSword_405 | 0810003A | G_Swd111 | 208 | Azure Blaze Great Sword |
-| 08100196 | W_GreatSword_406 | 08100028 | G_Swd081 | 217 | Great Demon Rod+ |
-| 08100197 | W_GreatSword_407 | 08100028 | G_Swd081 | 218 | Great Demon Hot Rod |
-| 08100198 | W_GreatSword_408 | 08100012 | G_Swd057 | 223 | Skysplit Hurricane |
-| 0810019A | W_GreatSword_410 | 08100013 | G_Swd058 | 226 | Skysplit Thunderstorm |
-| 0810019C | W_GreatSword_412 | 08100000 | G_Swd001 | 229 | Daora's Decimator+ |
-| 0810019D | W_GreatSword_413 | 08100000 | G_Swd001 | 230 | Daora's Tughril Beg |
-| 0810019E | W_GreatSword_414 | 08100026 | G_Swd079 | 233 | King Teostra Blade+ |
-| 0810019F | W_GreatSword_415 | 08100026 | G_Swd079 | 234 | Teostra del Sol |
-| 081001A0 | W_GreatSword_416 | 08100027 | G_Swd080 | 237 | Foreboding Shamshir+ |
-| 081001A1 | W_GreatSword_417 | 08100027 | G_Swd080 | 238 | Dreaded Shamshir |
-| 081001A2 | W_GreatSword_418 | 0810002A | G_Swd084 | 241 | Crimson Vastwing |
+| 08100196 | W_GreatSword_406 | 08100028 | G_Swd081 | 218 | Great Demon Rod+ |
+| 08100197 | W_GreatSword_407 | 08100028 | G_Swd081 | 219 | Great Demon Hot Rod |
+| 08100198 | W_GreatSword_408 | 08100012 | G_Swd057 | 224 | Skysplit Hurricane |
+| 0810019A | W_GreatSword_410 | 08100013 | G_Swd058 | 227 | Skysplit Thunderstorm |
+| 0810019C | W_GreatSword_412 | 08100000 | G_Swd001 | 230 | Daora's Decimator+ |
+| 0810019D | W_GreatSword_413 | 08100000 | G_Swd001 | 231 | Daora's Tughril Beg |
+| 0810019E | W_GreatSword_414 | 08100026 | G_Swd079 | 234 | King Teostra Blade+ |
+| 0810019F | W_GreatSword_415 | 08100026 | G_Swd079 | 235 | Teostra del Sol |
+| 081001A0 | W_GreatSword_416 | 08100027 | G_Swd080 | 238 | Foreboding Shamshir+ |
+| 081001A1 | W_GreatSword_417 | 08100027 | G_Swd080 | 239 | Dreaded Shamshir |
+| 081001A2 | W_GreatSword_418 | 0810002A | G_Swd084 | 242 | Crimson Vastwing |
 | 081001A3 | W_GreatSword_419 | 08100035 | G_Swd106 | 209 | Schattenstolz |
 | 081001A4 | W_GreatSword_420 | 08100035 | G_Swd106 | 210 | Schattenstolz+ |
 | 081001A5 | W_GreatSword_421 | 08100035 | G_Swd106 | 211 | Verhängnisstolz |
 | 081001A6 | W_GreatSword_422 | 08100036 | G_Swd107 | 212 | L'Apothéose |
 | 081001A7 | W_GreatSword_423 | 08100036 | G_Swd107 | 213 | L'Origine |
-| 081001A8 | W_GreatSword_424 | 0810003F | G_Swd116 | 242 | Abyssal Eruption |
-| 081001A9 | W_GreatSword_425 | 08100033 | G_Swd104 | 219 | Demonlord Goldrod |
-| 081001AA | W_GreatSword_426 | 08100019 | G_Swd064 | 246 | Roguish Deathcap+ |
-| 081001AB | W_GreatSword_427 | 08100019 | G_Swd064 | 247 | Lordly Deathcap |
-| 081001AC | W_GreatSword_428 | 08100029 | G_Swd083 | 251 | Soporific Shellblade+ |
-| 081001AD | W_GreatSword_429 | 08100029 | G_Swd083 | 252 | Dreamdiver |
-| 081001AE | W_GreatSword_430 | 08100018 | G_Swd063 | 256 | Freezer Speartuna+ |
-| 081001AF | W_GreatSword_431 | 08100018 | G_Swd063 | 257 | Xiphias Gladius |
-| 081001B0 | W_GreatSword_432 | 0810002D | G_Swd087 | 261 | Dragondance Parasol |
-| 081001B1 | W_GreatSword_433 | 0810002D | G_Swd087 | 262 | Dragondance Parasol+ |
-| 081001B2 | W_GreatSword_434 | 0810001A | G_Swd065 | 266 | Cat's Curse+ |
-| 081001B3 | W_GreatSword_435 | 0810001A | G_Swd065 | 267 | Cat's King |
-| 081001B4 | W_GreatSword_436 | 08100042 | G_Swd119 | 268 | Royal Order's Great Sword |
-| 081001B6 | W_GreatSword_438 | 08100042 | G_Swd119 | 269 | Royal Order's Great Sword+ |
-| 081001B7 | W_GreatSword_439 | 08100043 | G_Swd120 | 270 | Antique Machina GS |
+| 081001A8 | W_GreatSword_424 | 0810003F | G_Swd116 | 243 | Abyssal Eruption |
+| 081001A9 | W_GreatSword_425 | 08100033 | G_Swd104 | 220 | Demonlord Goldrod |
+| 081001AA | W_GreatSword_426 | 08100019 | G_Swd064 | 247 | Roguish Deathcap+ |
+| 081001AB | W_GreatSword_427 | 08100019 | G_Swd064 | 248 | Lordly Deathcap |
+| 081001AC | W_GreatSword_428 | 08100029 | G_Swd083 | 252 | Soporific Shellblade+ |
+| 081001AD | W_GreatSword_429 | 08100029 | G_Swd083 | 253 | Dreamdiver |
+| 081001AE | W_GreatSword_430 | 08100018 | G_Swd063 | 257 | Freezer Speartuna+ |
+| 081001AF | W_GreatSword_431 | 08100018 | G_Swd063 | 258 | Xiphias Gladius |
+| 081001B0 | W_GreatSword_432 | 0810002D | G_Swd087 | 262 | Dragondance Parasol |
+| 081001B1 | W_GreatSword_433 | 0810002D | G_Swd087 | 263 | Dragondance Parasol+ |
+| 081001B2 | W_GreatSword_434 | 0810001A | G_Swd065 | 267 | Cat's Curse+ |
+| 081001B3 | W_GreatSword_435 | 0810001A | G_Swd065 | 268 | Cat's King |
+| 081001B4 | W_GreatSword_436 | 08100042 | G_Swd119 | 269 | Royal Order's Great Sword |
+| 081001B6 | W_GreatSword_438 | 08100042 | G_Swd119 | 270 | Royal Order's Great Sword+ |
+| 081001B7 | W_GreatSword_439 | 08100043 | G_Swd120 | 271 | Antique Machina GS |
 | 081001B8 | W_GreatSword_440 | 0810003C | G_Swd113 | 15 | Duke's Claymore |
 | 081001B9 | W_GreatSword_441 | 0810003C | G_Swd113 | 16 | Decapitator Schneiden |
 | 081001BA | W_GreatSword_442 | 08100041 | G_Swd118 | 154 | Kaktus Kraft |
@@ -294,8 +294,9 @@
 | 081001C7 | W_GreatSword_455 | 0810002E | G_Swd088 | 3 | Champion Great Sword II |
 | 081001C8 | W_GreatSword_456 | 0810002E | G_Swd088 | 4 | Champion Great Sword III |
 | 081001C9 | W_GreatSword_457 | 0810002E | G_Swd088 | 5 | Guardian Great Sword |
-| 081001CD | W_GreatSword_461 | 08100044 | G_Swd121 | 290 | Lost Code: Asca |
-
+| 081001CD | W_GreatSword_461 | 08100044 | G_Swd121 | 291 | Lost Code: Asca |
+| 081001CE | W_GreatSword_462 | 08100046 | G_Swd123 | 214 | Anfang/Fin |
+| 081001CF | W_GreatSword_463 | 08100045 | G_Swd122 | 292 | Stuffed Rathalos |
 # Sword & Shield
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -308,8 +309,8 @@
 | 08200006 | W_ShortSword_006 | 08200006 | S_Swd019 | 77 | Iron Beater I |
 | 08200007 | W_ShortSword_007 | 08200006 | S_Swd019 | 78 | Iron Beater II |
 | 08200008 | W_ShortSword_008 | 08200006 | S_Swd019 | 79 | Smithy's Pride |
-| 08200009 | W_ShortSword_009 | 08200013 | S_Swd059 | 268 | Ninja Sword I |
-| 0820000A | W_ShortSword_010 | 08200013 | S_Swd059 | 269 | Hi Ninja Sword |
+| 08200009 | W_ShortSword_009 | 08200013 | S_Swd059 | 269 | Ninja Sword I |
+| 0820000A | W_ShortSword_010 | 08200013 | S_Swd059 | 270 | Hi Ninja Sword |
 | 0820000B | W_ShortSword_011 | 08200014 | S_Swd060 | 88 | Odyssey Blade I |
 | 0820000C | W_ShortSword_012 | 08200014 | S_Swd060 | 89 | Odyssey Blade II |
 | 0820000D | W_ShortSword_013 | 08200014 | S_Swd060 | 90 | Master Odyssey |
@@ -328,16 +329,16 @@
 | 0820001A | W_ShortSword_026 | 0820000A | S_Swd050 | 9 | Kamura Sword IV |
 | 0820001B | W_ShortSword_027 | 0820000A | S_Swd050 | 10 | Kamura Sword V |
 | 0820001C | W_ShortSword_028 | 0820000A | S_Swd050 | 11 | Kamura Ninja Sword |
-| 0820001D | W_ShortSword_029 | 0820002E | S_Swd089 | 275 | Rampage Sword I |
-| 0820001E | W_ShortSword_030 | 0820002E | S_Swd089 | 276 | Rampage Sword II |
-| 0820001F | W_ShortSword_031 | 0820002E | S_Swd089 | 277 | Rampage Sword III |
-| 08200020 | W_ShortSword_032 | 0820002E | S_Swd089 | 280 | Rampage Sword S |
-| 08200021 | W_ShortSword_033 | 08200016 | S_Swd063 | 263 | Catspaw I |
-| 08200022 | W_ShortSword_034 | 08200016 | S_Swd063 | 264 | Catspaw II |
-| 08200023 | W_ShortSword_035 | 08200016 | S_Swd063 | 265 | Catburglar |
-| 08200024 | W_ShortSword_036 | 0820002D | S_Swd088 | 258 | Sleepy Shellsword I |
-| 08200025 | W_ShortSword_037 | 0820002D | S_Swd088 | 259 | Sleepy Shellsword II |
-| 08200026 | W_ShortSword_038 | 0820002D | S_Swd088 | 260 | Waking Nightmare |
+| 0820001D | W_ShortSword_029 | 0820002E | S_Swd089 | 276 | Rampage Sword I |
+| 0820001E | W_ShortSword_030 | 0820002E | S_Swd089 | 277 | Rampage Sword II |
+| 0820001F | W_ShortSword_031 | 0820002E | S_Swd089 | 278 | Rampage Sword III |
+| 08200020 | W_ShortSword_032 | 0820002E | S_Swd089 | 281 | Rampage Sword S |
+| 08200021 | W_ShortSword_033 | 08200016 | S_Swd063 | 264 | Catspaw I |
+| 08200022 | W_ShortSword_034 | 08200016 | S_Swd063 | 265 | Catspaw II |
+| 08200023 | W_ShortSword_035 | 08200016 | S_Swd063 | 266 | Catburglar |
+| 08200024 | W_ShortSword_036 | 0820002D | S_Swd088 | 259 | Sleepy Shellsword I |
+| 08200025 | W_ShortSword_037 | 0820002D | S_Swd088 | 260 | Sleepy Shellsword II |
+| 08200026 | W_ShortSword_038 | 0820002D | S_Swd088 | 261 | Waking Nightmare |
 | 08200027 | W_ShortSword_039 | 0820000B | S_Swd051 | 188 | Izuchi Sickle I |
 | 08200028 | W_ShortSword_040 | 0820000B | S_Swd051 | 189 | Izuchi Sickle II |
 | 08200029 | W_ShortSword_041 | 0820000B | S_Swd051 | 190 | Snapper Sickle |
@@ -353,13 +354,13 @@
 | 08200033 | W_ShortSword_051 | 0820000F | S_Swd055 | 182 | Mincing Blade I |
 | 08200034 | W_ShortSword_052 | 0820000F | S_Swd055 | 183 | Mincing Blade II |
 | 08200035 | W_ShortSword_053 | 0820000F | S_Swd055 | 184 | Chef's Knife |
-| 08200036 | W_ShortSword_054 | 08200010 | S_Swd056 | 239 | Azure Elder Sword I |
-| 08200037 | W_ShortSword_055 | 08200010 | S_Swd056 | 240 | Azure Elder Sword II |
-| 08200038 | W_ShortSword_056 | 08200010 | S_Swd056 | 241 | Abyssal Gale Shredder |
-| 08200039 | W_ShortSword_057 | 08200011 | S_Swd057 | 243 | Thunderbolt Sword I |
-| 0820003A | W_ShortSword_058 | 08200011 | S_Swd057 | 244 | Abyssal Storm Shredder |
-| 0820003B | W_ShortSword_059 | 0820002C | S_Swd087 | 254 | Redwing Swiftblade I |
-| 0820003C | W_ShortSword_060 | 0820002C | S_Swd087 | 255 | Vermilion Orgul |
+| 08200036 | W_ShortSword_054 | 08200010 | S_Swd056 | 240 | Azure Elder Sword I |
+| 08200037 | W_ShortSword_055 | 08200010 | S_Swd056 | 241 | Azure Elder Sword II |
+| 08200038 | W_ShortSword_056 | 08200010 | S_Swd056 | 242 | Abyssal Gale Shredder |
+| 08200039 | W_ShortSword_057 | 08200011 | S_Swd057 | 244 | Thunderbolt Sword I |
+| 0820003A | W_ShortSword_058 | 08200011 | S_Swd057 | 245 | Abyssal Storm Shredder |
+| 0820003B | W_ShortSword_059 | 0820002C | S_Swd087 | 255 | Redwing Swiftblade I |
+| 0820003C | W_ShortSword_060 | 0820002C | S_Swd087 | 256 | Vermilion Orgul |
 | 0820003D | W_ShortSword_061 | 08200017 | S_Swd064 | 173 | Brash Buddies I |
 | 0820003E | W_ShortSword_062 | 08200017 | S_Swd064 | 174 | Brash Buddies II |
 | 0820003F | W_ShortSword_063 | 08200017 | S_Swd064 | 175 | Cocky Comrades |
@@ -428,15 +429,15 @@
 | 0820007E | W_ShortSword_126 | 08200029 | S_Swd084 | 167 | Studded Club I |
 | 0820007F | W_ShortSword_127 | 08200029 | S_Swd084 | 168 | Studded Club II |
 | 08200080 | W_ShortSword_128 | 08200029 | S_Swd084 | 169 | Spiked Bat |
-| 08200081 | W_ShortSword_129 | 0820002A | S_Swd085 | 246 | Icesteel Dagger I |
-| 08200082 | W_ShortSword_130 | 0820002A | S_Swd085 | 247 | Daora's Razor |
-| 08200083 | W_ShortSword_131 | 08200000 | S_Swd001 | 250 | Teostra's Spada I |
-| 08200084 | W_ShortSword_132 | 08200000 | S_Swd001 | 251 | Teostra's Emblem |
-| 08200085 | W_ShortSword_133 | 0820002B | S_Swd086 | 233 | Rajang Club I |
-| 08200086 | W_ShortSword_134 | 0820002B | S_Swd086 | 234 | Rajang Club II |
-| 08200087 | W_ShortSword_135 | 0820002B | S_Swd086 | 235 | Banned Rajang Club |
-| 08200088 | W_ShortSword_136 | 0820002E | S_Swd089 | 278 | Rampage Sword IV |
-| 08200089 | W_ShortSword_137 | 0820002E | S_Swd089 | 279 | Rampage Sword V |
+| 08200081 | W_ShortSword_129 | 0820002A | S_Swd085 | 247 | Icesteel Dagger I |
+| 08200082 | W_ShortSword_130 | 0820002A | S_Swd085 | 248 | Daora's Razor |
+| 08200083 | W_ShortSword_131 | 08200000 | S_Swd001 | 251 | Teostra's Spada I |
+| 08200084 | W_ShortSword_132 | 08200000 | S_Swd001 | 252 | Teostra's Emblem |
+| 08200085 | W_ShortSword_133 | 0820002B | S_Swd086 | 234 | Rajang Club I |
+| 08200086 | W_ShortSword_134 | 0820002B | S_Swd086 | 235 | Rajang Club II |
+| 08200087 | W_ShortSword_135 | 0820002B | S_Swd086 | 236 | Banned Rajang Club |
+| 08200088 | W_ShortSword_136 | 0820002E | S_Swd089 | 279 | Rampage Sword IV |
+| 08200089 | W_ShortSword_137 | 0820002E | S_Swd089 | 280 | Rampage Sword V |
 | 0820008A | W_ShortSword_138 | 08200030 | S_Swd091 | 1 | Defender Sword I |
 | 0820008B | W_ShortSword_139 | 08200030 | S_Swd091 | 2 | Champion Sword |
 | 0820012C | W_ShortSword_300 | 08200031 | S_Swd100 | 12 | Kamura Warrior Sword |
@@ -547,31 +548,31 @@
 | 08200198 | W_ShortSword_408 | 0820000E | S_Swd054 | 225 | Sinister Shadekeeper+ |
 | 08200199 | W_ShortSword_409 | 0820000E | S_Swd054 | 226 | Tormented Shadekeeper |
 | 0820019A | W_ShortSword_410 | 0820003C | S_Swd111 | 227 | Spirit Stealer |
-| 0820019B | W_ShortSword_411 | 0820002B | S_Swd086 | 236 | Banned Rajang Club+ |
-| 0820019C | W_ShortSword_412 | 0820002B | S_Swd086 | 237 | Cursed Rajang Club |
-| 0820019D | W_ShortSword_413 | 08200010 | S_Swd056 | 242 | Windchaser |
-| 0820019F | W_ShortSword_415 | 08200011 | S_Swd057 | 245 | Atomic Mind |
-| 082001A1 | W_ShortSword_417 | 0820002A | S_Swd085 | 248 | Daora's Razor+ |
-| 082001A2 | W_ShortSword_418 | 0820002A | S_Swd085 | 249 | Daora's Maelstrom |
-| 082001A3 | W_ShortSword_419 | 08200000 | S_Swd001 | 252 | Teostra's Emblem+ |
-| 082001A4 | W_ShortSword_420 | 08200000 | S_Swd001 | 253 | Teostra's Medal |
-| 082001A5 | W_ShortSword_421 | 0820002C | S_Swd087 | 256 | Gates of Heaven |
+| 0820019B | W_ShortSword_411 | 0820002B | S_Swd086 | 237 | Banned Rajang Club+ |
+| 0820019C | W_ShortSword_412 | 0820002B | S_Swd086 | 238 | Cursed Rajang Club |
+| 0820019D | W_ShortSword_413 | 08200010 | S_Swd056 | 243 | Windchaser |
+| 0820019F | W_ShortSword_415 | 08200011 | S_Swd057 | 246 | Atomic Mind |
+| 082001A1 | W_ShortSword_417 | 0820002A | S_Swd085 | 249 | Daora's Razor+ |
+| 082001A2 | W_ShortSword_418 | 0820002A | S_Swd085 | 250 | Daora's Maelstrom |
+| 082001A3 | W_ShortSword_419 | 08200000 | S_Swd001 | 253 | Teostra's Emblem+ |
+| 082001A4 | W_ShortSword_420 | 08200000 | S_Swd001 | 254 | Teostra's Medal |
+| 082001A5 | W_ShortSword_421 | 0820002C | S_Swd087 | 257 | Gates of Heaven |
 | 082001A6 | W_ShortSword_422 | 08200037 | S_Swd106 | 228 | Sucher-Ankh |
 | 082001A7 | W_ShortSword_423 | 08200037 | S_Swd106 | 229 | Sucher-Ankh+ |
 | 082001A8 | W_ShortSword_424 | 08200037 | S_Swd106 | 230 | Sieger-Ankh |
 | 082001A9 | W_ShortSword_425 | 08200038 | S_Swd107 | 231 | Le Détecteur |
 | 082001AA | W_ShortSword_426 | 08200038 | S_Swd107 | 232 | Le Limier |
-| 082001AB | W_ShortSword_427 | 08200041 | S_Swd116 | 257 | Abyssal Sunburst |
-| 082001AC | W_ShortSword_428 | 08200035 | S_Swd104 | 238 | Demonlord Bludgeon |
-| 082001AD | W_ShortSword_429 | 0820002D | S_Swd088 | 261 | Waking Nightmare+ |
-| 082001AE | W_ShortSword_430 | 0820002D | S_Swd088 | 262 | Dreamwaver |
-| 082001AF | W_ShortSword_431 | 08200016 | S_Swd063 | 266 | Catburglar+ |
-| 082001B0 | W_ShortSword_432 | 08200016 | S_Swd063 | 267 | Catlike Tread |
-| 082001B1 | W_ShortSword_433 | 08200013 | S_Swd059 | 270 | Hi Ninja Sword+ |
-| 082001B2 | W_ShortSword_434 | 08200013 | S_Swd059 | 271 | Ninja Master Sword |
-| 082001B3 | W_ShortSword_435 | 08200044 | S_Swd119 | 272 | Royal Order's Sword |
-| 082001B5 | W_ShortSword_437 | 08200044 | S_Swd119 | 273 | Royal Order's Sword+ |
-| 082001B6 | W_ShortSword_438 | 08200045 | S_Swd120 | 274 | Antique Machina SS |
+| 082001AB | W_ShortSword_427 | 08200041 | S_Swd116 | 258 | Abyssal Sunburst |
+| 082001AC | W_ShortSword_428 | 08200035 | S_Swd104 | 239 | Demonlord Bludgeon |
+| 082001AD | W_ShortSword_429 | 0820002D | S_Swd088 | 262 | Waking Nightmare+ |
+| 082001AE | W_ShortSword_430 | 0820002D | S_Swd088 | 263 | Dreamwaver |
+| 082001AF | W_ShortSword_431 | 08200016 | S_Swd063 | 267 | Catburglar+ |
+| 082001B0 | W_ShortSword_432 | 08200016 | S_Swd063 | 268 | Catlike Tread |
+| 082001B1 | W_ShortSword_433 | 08200013 | S_Swd059 | 271 | Hi Ninja Sword+ |
+| 082001B2 | W_ShortSword_434 | 08200013 | S_Swd059 | 272 | Ninja Master Sword |
+| 082001B3 | W_ShortSword_435 | 08200044 | S_Swd119 | 273 | Royal Order's Sword |
+| 082001B5 | W_ShortSword_437 | 08200044 | S_Swd119 | 274 | Royal Order's Sword+ |
+| 082001B6 | W_ShortSword_438 | 08200045 | S_Swd120 | 275 | Antique Machina SS |
 | 082001B7 | W_ShortSword_439 | 08200043 | S_Swd118 | 151 | Kaktus Gedeihen |
 | 082001B8 | W_ShortSword_440 | 08200033 | S_Swd102 | 105 | Platinum Dawn |
 | 082001B9 | W_ShortSword_441 | 08200032 | S_Swd101 | 147 | Lunatic Rose |
@@ -579,8 +580,9 @@
 | 082001C2 | W_ShortSword_450 | 08200030 | S_Swd091 | 3 | Champion Sword II |
 | 082001C3 | W_ShortSword_451 | 08200030 | S_Swd091 | 4 | Champion Sword III |
 | 082001C4 | W_ShortSword_452 | 08200030 | S_Swd091 | 5 | Guardian Sword |
-| 082001C8 | W_ShortSword_456 | 08200046 | S_Swd121 | 291 | Lost Code: Carnhan |
-
+| 082001C8 | W_ShortSword_456 | 08200046 | S_Swd121 | 292 | Lost Code: Carnhan |
+| 082001C9 | W_ShortSword_457 | 08200048 | S_Swd123 | 233 | Lügen/Vérité |
+| 082001CA | W_ShortSword_458 | 08200047 | S_Swd122 | 293 | Stuffed Zinogre |
 # Hammer
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -617,20 +619,20 @@
 | 0830001E | W_Hammer_030 | 0830000A | Ham050 | 9 | Kamura Hammer IV |
 | 0830001F | W_Hammer_031 | 0830000A | Ham050 | 10 | Kamura Hammer V |
 | 08300020 | W_Hammer_032 | 0830000A | Ham050 | 11 | Kamura Ninja Hammer |
-| 08300021 | W_Hammer_033 | 0830002E | Ham089 | 283 | Rampage Hammer I |
-| 08300022 | W_Hammer_034 | 0830002E | Ham089 | 284 | Rampage Hammer II |
-| 08300023 | W_Hammer_035 | 0830002E | Ham089 | 285 | Rampage Hammer III |
-| 08300024 | W_Hammer_036 | 0830002E | Ham089 | 288 | Rampage Hammer S |
-| 08300025 | W_Hammer_037 | 08300019 | Ham065 | 264 | Teddybear I |
-| 08300026 | W_Hammer_038 | 08300019 | Ham065 | 265 | Teddybear II |
-| 08300027 | W_Hammer_039 | 08300019 | Ham065 | 266 | Sleepy Bear |
-| 08300028 | W_Hammer_040 | 0830001B | Ham068 | 269 | Graceful Death I |
-| 08300029 | W_Hammer_041 | 0830001B | Ham068 | 270 | Graceful Death II |
-| 0830002A | W_Hammer_042 | 0830001B | Ham068 | 271 | Graceful Death III |
-| 0830002B | W_Hammer_043 | 0830001B | Ham068 | 272 | Yadora Morte |
-| 0830002C | W_Hammer_044 | 0830001A | Ham066 | 275 | Pumpking I |
-| 0830002D | W_Hammer_045 | 0830001A | Ham066 | 276 | Pumpking II |
-| 0830002E | W_Hammer_046 | 0830001A | Ham066 | 277 | Jack-'o-lantern King |
+| 08300021 | W_Hammer_033 | 0830002E | Ham089 | 284 | Rampage Hammer I |
+| 08300022 | W_Hammer_034 | 0830002E | Ham089 | 285 | Rampage Hammer II |
+| 08300023 | W_Hammer_035 | 0830002E | Ham089 | 286 | Rampage Hammer III |
+| 08300024 | W_Hammer_036 | 0830002E | Ham089 | 289 | Rampage Hammer S |
+| 08300025 | W_Hammer_037 | 08300019 | Ham065 | 265 | Teddybear I |
+| 08300026 | W_Hammer_038 | 08300019 | Ham065 | 266 | Teddybear II |
+| 08300027 | W_Hammer_039 | 08300019 | Ham065 | 267 | Sleepy Bear |
+| 08300028 | W_Hammer_040 | 0830001B | Ham068 | 270 | Graceful Death I |
+| 08300029 | W_Hammer_041 | 0830001B | Ham068 | 271 | Graceful Death II |
+| 0830002A | W_Hammer_042 | 0830001B | Ham068 | 272 | Graceful Death III |
+| 0830002B | W_Hammer_043 | 0830001B | Ham068 | 273 | Yadora Morte |
+| 0830002C | W_Hammer_044 | 0830001A | Ham066 | 276 | Pumpking I |
+| 0830002D | W_Hammer_045 | 0830001A | Ham066 | 277 | Pumpking II |
+| 0830002E | W_Hammer_046 | 0830001A | Ham066 | 278 | Jack-'o-lantern King |
 | 0830002F | W_Hammer_047 | 0830000B | Ham051 | 201 | Izuchi Hammer I |
 | 08300030 | W_Hammer_048 | 0830000B | Ham051 | 202 | Izuchi Hammer II |
 | 08300031 | W_Hammer_049 | 0830000B | Ham051 | 203 | Snapper Hammer |
@@ -650,16 +652,16 @@
 | 0830003F | W_Hammer_063 | 08300010 | Ham056 | 30 | Almudron Hammer I |
 | 08300040 | W_Hammer_064 | 08300010 | Ham056 | 31 | Almudron Hammer II |
 | 08300041 | W_Hammer_065 | 08300010 | Ham056 | 32 | Doom Bringer Hammer |
-| 08300042 | W_Hammer_066 | 08300011 | Ham057 | 241 | Azure Elder Hammer I |
-| 08300043 | W_Hammer_067 | 08300011 | Ham057 | 242 | Azure Elder Hammer II |
-| 08300044 | W_Hammer_068 | 08300011 | Ham057 | 243 | Abyssal Gale Mauler |
-| 08300045 | W_Hammer_069 | 08300012 | Ham058 | 245 | Thunderbolt Hammer I |
-| 08300046 | W_Hammer_070 | 08300012 | Ham058 | 246 | Abyssal Storm Mauler |
-| 08300047 | W_Hammer_071 | 0830002D | Ham088 | 260 | Redwing Drill I |
-| 08300048 | W_Hammer_072 | 0830002D | Ham088 | 261 | Reddnaught Hammer |
-| 08300049 | W_Hammer_073 | 0830001C | Ham069 | 230 | Egg Hammer I |
-| 0830004A | W_Hammer_074 | 0830001C | Ham069 | 231 | Egg Hammer II |
-| 0830004B | W_Hammer_075 | 0830001C | Ham069 | 232 | Gargwa Hammer |
+| 08300042 | W_Hammer_066 | 08300011 | Ham057 | 242 | Azure Elder Hammer I |
+| 08300043 | W_Hammer_067 | 08300011 | Ham057 | 243 | Azure Elder Hammer II |
+| 08300044 | W_Hammer_068 | 08300011 | Ham057 | 244 | Abyssal Gale Mauler |
+| 08300045 | W_Hammer_069 | 08300012 | Ham058 | 246 | Thunderbolt Hammer I |
+| 08300046 | W_Hammer_070 | 08300012 | Ham058 | 247 | Abyssal Storm Mauler |
+| 08300047 | W_Hammer_071 | 0830002D | Ham088 | 261 | Redwing Drill I |
+| 08300048 | W_Hammer_072 | 0830002D | Ham088 | 262 | Reddnaught Hammer |
+| 08300049 | W_Hammer_073 | 0830001C | Ham069 | 231 | Egg Hammer I |
+| 0830004A | W_Hammer_074 | 0830001C | Ham069 | 232 | Egg Hammer II |
+| 0830004B | W_Hammer_075 | 0830001C | Ham069 | 233 | Gargwa Hammer |
 | 0830004C | W_Hammer_076 | 0830001D | Ham070 | 103 | Unbearable Hammer I |
 | 0830004D | W_Hammer_077 | 0830001D | Ham070 | 104 | Unbearable Hammer II |
 | 0830004E | W_Hammer_078 | 0830001D | Ham070 | 105 | Barbearic Hammer |
@@ -714,17 +716,17 @@
 | 0830007F | W_Hammer_127 | 08300029 | Ham083 | 138 | Diablos Hammer I |
 | 08300080 | W_Hammer_128 | 08300029 | Ham083 | 139 | Diablos Hammer II |
 | 08300081 | W_Hammer_129 | 08300029 | Ham083 | 140 | Diablos Tail |
-| 08300082 | W_Hammer_130 | 08300000 | Ham001 | 248 | Icesteel Hammer I |
-| 08300083 | W_Hammer_131 | 08300000 | Ham001 | 249 | Daora's Colossus |
-| 08300084 | W_Hammer_132 | 0830002A | Ham084 | 252 | Teostra Cratermaker I |
-| 08300085 | W_Hammer_133 | 0830002A | Ham084 | 253 | Teostra Cratergouger |
-| 08300086 | W_Hammer_134 | 0830002B | Ham085 | 256 | Genie's Expanse I |
-| 08300087 | W_Hammer_135 | 0830002B | Ham085 | 257 | Diamalto's Dream |
-| 08300088 | W_Hammer_136 | 0830002C | Ham086 | 235 | Mane Malice I |
-| 08300089 | W_Hammer_137 | 0830002C | Ham086 | 236 | Mane Malice II |
-| 0830008A | W_Hammer_138 | 0830002C | Ham086 | 237 | Mane Malice Rajang |
-| 0830008B | W_Hammer_139 | 0830002E | Ham089 | 286 | Rampage Hammer IV |
-| 0830008C | W_Hammer_140 | 0830002E | Ham089 | 287 | Rampage Hammer V |
+| 08300082 | W_Hammer_130 | 08300000 | Ham001 | 249 | Icesteel Hammer I |
+| 08300083 | W_Hammer_131 | 08300000 | Ham001 | 250 | Daora's Colossus |
+| 08300084 | W_Hammer_132 | 0830002A | Ham084 | 253 | Teostra Cratermaker I |
+| 08300085 | W_Hammer_133 | 0830002A | Ham084 | 254 | Teostra Cratergouger |
+| 08300086 | W_Hammer_134 | 0830002B | Ham085 | 257 | Genie's Expanse I |
+| 08300087 | W_Hammer_135 | 0830002B | Ham085 | 258 | Diamalto's Dream |
+| 08300088 | W_Hammer_136 | 0830002C | Ham086 | 236 | Mane Malice I |
+| 08300089 | W_Hammer_137 | 0830002C | Ham086 | 237 | Mane Malice II |
+| 0830008A | W_Hammer_138 | 0830002C | Ham086 | 238 | Mane Malice Rajang |
+| 0830008B | W_Hammer_139 | 0830002E | Ham089 | 287 | Rampage Hammer IV |
+| 0830008C | W_Hammer_140 | 0830002E | Ham089 | 288 | Rampage Hammer V |
 | 0830008D | W_Hammer_141 | 0830002F | Ham090 | 1 | Defender Hammer I |
 | 0830008E | W_Hammer_142 | 0830002F | Ham090 | 2 | Champion Hammer |
 | 0830012C | W_Hammer_300 | 08300030 | Ham100 | 12 | Kamura Warrior Hammer |
@@ -836,35 +838,35 @@
 | 08300196 | W_Hammer_406 | 0830000E | Ham054 | 222 | Sinister Shade Hammer+ |
 | 08300197 | W_Hammer_407 | 0830000E | Ham054 | 223 | Mighty Souldevourer |
 | 08300198 | W_Hammer_408 | 0830003A | Ham110 | 224 | Devil's Die |
-| 08300199 | W_Hammer_409 | 0830001C | Ham069 | 233 | Gargwa Hammer+ |
-| 0830019A | W_Hammer_410 | 0830001C | Ham069 | 234 | Gargegg Hammer |
-| 0830019B | W_Hammer_411 | 0830002C | Ham086 | 238 | Mane Malice Rajang+ |
-| 0830019C | W_Hammer_412 | 0830002C | Ham086 | 239 | Mane Master Rajang |
-| 0830019D | W_Hammer_413 | 08300011 | Ham057 | 244 | Skyfold Boldblow |
-| 0830019E | W_Hammer_414 | 08300012 | Ham058 | 247 | Skyfold Furyflash |
-| 0830019F | W_Hammer_415 | 08300000 | Ham001 | 250 | Daora's Colossus+ |
-| 083001A0 | W_Hammer_416 | 08300000 | Ham001 | 251 | Daora's Hyperborea |
-| 083001A1 | W_Hammer_417 | 0830002A | Ham084 | 254 | Teostra Cratergouger+ |
-| 083001A2 | W_Hammer_418 | 0830002A | Ham084 | 255 | Teostra de la Torre |
-| 083001A3 | W_Hammer_419 | 0830002B | Ham085 | 258 | Diamalto's Dream+ |
-| 083001A4 | W_Hammer_420 | 0830002B | Ham085 | 259 | Diamgolgo's Phantasm |
-| 083001A5 | W_Hammer_421 | 0830002D | Ham088 | 262 | Crimson Forcewing |
+| 08300199 | W_Hammer_409 | 0830001C | Ham069 | 234 | Gargwa Hammer+ |
+| 0830019A | W_Hammer_410 | 0830001C | Ham069 | 235 | Gargegg Hammer |
+| 0830019B | W_Hammer_411 | 0830002C | Ham086 | 239 | Mane Malice Rajang+ |
+| 0830019C | W_Hammer_412 | 0830002C | Ham086 | 240 | Mane Master Rajang |
+| 0830019D | W_Hammer_413 | 08300011 | Ham057 | 245 | Skyfold Boldblow |
+| 0830019E | W_Hammer_414 | 08300012 | Ham058 | 248 | Skyfold Furyflash |
+| 0830019F | W_Hammer_415 | 08300000 | Ham001 | 251 | Daora's Colossus+ |
+| 083001A0 | W_Hammer_416 | 08300000 | Ham001 | 252 | Daora's Hyperborea |
+| 083001A1 | W_Hammer_417 | 0830002A | Ham084 | 255 | Teostra Cratergouger+ |
+| 083001A2 | W_Hammer_418 | 0830002A | Ham084 | 256 | Teostra de la Torre |
+| 083001A3 | W_Hammer_419 | 0830002B | Ham085 | 259 | Diamalto's Dream+ |
+| 083001A4 | W_Hammer_420 | 0830002B | Ham085 | 260 | Diamgolgo's Phantasm |
+| 083001A5 | W_Hammer_421 | 0830002D | Ham088 | 263 | Crimson Forcewing |
 | 083001A6 | W_Hammer_422 | 08300035 | Ham105 | 225 | Wuchtblick |
 | 083001A7 | W_Hammer_423 | 08300035 | Ham105 | 226 | Wuchtblick+ |
 | 083001A8 | W_Hammer_424 | 08300035 | Ham105 | 227 | Ächtungsblick |
 | 083001A9 | W_Hammer_425 | 08300036 | Ham106 | 228 | Le Jugement |
 | 083001AA | W_Hammer_426 | 08300036 | Ham106 | 229 | La Terre |
-| 083001AB | W_Hammer_427 | 08300041 | Ham117 | 263 | Abyssal Windstorm |
-| 083001AC | W_Hammer_428 | 08300033 | Ham103 | 240 | Demonlord Sledge |
-| 083001AD | W_Hammer_429 | 08300019 | Ham065 | 267 | Sleepy Bear+ |
-| 083001AE | W_Hammer_430 | 08300019 | Ham065 | 268 | Dreamy Bear |
-| 083001AF | W_Hammer_431 | 0830001B | Ham068 | 273 | Yadora Morte+ |
-| 083001B0 | W_Hammer_432 | 0830001B | Ham068 | 274 | Dark Morte |
-| 083001B1 | W_Hammer_433 | 0830001A | Ham066 | 278 | Jack-'o-lantern King+ |
-| 083001B2 | W_Hammer_434 | 0830001A | Ham066 | 279 | Magic Pumpking |
-| 083001B3 | W_Hammer_435 | 08300044 | Ham120 | 280 | Royal Order's Bludgeon |
-| 083001B4 | W_Hammer_436 | 08300044 | Ham120 | 281 | Royal Order's Bludgeon+ |
-| 083001B5 | W_Hammer_437 | 08300045 | Ham121 | 282 | Antique Machina H |
+| 083001AB | W_Hammer_427 | 08300041 | Ham117 | 264 | Abyssal Windstorm |
+| 083001AC | W_Hammer_428 | 08300033 | Ham103 | 241 | Demonlord Sledge |
+| 083001AD | W_Hammer_429 | 08300019 | Ham065 | 268 | Sleepy Bear+ |
+| 083001AE | W_Hammer_430 | 08300019 | Ham065 | 269 | Dreamy Bear |
+| 083001AF | W_Hammer_431 | 0830001B | Ham068 | 274 | Yadora Morte+ |
+| 083001B0 | W_Hammer_432 | 0830001B | Ham068 | 275 | Dark Morte |
+| 083001B1 | W_Hammer_433 | 0830001A | Ham066 | 279 | Jack-'o-lantern King+ |
+| 083001B2 | W_Hammer_434 | 0830001A | Ham066 | 280 | Magic Pumpking |
+| 083001B3 | W_Hammer_435 | 08300044 | Ham120 | 281 | Royal Order's Bludgeon |
+| 083001B4 | W_Hammer_436 | 08300044 | Ham120 | 282 | Royal Order's Bludgeon+ |
+| 083001B5 | W_Hammer_437 | 08300045 | Ham121 | 283 | Antique Machina H |
 | 083001B6 | W_Hammer_438 | 08300043 | Ham119 | 174 | Kaktus Unwetter |
 | 083001B7 | W_Hammer_439 | 08300031 | Ham101 | 170 | Leonid Starcrusher |
 | 083001B9 | W_Hammer_441 | 08300034 | Ham104 | 212 | Ascella's Asterism |
@@ -872,8 +874,9 @@
 | 083001C1 | W_Hammer_449 | 0830002F | Ham090 | 4 | Champion Hammer III |
 | 083001C2 | W_Hammer_450 | 0830002F | Ham090 | 5 | Guardian Hammer |
 | 083001C3 | W_Hammer_451 | 0830003D | Ham113 | 37 | Magma Masher+ |
-| 083001C7 | W_Hammer_455 | 08300046 | Ham122 | 299 | Lost Code: Mjo |
-
+| 083001C7 | W_Hammer_455 | 08300046 | Ham122 | 300 | Lost Code: Mjo |
+| 083001C8 | W_Hammer_456 | 08300048 | Ham124 | 230 | Vergehen/Naissance |
+| 083001C9 | W_Hammer_457 | 08300047 | Ham123 | 301 | Stuffed Diablos |
 # Lance
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -907,23 +910,23 @@
 | 0840001B | W_Lance_027 | 0840000A | Lan050 | 9 | Kamura Spear IV |
 | 0840001C | W_Lance_028 | 0840000A | Lan050 | 10 | Kamura Spear V |
 | 0840001D | W_Lance_029 | 0840000A | Lan050 | 11 | Kamura Ninja Spear |
-| 0840001E | W_Lance_030 | 0840002A | Lan085 | 268 | Rampage Spear I |
-| 0840001F | W_Lance_031 | 0840002A | Lan085 | 269 | Rampage Spear II |
-| 08400020 | W_Lance_032 | 0840002A | Lan085 | 270 | Rampage Spear III |
-| 08400021 | W_Lance_033 | 0840002A | Lan085 | 273 | Rampage Spear S |
+| 0840001E | W_Lance_030 | 0840002A | Lan085 | 269 | Rampage Spear I |
+| 0840001F | W_Lance_031 | 0840002A | Lan085 | 270 | Rampage Spear II |
+| 08400020 | W_Lance_032 | 0840002A | Lan085 | 271 | Rampage Spear III |
+| 08400021 | W_Lance_033 | 0840002A | Lan085 | 274 | Rampage Spear S |
 | 08400022 | W_Lance_034 | 08400029 | Lan084 | 46 | Sharktooth Spear I |
 | 08400023 | W_Lance_035 | 08400029 | Lan084 | 47 | Sharktooth Spear II |
 | 08400024 | W_Lance_036 | 08400029 | Lan084 | 48 | Razortooth Spear |
-| 08400025 | W_Lance_037 | 08400017 | Lan063 | 249 | Plegis Needle I |
-| 08400026 | W_Lance_038 | 08400017 | Lan063 | 250 | Plegis Needle II |
-| 08400027 | W_Lance_039 | 08400017 | Lan063 | 251 | Mighty Plegis |
-| 08400028 | W_Lance_040 | 08400018 | Lan064 | 254 | Alacrantze I |
-| 08400029 | W_Lance_041 | 08400018 | Lan064 | 255 | Alacrantze II |
-| 0840002A | W_Lance_042 | 08400018 | Lan064 | 256 | Alacrantze III |
-| 0840002B | W_Lance_043 | 08400018 | Lan064 | 257 | Scorpion Lance |
-| 0840002C | W_Lance_044 | 08400016 | Lan062 | 260 | Fragrance I |
-| 0840002D | W_Lance_045 | 08400016 | Lan062 | 261 | Fragrance II |
-| 0840002E | W_Lance_046 | 08400016 | Lan062 | 262 | Classy Fragrance |
+| 08400025 | W_Lance_037 | 08400017 | Lan063 | 250 | Plegis Needle I |
+| 08400026 | W_Lance_038 | 08400017 | Lan063 | 251 | Plegis Needle II |
+| 08400027 | W_Lance_039 | 08400017 | Lan063 | 252 | Mighty Plegis |
+| 08400028 | W_Lance_040 | 08400018 | Lan064 | 255 | Alacrantze I |
+| 08400029 | W_Lance_041 | 08400018 | Lan064 | 256 | Alacrantze II |
+| 0840002A | W_Lance_042 | 08400018 | Lan064 | 257 | Alacrantze III |
+| 0840002B | W_Lance_043 | 08400018 | Lan064 | 258 | Scorpion Lance |
+| 0840002C | W_Lance_044 | 08400016 | Lan062 | 261 | Fragrance I |
+| 0840002D | W_Lance_045 | 08400016 | Lan062 | 262 | Fragrance II |
+| 0840002E | W_Lance_046 | 08400016 | Lan062 | 263 | Classy Fragrance |
 | 0840002F | W_Lance_047 | 0840000B | Lan051 | 41 | Wind Thief Lance I |
 | 08400030 | W_Lance_048 | 0840000B | Lan051 | 42 | Wind Thief Lance II |
 | 08400031 | W_Lance_049 | 0840000B | Lan051 | 43 | Gale Lance |
@@ -940,13 +943,13 @@
 | 0840003C | W_Lance_060 | 0840000F | Lan055 | 17 | Goss Lance I |
 | 0840003D | W_Lance_061 | 0840000F | Lan055 | 18 | Goss Lance II |
 | 0840003E | W_Lance_062 | 0840000F | Lan055 | 19 | Abominable Lance |
-| 0840003F | W_Lance_063 | 08400010 | Lan056 | 222 | Azure Elder Spear I |
-| 08400040 | W_Lance_064 | 08400010 | Lan056 | 223 | Azure Elder Spear II |
-| 08400041 | W_Lance_065 | 08400010 | Lan056 | 224 | Abyssal Gale Lance |
-| 08400042 | W_Lance_066 | 08400011 | Lan057 | 226 | Thunderbolt Spear I |
-| 08400043 | W_Lance_067 | 08400011 | Lan057 | 227 | Abyssal Storm Lance |
-| 08400044 | W_Lance_068 | 08400028 | Lan083 | 242 | Redwing Spear I |
-| 08400045 | W_Lance_069 | 08400028 | Lan083 | 243 | Reddnaught Spear |
+| 0840003F | W_Lance_063 | 08400010 | Lan056 | 223 | Azure Elder Spear I |
+| 08400040 | W_Lance_064 | 08400010 | Lan056 | 224 | Azure Elder Spear II |
+| 08400041 | W_Lance_065 | 08400010 | Lan056 | 225 | Abyssal Gale Lance |
+| 08400042 | W_Lance_066 | 08400011 | Lan057 | 227 | Thunderbolt Spear I |
+| 08400043 | W_Lance_067 | 08400011 | Lan057 | 228 | Abyssal Storm Lance |
+| 08400044 | W_Lance_068 | 08400028 | Lan083 | 243 | Redwing Spear I |
+| 08400045 | W_Lance_069 | 08400028 | Lan083 | 244 | Reddnaught Spear |
 | 08400046 | W_Lance_070 | 08400019 | Lan065 | 199 | Azure Crest I |
 | 08400047 | W_Lance_071 | 08400019 | Lan065 | 200 | Azure Crest II |
 | 08400048 | W_Lance_072 | 08400019 | Lan065 | 201 | Azure Crest III |
@@ -999,18 +1002,18 @@
 | 08400077 | W_Lance_119 | 08400025 | Lan079 | 183 | Diablos Lance I |
 | 08400078 | W_Lance_120 | 08400025 | Lan079 | 184 | Diablos Lance II |
 | 08400079 | W_Lance_121 | 08400025 | Lan079 | 185 | Diablos Spear |
-| 0840007A | W_Lance_122 | 08400001 | Lan002 | 234 | Icesteel Spear I |
-| 0840007B | W_Lance_123 | 08400001 | Lan002 | 235 | Daora's Fang |
-| 0840007C | W_Lance_124 | 08400026 | Lan080 | 238 | Teostra's Howl I |
-| 0840007D | W_Lance_125 | 08400026 | Lan080 | 239 | Teostra's Roar |
-| 0840007E | W_Lance_126 | 08400027 | Lan081 | 216 | Demon Lance I |
-| 0840007F | W_Lance_127 | 08400027 | Lan081 | 217 | Demon Lance II |
-| 08400080 | W_Lance_128 | 08400027 | Lan081 | 218 | Great Demon Lance |
-| 08400081 | W_Lance_129 | 08400002 | Lan006 | 229 | Rookslayer Lance I |
-| 08400082 | W_Lance_130 | 08400002 | Lan006 | 230 | Rookslayer Lance II |
-| 08400083 | W_Lance_131 | 08400002 | Lan006 | 231 | Bazel Myniad Lance |
-| 08400084 | W_Lance_132 | 0840002A | Lan085 | 271 | Rampage Spear IV |
-| 08400085 | W_Lance_133 | 0840002A | Lan085 | 272 | Rampage Spear V |
+| 0840007A | W_Lance_122 | 08400001 | Lan002 | 235 | Icesteel Spear I |
+| 0840007B | W_Lance_123 | 08400001 | Lan002 | 236 | Daora's Fang |
+| 0840007C | W_Lance_124 | 08400026 | Lan080 | 239 | Teostra's Howl I |
+| 0840007D | W_Lance_125 | 08400026 | Lan080 | 240 | Teostra's Roar |
+| 0840007E | W_Lance_126 | 08400027 | Lan081 | 217 | Demon Lance I |
+| 0840007F | W_Lance_127 | 08400027 | Lan081 | 218 | Demon Lance II |
+| 08400080 | W_Lance_128 | 08400027 | Lan081 | 219 | Great Demon Lance |
+| 08400081 | W_Lance_129 | 08400002 | Lan006 | 230 | Rookslayer Lance I |
+| 08400082 | W_Lance_130 | 08400002 | Lan006 | 231 | Rookslayer Lance II |
+| 08400083 | W_Lance_131 | 08400002 | Lan006 | 232 | Bazel Myniad Lance |
+| 08400084 | W_Lance_132 | 0840002A | Lan085 | 272 | Rampage Spear IV |
+| 08400085 | W_Lance_133 | 0840002A | Lan085 | 273 | Rampage Spear V |
 | 08400086 | W_Lance_134 | 0840002C | Lan087 | 1 | Defender Lance I |
 | 08400087 | W_Lance_135 | 0840002C | Lan087 | 2 | Champion Lance |
 | 0840012C | W_Lance_300 | 0840002D | Lan100 | 12 | Kamura Warrior Spear |
@@ -1114,40 +1117,42 @@
 | 08400196 | W_Lance_406 | 0840000E | Lan054 | 208 | Sinister Shadespear+ |
 | 08400197 | W_Lance_407 | 0840000E | Lan054 | 209 | Mighty Soulscreamer |
 | 08400198 | W_Lance_408 | 08400038 | Lan111 | 210 | Devil's Deliverance |
-| 08400199 | W_Lance_409 | 08400027 | Lan081 | 219 | Great Demon Lance+ |
-| 0840019A | W_Lance_410 | 08400027 | Lan081 | 220 | Raging Demon Lance |
-| 0840019B | W_Lance_411 | 08400010 | Lan056 | 225 | Skybore Twister |
-| 0840019D | W_Lance_413 | 08400002 | Lan006 | 232 | Bazel Myniad Queentaker |
-| 0840019E | W_Lance_414 | 08400039 | Lan112 | 233 | Bazel Rocket Rooksearer |
-| 0840019F | W_Lance_415 | 08400011 | Lan057 | 228 | Skybore Discharge |
-| 084001A1 | W_Lance_417 | 08400001 | Lan002 | 236 | Daora's Fang+ |
-| 084001A2 | W_Lance_418 | 08400001 | Lan002 | 237 | Daora's Regulus |
-| 084001A3 | W_Lance_419 | 08400026 | Lan080 | 240 | Teostra's Roar+ |
-| 084001A4 | W_Lance_420 | 08400026 | Lan080 | 241 | Teostra's Fire |
-| 084001A5 | W_Lance_421 | 08400028 | Lan083 | 244 | Crimson Sharpwing |
+| 08400199 | W_Lance_409 | 08400027 | Lan081 | 220 | Great Demon Lance+ |
+| 0840019A | W_Lance_410 | 08400027 | Lan081 | 221 | Raging Demon Lance |
+| 0840019B | W_Lance_411 | 08400010 | Lan056 | 226 | Skybore Twister |
+| 0840019D | W_Lance_413 | 08400002 | Lan006 | 233 | Bazel Myniad Queentaker |
+| 0840019E | W_Lance_414 | 08400039 | Lan112 | 234 | Bazel Rocket Rooksearer |
+| 0840019F | W_Lance_415 | 08400011 | Lan057 | 229 | Skybore Discharge |
+| 084001A1 | W_Lance_417 | 08400001 | Lan002 | 237 | Daora's Fang+ |
+| 084001A2 | W_Lance_418 | 08400001 | Lan002 | 238 | Daora's Regulus |
+| 084001A3 | W_Lance_419 | 08400026 | Lan080 | 241 | Teostra's Roar+ |
+| 084001A4 | W_Lance_420 | 08400026 | Lan080 | 242 | Teostra's Fire |
+| 084001A5 | W_Lance_421 | 08400028 | Lan083 | 245 | Crimson Sharpwing |
 | 084001A6 | W_Lance_422 | 08400033 | Lan106 | 211 | Eiferschild |
 | 084001A7 | W_Lance_423 | 08400033 | Lan106 | 212 | Eiferschild+ |
 | 084001A8 | W_Lance_424 | 08400033 | Lan106 | 213 | Zornesschild |
 | 084001A9 | W_Lance_425 | 08400034 | Lan107 | 214 | L'Égide |
 | 084001AA | W_Lance_426 | 08400034 | Lan107 | 215 | Le Paladin |
-| 084001AB | W_Lance_427 | 0840003D | Lan116 | 245 | Abyssal Icicle |
-| 084001AC | W_Lance_428 | 08400031 | Lan104 | 221 | Demonlord Rajang |
-| 084001AD | W_Lance_429 | 08400017 | Lan063 | 252 | Mighty Plegis+ |
-| 084001AF | W_Lance_431 | 08400017 | Lan063 | 253 | Mycetic Stupor |
-| 084001B0 | W_Lance_432 | 08400018 | Lan064 | 258 | Scorpion Lance+ |
-| 084001B1 | W_Lance_433 | 08400018 | Lan064 | 259 | Hadrurus Lance |
-| 084001B2 | W_Lance_434 | 08400016 | Lan062 | 263 | Classy Fragrance+ |
-| 084001B4 | W_Lance_436 | 08400016 | Lan062 | 264 | Elegant Fragrance |
-| 084001B5 | W_Lance_437 | 08400040 | Lan119 | 265 | Royal Order's Guard |
-| 084001B7 | W_Lance_439 | 08400040 | Lan119 | 266 | Royal Order's Guard+ |
-| 084001B8 | W_Lance_440 | 08400041 | Lan120 | 267 | Antique Machina L |
-| 084001B9 | W_Lance_441 | 08400042 | Lan121 | 246 | Dark Lance |
-| 084001BA | W_Lance_442 | 08400042 | Lan121 | 247 | Dark Lance+ |
-| 084001BB | W_Lance_443 | 08400042 | Lan121 | 248 | Dark Spear |
+| 084001AB | W_Lance_427 | 0840003D | Lan116 | 246 | Abyssal Icicle |
+| 084001AC | W_Lance_428 | 08400031 | Lan104 | 222 | Demonlord Rajang |
+| 084001AD | W_Lance_429 | 08400017 | Lan063 | 253 | Mighty Plegis+ |
+| 084001AF | W_Lance_431 | 08400017 | Lan063 | 254 | Mycetic Stupor |
+| 084001B0 | W_Lance_432 | 08400018 | Lan064 | 259 | Scorpion Lance+ |
+| 084001B1 | W_Lance_433 | 08400018 | Lan064 | 260 | Hadrurus Lance |
+| 084001B2 | W_Lance_434 | 08400016 | Lan062 | 264 | Classy Fragrance+ |
+| 084001B4 | W_Lance_436 | 08400016 | Lan062 | 265 | Elegant Fragrance |
+| 084001B5 | W_Lance_437 | 08400040 | Lan119 | 266 | Royal Order's Guard |
+| 084001B7 | W_Lance_439 | 08400040 | Lan119 | 267 | Royal Order's Guard+ |
+| 084001B8 | W_Lance_440 | 08400041 | Lan120 | 268 | Antique Machina L |
+| 084001B9 | W_Lance_441 | 08400042 | Lan121 | 247 | Dark Lance |
+| 084001BA | W_Lance_442 | 08400042 | Lan121 | 248 | Dark Lance+ |
+| 084001BB | W_Lance_443 | 08400042 | Lan121 | 249 | Dark Spear |
 | 084001BC | W_Lance_444 | 0840003F | Lan118 | 168 | Kaktus Begierde |
 | 084001BD | W_Lance_445 | 0840002E | Lan101 | 164 | Silver Prominence |
 | 084001BF | W_Lance_447 | 08400032 | Lan105 | 80 | Dubhe's Asterism |
 | 084001C6 | W_Lance_454 | 0840002C | Lan087 | 3 | Champion Lance II |
 | 084001C7 | W_Lance_455 | 0840002C | Lan087 | 4 | Champion Lance III |
 | 084001C8 | W_Lance_456 | 0840002C | Lan087 | 5 | Guardian Lance |
-| 084001CC | W_Lance_460 | 08400043 | Lan122 | 284 | Lost Code: Mia |
+| 084001CC | W_Lance_460 | 08400043 | Lan122 | 285 | Lost Code: Mia |
+| 084001CD | W_Lance_461 | 08400045 | Lan124 | 216 | Luzifer/Sage |
+| 084001CE | W_Lance_462 | 08400044 | Lan123 | 286 | Stuffed Malzeno |

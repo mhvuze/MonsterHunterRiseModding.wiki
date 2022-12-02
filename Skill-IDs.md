@@ -137,6 +137,10 @@
 | 135 | Pl_EquipSkill_222 | Intrepid Heart |
 | 136 | Pl_EquipSkill_223 | Buildup Boost |
 | 121 | Pl_EquipSkill_224 | Embolden |
+| 138 | Pl_EquipSkill_225 | Wind Mantle |
+| 139 | Pl_EquipSkill_226 | Powder Mantle |
+| 137 | Pl_EquipSkill_227 | Berserk |
+| 145 | Pl_EquipSkill_228 | Strife |
 
 
 # Rampage Skill IDs
@@ -758,3 +762,4 @@
 | 25 | Concert_025 | Infernal Melody |
 | 26 | Concert_Max |  |
 | 26 | Concert_Invalid |  |
+

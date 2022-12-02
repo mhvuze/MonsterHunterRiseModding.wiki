@@ -1701,43 +1701,98 @@ snow.data.DataDef.PlArmorId:
 | 0C3001E1 | #Rejected# | 481 | A_Arm | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | False |
 | 0C4001E1 | #Rejected# | 481 | A_Waist | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | False |
 | 0C5001E1 | #Rejected# | 481 | A_Leg | 218 | pl400 | 481 | Qurio Crown | 0x00000000 | 3010001 | False |
-| 0C10018A | Onmyo Toukan | 394 | A_Head | 163 | pl345 | 394 |  | 0x00000000 | 19202 | True |
-| 0C20018A | Onmyo Kariginu | 394 | A_Chest | 163 | pl345 | 394 |  | 0x00000000 | 19202 | True |
-| 0C30018A | Onmyo Tekkou | 394 | A_Arm | 163 | pl345 | 394 |  | 0x00000000 | 19202 | True |
-| 0C40018A | Onmyo Ateobi | 394 | A_Waist | 163 | pl345 | 394 |  | 0x00000000 | 19202 | True |
-| 0C50018A | Onmyo Sashiko | 394 | A_Leg | 163 | pl345 | 394 |  | 0x00000000 | 19202 | True |
-| 0C1001AE | Flaming Espinas Brain | 430 | A_Head | 175 | pl357 | 430 |  | 0x00000000 | 19201 | True |
-| 0C2001AE | Flaming Espinas Muscle | 430 | A_Chest | 175 | pl357 | 430 |  | 0x00000000 | 19201 | True |
-| 0C3001AE | Flaming Espinas Grip | 430 | A_Arm | 175 | pl357 | 430 |  | 0x00000000 | 19201 | True |
-| 0C4001AE | Flaming Espinas Bowels | 430 | A_Waist | 175 | pl357 | 430 |  | 0x00000000 | 19201 | True |
-| 0C5001AE | Flaming Espinas Heel | 430 | A_Leg | 175 | pl357 | 430 |  | 0x00000000 | 19201 | True |
-| 0C1001EB | Risen Mizuha Headdress | 491 | A_Head | 234 | pl416 | 491 |  | 0x00000000 | 19203 | True |
-| 0C2001EB | Risen Mizuha Robes | 491 | A_Chest | 234 | pl416 | 491 |  | 0x00000000 | 19203 | True |
-| 0C3001EB | Risen Mizuha Sleeves | 491 | A_Arm | 234 | pl416 | 491 |  | 0x00000000 | 19203 | True |
-| 0C4001EB | Risen Mizuha Sash | 491 | A_Waist | 234 | pl416 | 491 |  | 0x00000000 | 19203 | True |
-| 0C5001EB | Risen Mizuha Gaiters | 491 | A_Leg | 234 | pl416 | 491 |  | 0x00000000 | 19203 | True |
-| 0C1001C1 | Fall Scarf | 449 | A_Head | 214 | pl396 | 449 |  | 0x00000000 | 3009001 | True |
-| 0C2001C1 | Fall Jacket | 449 | A_Chest | 214 | pl396 | 449 |  | 0x00000000 | 3009001 | True |
-| 0C3001C1 | Fall Sleeves | 449 | A_Arm | 214 | pl396 | 449 |  | 0x00000000 | 3009001 | True |
-| 0C4001C1 | Fall Waist | 449 | A_Waist | 214 | pl396 | 449 |  | 0x00000000 | 3009001 | True |
-| 0C5001C1 | Fall Pants | 449 | A_Leg | 214 | pl396 | 449 |  | 0x00000000 | 3009001 | True |
-| 0C1001D0 | Arlow Face | 464 | A_Head | 227 | pl409 | 464 |  | 0x00000000 | 3009102 | True |
-| 0C2001D0 | Arlow Body | 464 | A_Chest | 227 | pl409 | 464 |  | 0x00000000 | 3009102 | True |
-| 0C3001D0 | Arlow Arms | 464 | A_Arm | 227 | pl409 | 464 |  | 0x00000000 | 3009102 | True |
-| 0C4001D0 | Arlow Waist | 464 | A_Waist | 227 | pl409 | 464 |  | 0x00000000 | 3009102 | True |
-| 0C5001D0 | Arlow Legs | 464 | A_Leg | 227 | pl409 | 464 |  | 0x00000000 | 3009102 | True |
-| 0C1001E2 | Clockwork Helm | 482 | A_Head | 242 | pl424 | 482 |  | 0x00000000 | 3009002 | True |
-| 0C2001E2 | Clockwork Mail | 482 | A_Chest | 242 | pl424 | 482 |  | 0x00000000 | 3009002 | True |
-| 0C3001E2 | Clockwork Braces | 482 | A_Arm | 242 | pl424 | 482 |  | 0x00000000 | 3009002 | True |
-| 0C4001E2 | Clockwork Coil | 482 | A_Waist | 242 | pl424 | 482 |  | 0x00000000 | 3009002 | True |
-| 0C5001E2 | Clockwork Greaves | 482 | A_Leg | 242 | pl424 | 482 |  | 0x00000000 | 3009002 | True |
-| 0C1001E4 | Monocle of Clarity | 484 | A_Head | 224 | pl406 | 484 |  | 0x00000000 | 3009211 | True |
-| 0C2001E4 | #Rejected# | 484 | A_Chest | 224 | pl406 | 484 |  | 0x00000000 | 3009211 | False |
-| 0C3001E4 | #Rejected# | 484 | A_Arm | 224 | pl406 | 484 |  | 0x00000000 | 3009211 | False |
-| 0C4001E4 | #Rejected# | 484 | A_Waist | 224 | pl406 | 484 |  | 0x00000000 | 3009211 | False |
-| 0C5001E4 | #Rejected# | 484 | A_Leg | 224 | pl406 | 484 |  | 0x00000000 | 3009211 | False |
-| 0C1001E3 | Elfin Crown | 483 | A_Head | 219 | pl401 | 483 |  | 0x00000000 | 3009003 | True |
-| 0C2001E3 | #Rejected# | 483 | A_Chest | 219 | pl401 | 483 |  | 0x00000000 | 3009003 | False |
-| 0C3001E3 | #Rejected# | 483 | A_Arm | 219 | pl401 | 483 |  | 0x00000000 | 3009003 | False |
-| 0C4001E3 | #Rejected# | 483 | A_Waist | 219 | pl401 | 483 |  | 0x00000000 | 3009003 | False |
-| 0C5001E3 | #Rejected# | 483 | A_Leg | 219 | pl401 | 483 |  | 0x00000000 | 3009003 | False |
+| 0C10018A | Onmyo Toukan | 394 | A_Head | 163 | pl345 | 394 | Onmyo | 0x00000000 | 19202 | True |
+| 0C20018A | Onmyo Kariginu | 394 | A_Chest | 163 | pl345 | 394 | Onmyo | 0x00000000 | 19202 | True |
+| 0C30018A | Onmyo Tekkou | 394 | A_Arm | 163 | pl345 | 394 | Onmyo | 0x00000000 | 19202 | True |
+| 0C40018A | Onmyo Ateobi | 394 | A_Waist | 163 | pl345 | 394 | Onmyo | 0x00000000 | 19202 | True |
+| 0C50018A | Onmyo Sashiko | 394 | A_Leg | 163 | pl345 | 394 | Onmyo | 0x00000000 | 19202 | True |
+| 0C1001AE | Flaming Espinas Brain | 430 | A_Head | 175 | pl357 | 430 | Flaming Espinas | 0x00000000 | 19201 | True |
+| 0C2001AE | Flaming Espinas Muscle | 430 | A_Chest | 175 | pl357 | 430 | Flaming Espinas | 0x00000000 | 19201 | True |
+| 0C3001AE | Flaming Espinas Grip | 430 | A_Arm | 175 | pl357 | 430 | Flaming Espinas | 0x00000000 | 19201 | True |
+| 0C4001AE | Flaming Espinas Bowels | 430 | A_Waist | 175 | pl357 | 430 | Flaming Espinas | 0x00000000 | 19201 | True |
+| 0C5001AE | Flaming Espinas Heel | 430 | A_Leg | 175 | pl357 | 430 | Flaming Espinas | 0x00000000 | 19201 | True |
+| 0C1001EB | Risen Mizuha Headdress | 491 | A_Head | 234 | pl416 | 491 | Risen Mizuha | 0x00000000 | 19203 | True |
+| 0C2001EB | Risen Mizuha Robes | 491 | A_Chest | 234 | pl416 | 491 | Risen Mizuha | 0x00000000 | 19203 | True |
+| 0C3001EB | Risen Mizuha Sleeves | 491 | A_Arm | 234 | pl416 | 491 | Risen Mizuha | 0x00000000 | 19203 | True |
+| 0C4001EB | Risen Mizuha Sash | 491 | A_Waist | 234 | pl416 | 491 | Risen Mizuha | 0x00000000 | 19203 | True |
+| 0C5001EB | Risen Mizuha Gaiters | 491 | A_Leg | 234 | pl416 | 491 | Risen Mizuha | 0x00000000 | 19203 | True |
+| 0C1001C1 | Fall Scarf | 449 | A_Head | 214 | pl396 | 449 | Fall | 0x00000000 | 3009001 | True |
+| 0C2001C1 | Fall Jacket | 449 | A_Chest | 214 | pl396 | 449 | Fall | 0x00000000 | 3009001 | True |
+| 0C3001C1 | Fall Sleeves | 449 | A_Arm | 214 | pl396 | 449 | Fall | 0x00000000 | 3009001 | True |
+| 0C4001C1 | Fall Waist | 449 | A_Waist | 214 | pl396 | 449 | Fall | 0x00000000 | 3009001 | True |
+| 0C5001C1 | Fall Pants | 449 | A_Leg | 214 | pl396 | 449 | Fall | 0x00000000 | 3009001 | True |
+| 0C1001D0 | Arlow Face | 464 | A_Head | 227 | pl409 | 464 | Arlow | 0x00000000 | 3009102 | True |
+| 0C2001D0 | Arlow Body | 464 | A_Chest | 227 | pl409 | 464 | Arlow | 0x00000000 | 3009102 | True |
+| 0C3001D0 | Arlow Arms | 464 | A_Arm | 227 | pl409 | 464 | Arlow | 0x00000000 | 3009102 | True |
+| 0C4001D0 | Arlow Waist | 464 | A_Waist | 227 | pl409 | 464 | Arlow | 0x00000000 | 3009102 | True |
+| 0C5001D0 | Arlow Legs | 464 | A_Leg | 227 | pl409 | 464 | Arlow | 0x00000000 | 3009102 | True |
+| 0C1001E2 | Clockwork Helm | 482 | A_Head | 242 | pl424 | 482 | Clockwork | 0x00000000 | 3009002 | True |
+| 0C2001E2 | Clockwork Mail | 482 | A_Chest | 242 | pl424 | 482 | Clockwork | 0x00000000 | 3009002 | True |
+| 0C3001E2 | Clockwork Braces | 482 | A_Arm | 242 | pl424 | 482 | Clockwork | 0x00000000 | 3009002 | True |
+| 0C4001E2 | Clockwork Coil | 482 | A_Waist | 242 | pl424 | 482 | Clockwork | 0x00000000 | 3009002 | True |
+| 0C5001E2 | Clockwork Greaves | 482 | A_Leg | 242 | pl424 | 482 | Clockwork | 0x00000000 | 3009002 | True |
+| 0C1001E4 | Monocle of Clarity | 484 | A_Head | 224 | pl406 | 484 | Monocle of Clarity | 0x00000000 | 3009211 | True |
+| 0C2001E4 | #Rejected# | 484 | A_Chest | 224 | pl406 | 484 | Monocle of Clarity | 0x00000000 | 3009211 | False |
+| 0C3001E4 | #Rejected# | 484 | A_Arm | 224 | pl406 | 484 | Monocle of Clarity | 0x00000000 | 3009211 | False |
+| 0C4001E4 | #Rejected# | 484 | A_Waist | 224 | pl406 | 484 | Monocle of Clarity | 0x00000000 | 3009211 | False |
+| 0C5001E4 | #Rejected# | 484 | A_Leg | 224 | pl406 | 484 | Monocle of Clarity | 0x00000000 | 3009211 | False |
+| 0C1001E3 | Elfin Crown | 483 | A_Head | 219 | pl401 | 483 | Elfin Crown | 0x00000000 | 3009003 | True |
+| 0C2001E3 | #Rejected# | 483 | A_Chest | 219 | pl401 | 483 | Elfin Crown | 0x00000000 | 3009003 | False |
+| 0C3001E3 | #Rejected# | 483 | A_Arm | 219 | pl401 | 483 | Elfin Crown | 0x00000000 | 3009003 | False |
+| 0C4001E3 | #Rejected# | 483 | A_Waist | 219 | pl401 | 483 | Elfin Crown | 0x00000000 | 3009003 | False |
+| 0C5001E3 | #Rejected# | 483 | A_Leg | 219 | pl401 | 483 | Elfin Crown | 0x00000000 | 3009003 | False |
+| 0C1001EE | Chaotic Helm | 494 | A_Head | 239 | pl421 | 494 | Chaotic Gore | 0x00000000 | 19301 | True |
+| 0C2001EE | Chaotic Mail | 494 | A_Chest | 239 | pl421 | 494 | Chaotic Gore | 0x00000000 | 19301 | True |
+| 0C3001EE | Chaotic Vambraces | 494 | A_Arm | 239 | pl421 | 494 | Chaotic Gore | 0x00000000 | 19301 | True |
+| 0C4001EE | Chaotic Faulds | 494 | A_Waist | 239 | pl421 | 494 | Chaotic Gore | 0x00000000 | 19301 | True |
+| 0C5001EE | Chaotic Greaves | 494 | A_Leg | 239 | pl421 | 494 | Chaotic Gore | 0x00000000 | 19301 | True |
+| 0C1001EF | Nephilim Helm | 495 | A_Head | 239 | pl421 | 495 | Nephilim | 0x00000000 | 19302 | True |
+| 0C2001EF | Nephilim Mail | 495 | A_Chest | 239 | pl421 | 495 | Nephilim | 0x00000000 | 19302 | True |
+| 0C3001EF | Nephilim Vambraces | 495 | A_Arm | 239 | pl421 | 495 | Nephilim | 0x00000000 | 19302 | True |
+| 0C4001EF | Nephilim Tassets | 495 | A_Waist | 239 | pl421 | 495 | Nephilim | 0x00000000 | 19302 | True |
+| 0C5001EF | Nephilim Greaves | 495 | A_Leg | 239 | pl421 | 495 | Nephilim | 0x00000000 | 19302 | True |
+| 0C1001EC | Risen Kushala Glare | 492 | A_Head | 233 | pl415 | 492 | Risen Kushala | 0x00000000 | 20301 | True |
+| 0C2001EC | Risen Kushala Iram | 492 | A_Chest | 233 | pl415 | 492 | Risen Kushala | 0x00000000 | 20301 | True |
+| 0C3001EC | Risen Kushala Grande | 492 | A_Arm | 233 | pl415 | 492 | Risen Kushala | 0x00000000 | 20301 | True |
+| 0C4001EC | Risen Kushala Cocoon | 492 | A_Waist | 233 | pl415 | 492 | Risen Kushala | 0x00000000 | 20301 | True |
+| 0C5001EC | Risen Kushala Crus | 492 | A_Leg | 233 | pl415 | 492 | Risen Kushala | 0x00000000 | 20301 | True |
+| 0C1001ED | Risen Kaiser Horns | 493 | A_Head | 235 | pl417 | 493 | Risen Kaiser | 0x00000000 | 20302 | True |
+| 0C2001ED | Risen Kaiser Mail | 493 | A_Chest | 235 | pl417 | 493 | Risen Kaiser | 0x00000000 | 20302 | True |
+| 0C3001ED | Risen Kaiser Braces | 493 | A_Arm | 235 | pl417 | 493 | Risen Kaiser | 0x00000000 | 20302 | True |
+| 0C4001ED | Risen Kaiser Coil | 493 | A_Waist | 235 | pl417 | 493 | Risen Kaiser | 0x00000000 | 20302 | True |
+| 0C5001ED | Risen Kaiser Cuisse | 493 | A_Leg | 235 | pl417 | 493 | Risen Kaiser | 0x00000000 | 20302 | True |
+| 0C1001C2 | Fluffy Fur Hat | 450 | A_Head | 215 | pl397 | 450 | Fluffy Fur | 0x00000000 | 3009002 | True |
+| 0C2001C2 | Fluffy Fur Robe | 450 | A_Chest | 215 | pl397 | 450 | Fluffy Fur | 0x00000000 | 3009002 | True |
+| 0C3001C2 | Fluffy Fur Gloves | 450 | A_Arm | 215 | pl397 | 450 | Fluffy Fur | 0x00000000 | 3009002 | True |
+| 0C4001C2 | Fluffy Fur Belt | 450 | A_Waist | 215 | pl397 | 450 | Fluffy Fur | 0x00000000 | 3009002 | True |
+| 0C5001C2 | Fluffy Fur Boots | 450 | A_Leg | 215 | pl397 | 450 | Fluffy Fur | 0x00000000 | 3009002 | True |
+| 0C1001D1 | Hinoa Face | 465 | A_Head | 228 | pl410 | 465 | Hinoa | 0x00000000 | 3009103 | True |
+| 0C2001D1 | Hinoa Body | 465 | A_Chest | 228 | pl410 | 465 | Hinoa | 0x00000000 | 3009103 | True |
+| 0C3001D1 | Hinoa Arms | 465 | A_Arm | 228 | pl410 | 465 | Hinoa | 0x00000000 | 3009103 | True |
+| 0C4001D1 | Hinoa Waist | 465 | A_Waist | 228 | pl410 | 465 | Hinoa | 0x00000000 | 3009103 | True |
+| 0C5001D1 | Hinoa Legs | 465 | A_Leg | 228 | pl410 | 465 | Hinoa | 0x00000000 | 3009103 | True |
+| 0C1001E5 | Artian Helm | 485 | A_Head | 243 | pl425 | 485 | Artian | 0x00000000 | 3009204 | True |
+| 0C2001E5 | Artian Mail | 485 | A_Chest | 243 | pl425 | 485 | Artian | 0x00000000 | 3009204 | True |
+| 0C3001E5 | Artian Braces | 485 | A_Arm | 243 | pl425 | 485 | Artian | 0x00000000 | 3009204 | True |
+| 0C4001E5 | Artian Coil | 485 | A_Waist | 243 | pl425 | 485 | Artian | 0x00000000 | 3009204 | True |
+| 0C5001E5 | Artian Greaves | 485 | A_Leg | 243 | pl425 | 485 | Artian | 0x00000000 | 3009204 | True |
+| 0C1001E6 | Black Wing Earrings | 486 | A_Head | 220 | pl402 | 486 | Black Wing Earrings | 0x00000000 | 3010003 | True |
+| 0C2001E6 | #Rejected# | 486 | A_Chest | 220 | pl402 | 486 | Black Wing Earrings | 0x00000000 | 3010003 | False |
+| 0C3001E6 | #Rejected# | 486 | A_Arm | 220 | pl402 | 486 | Black Wing Earrings | 0x00000000 | 3010003 | False |
+| 0C4001E6 | #Rejected# | 486 | A_Waist | 220 | pl402 | 486 | Black Wing Earrings | 0x00000000 | 3010003 | False |
+| 0C5001E6 | #Rejected# | 486 | A_Leg | 220 | pl402 | 486 | Black Wing Earrings | 0x00000000 | 3010003 | False |
+| 0C1001E7 | Palamask | 487 | A_Head | 223 | pl405 | 487 | Palamask | 0x00000000 | 3009212 | True |
+| 0C2001E7 | #Rejected# | 487 | A_Chest | 223 | pl405 | 487 | Palamask | 0x00000000 | 3009212 | False |
+| 0C3001E7 | #Rejected# | 487 | A_Arm | 223 | pl405 | 487 | Palamask | 0x00000000 | 3009212 | False |
+| 0C4001E7 | #Rejected# | 487 | A_Waist | 223 | pl405 | 487 | Palamask | 0x00000000 | 3009212 | False |
+| 0C5001E7 | #Rejected# | 487 | A_Leg | 223 | pl405 | 487 | Palamask | 0x00000000 | 3009212 | False |
+| 0C1001B1 | Shui Helm | 433 | A_Head | 180 | pl362 | 433 | Shui | 0x00000000 | 3009202 | True |
+| 0C2001B1 | Shui Mail | 433 | A_Chest | 180 | pl362 | 433 | Shui | 0x00000000 | 3009202 | True |
+| 0C3001B1 | Shui Braces | 433 | A_Arm | 180 | pl362 | 433 | Shui | 0x00000000 | 3009202 | True |
+| 0C4001B1 | Shui Coil | 433 | A_Waist | 180 | pl362 | 433 | Shui | 0x00000000 | 3009202 | True |
+| 0C5001B1 | Shui Greaves | 433 | A_Leg | 180 | pl362 | 433 | Shui | 0x00000000 | 3009202 | True |
+| 0C1001B6 | Dusk Headgear | 438 | A_Head | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
+| 0C2001B6 | Dusk Suit | 438 | A_Chest | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
+| 0C3001B6 | Dusk Braces | 438 | A_Arm | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
+| 0C4001B6 | Dusk Waist | 438 | A_Waist | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
+| 0C5001B6 | Dusk Pants | 438 | A_Leg | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
