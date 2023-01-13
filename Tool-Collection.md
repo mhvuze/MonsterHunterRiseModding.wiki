@@ -49,3 +49,5 @@
 | [RE Text Tool](https://zenhax.com/viewtopic.php?f=12&t=13337) | Tool for editing text/localization files (.msg.17). | PC | ponaromixxx
 | [TML 010 Template](https://www.mediafire.com/file/udjhyvru9zdja1w/RE_CLIP_TML.zip/file) | An 010 Editor template for editing .clip.40 files. | PC | alphaZomega
 | [GUI 010 Template](https://www.mediafire.com/file/welbes34qdlf71s/RE_Engine_GUI_v1.3.zip/file) | An 010 Editor template for editing gui.400022 files. | PC | alphaZomega
+| [REMSG Converter](https://github.com/dtlnor/REMSG_Converter/releases) | Another Tool for editing text/localization files (.msg.*). | All Platforms| dtlnor
+| [RE MSG Template](https://github.com/dtlnor/RE_MSG) | An 010 Editor template for editing .msg.* files. | All Platforms| dtlnor
