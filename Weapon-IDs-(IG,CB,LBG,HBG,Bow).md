@@ -1388,23 +1388,87 @@
 # Kinsect
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
-| 08F00000 | W_Insect_000 | 08F00000 | IG_Ins001 | 0 | Culldrone |
-| 08F00001 | W_Insect_001 | 08F0000B | IG_Ins012 | 1 | Mauldrone |
-| 08F00002 | W_Insect_002 | 08F00002 | IG_Ins003 | 2 | Alucanid |
-| 08F00003 | W_Insect_003 | 08F0000D | IG_Ins014 | 3 | Foebeetle |
-| 08F00004 | W_Insect_004 | 08F00005 | IG_Ins006 | 4 | Rigiprayne |
-| 08F00005 | W_Insect_005 | 08F00010 | IG_Ins017 | 5 | Ladytarge |
-| 08F00006 | W_Insect_006 | 08F00008 | IG_Ins009 | 6 | Windchopper |
-| 08F00007 | W_Insect_007 | 08F00013 | IG_Ins020 | 7 | Gullshad |
-| 08F00008 | W_Insect_008 | 08F00003 | IG_Ins004 | 8 | Monarch Alucanid |
-| 08F00009 | W_Insect_009 | 08F0000E | IG_Ins015 | 9 | Carnage Beetle |
-| 08F0000A | W_Insect_010 | 08F00004 | IG_Ins005 | 10 | Empresswing |
-| 08F0000B | W_Insect_011 | 08F0000F | IG_Ins016 | 11 | Bonnetfille |
-| 08F0000C | W_Insect_012 | 08F00006 | IG_Ins007 | 12 | Cancadaman |
-| 08F0000D | W_Insect_013 | 08F00011 | IG_Ins018 | 13 | Ladypavise |
-| 08F0000E | W_Insect_014 | 08F00007 | IG_Ins008 | 14 | Fiddlebrix |
-| 08F0000F | W_Insect_015 | 08F00012 | IG_Ins019 | 15 | Arkmaiden |
-| 08F00010 | W_Insect_016 | 08F00009 | IG_Ins010 | 16 | Grancathar |
-| 08F00011 | W_Insect_017 | 08F00014 | IG_Ins021 | 17 | Bullshroud |
-| 08F00012 | W_Insect_018 | 08F0000A | IG_Ins011 | 18 | Pseudocath |
-| 08F00013 | W_Insect_019 | 08F00015 | IG_Ins022 | 19 | Whispervesp |
+| 08F00000 | W_Insect_000 | 08F00000 | IG_Ins001 | 0 | Culldrone 
+| 08F00001 | W_Insect_001 | 08F0000B | IG_Ins012 | 1 | Mauldrone 
+| 08F00002 | W_Insect_002 | 08F00002 | IG_Ins003 | 2 | Alucanid 
+| 08F00003 | W_Insect_003 | 08F0000D | IG_Ins014 | 3 | Foebeetle 
+| 08F00004 | W_Insect_004 | 08F00005 | IG_Ins006 | 4 | Rigiprayne 
+| 08F00005 | W_Insect_005 | 08F00010 | IG_Ins017 | 5 | Ladytarge 
+| 08F00006 | W_Insect_006 | 08F00008 | IG_Ins009 | 6 | Windchopper 
+| 08F00007 | W_Insect_007 | 08F00013 | IG_Ins020 | 7 | Gullshad 
+| 08F00008 | W_Insect_008 | 08F00003 | IG_Ins004 | 8 | Monarch Alucanid 
+| 08F00009 | W_Insect_009 | 08F0000E | IG_Ins015 | 9 | Carnage Beetle 
+| 08F0000A | W_Insect_010 | 08F00004 | IG_Ins005 | 10 | Empresswing 
+| 08F0000B | W_Insect_011 | 08F0000F | IG_Ins016 | 11 | Bonnetfille 
+| 08F0000C | W_Insect_012 | 08F00006 | IG_Ins007 | 12 | Cancadaman 
+| 08F0000D | W_Insect_013 | 08F00011 | IG_Ins018 | 13 | Ladypavise 
+| 08F0000E | W_Insect_014 | 08F00007 | IG_Ins008 | 14 | Fiddlebrix 
+| 08F0000F | W_Insect_015 | 08F00012 | IG_Ins019 | 15 | Arkmaiden 
+| 08F00010 | W_Insect_016 | 08F00009 | IG_Ins010 | 16 | Grancathar 
+| 08F00011 | W_Insect_017 | 08F00014 | IG_Ins021 | 17 | Bullshroud 
+| 08F00012 | W_Insect_018 | 08F0000A | IG_Ins011 | 18 | Pseudocath 
+| 08F00013 | W_Insect_019 | 08F00015 | IG_Ins022 | 19 | Whispervesp 
+| 08F00064 | W_Insect_100 | 08F00016 | IG_Ins050 | 20 | Exalted Alucanid 
+| 08F00065 | W_Insect_101 | 08F00017 | IG_Ins051 | 21 | Gleambeetle 
+| 08F00066 | W_Insect_102 | 08F00018 | IG_Ins052 | 22 | Bilbobrix 
+| 08F00067 | W_Insect_103 | 08F00019 | IG_Ins053 | 23 | Ladytower 
+| 08F00068 | W_Insect_104 | 08F0001A | IG_Ins054 | 24 | Foliacath 
+| 08F00069 | W_Insect_105 | 08F0001B | IG_Ins055 | 25 | Fleetflammer 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
