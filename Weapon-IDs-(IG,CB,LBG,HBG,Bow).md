@@ -1408,3 +1408,9 @@
 | 08F00011 | W_Insect_017 | 08F00014 | IG_Ins021 | 17 | Bullshroud |
 | 08F00012 | W_Insect_018 | 08F0000A | IG_Ins011 | 18 | Pseudocath |
 | 08F00013 | W_Insect_019 | 08F00015 | IG_Ins022 | 19 | Whispervesp |
+| 08F00064 | W_Insect_100 | 08F00016 | IG_Ins050 | 20 | Exalted Alucanid |
+| 08F00065 | W_Insect_101 | 08F00017 | IG_Ins051 | 21 | Gleambeetle |
+| 08F00066 | W_Insect_102 | 08F00018 | IG_Ins052 | 22 | Bilbobrix |
+| 08F00067 | W_Insect_103 | 08F00019 | IG_Ins053 | 23 | Ladytower |
+| 08F00068 | W_Insect_104 | 08F0001A | IG_Ins054 | 24 | Foliacath |
+| 08F00069 | W_Insect_105 | 08F0001B | IG_Ins055 | 25 | Fleetflammer |
