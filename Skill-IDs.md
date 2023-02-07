@@ -141,6 +141,8 @@
 | 139 | Pl_EquipSkill_226 | Powder Mantle |
 | 137 | Pl_EquipSkill_227 | Berserk |
 | 145 | Pl_EquipSkill_228 | Strife |
+| 140 | Pl_EquipSkill_229 | Frostcraft |
+| 141 | Pl_EquipSkill_230 | Dragon Conversion |
 
 
 # Rampage Skill IDs

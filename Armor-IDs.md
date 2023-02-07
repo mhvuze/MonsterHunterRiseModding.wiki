@@ -1601,16 +1601,16 @@ snow.data.DataDef.PlArmorId:
 | 0C3001A4 | Outpost HQ Braces | 420 | A_Arm | 199 | pl381 | 420 | Base Commander | 0x00000000 | 18004 | True |
 | 0C4001A4 | Outpost HQ Belt | 420 | A_Waist | 199 | pl381 | 420 | Base Commander | 0x00000000 | 18004 | True |
 | 0C5001A4 | Outpost HQ Greaves | 420 | A_Leg | 199 | pl381 | 420 | Base Commander | 0x00000000 | 18004 | True |
-| 0C1001CB | Soaring Feather | 459 | A_Head | 256 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | True |
-| 0C2001CB | #Rejected# | 459 | A_Chest | 256 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
-| 0C3001CB | #Rejected# | 459 | A_Arm | 256 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
-| 0C4001CB | #Rejected# | 459 | A_Waist | 256 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
-| 0C5001CB | #Rejected# | 459 | A_Leg | 256 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
-| 0C1001CC | Blessed Feather | 460 | A_Head | 256 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | True |
-| 0C2001CC | #Rejected# | 460 | A_Chest | 256 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
-| 0C3001CC | #Rejected# | 460 | A_Arm | 256 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
-| 0C4001CC | #Rejected# | 460 | A_Waist | 256 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
-| 0C5001CC | #Rejected# | 460 | A_Leg | 256 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
+| 0C1001CB | Soaring Feather | 459 | A_Head | 259 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | True |
+| 0C2001CB | #Rejected# | 459 | A_Chest | 259 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
+| 0C3001CB | #Rejected# | 459 | A_Arm | 259 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
+| 0C4001CB | #Rejected# | 459 | A_Waist | 259 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
+| 0C5001CB | #Rejected# | 459 | A_Leg | 259 | pl507 | 459 | Soaring Feather | 0x00000000 | 18006 | False |
+| 0C1001CC | Blessed Feather | 460 | A_Head | 259 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | True |
+| 0C2001CC | #Rejected# | 460 | A_Chest | 259 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
+| 0C3001CC | #Rejected# | 460 | A_Arm | 259 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
+| 0C4001CC | #Rejected# | 460 | A_Waist | 259 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
+| 0C5001CC | #Rejected# | 460 | A_Leg | 259 | pl507 | 460 | Blessed Feather | 0x00000000 | 18007 | False |
 | 0C1001AA | Guild Palace Helm | 426 | A_Head | 205 | pl387 | 426 | Guild Palace | 0x00000000 | 17009 | True |
 | 0C2001AA | Guild Palace Mail | 426 | A_Chest | 205 | pl387 | 426 | Guild Palace | 0x00000000 | 17009 | True |
 | 0C3001AA | Guild Palace Braces | 426 | A_Arm | 205 | pl387 | 426 | Guild Palace | 0x00000000 | 17009 | True |
@@ -1651,11 +1651,11 @@ snow.data.DataDef.PlArmorId:
 | 0C3001C9 | Black Belt Braces S | 457 | A_Arm | 251 | pl433 | 457 | Black Belt S | 0x00000000 | 1000010 | True |
 | 0C4001C9 | Black Belt Tassets S | 457 | A_Waist | 251 | pl433 | 457 | Black Belt S | 0x00000000 | 1000010 | True |
 | 0C5001C9 | Black Belt Greaves S | 457 | A_Leg | 251 | pl433 | 457 | Black Belt S | 0x00000000 | 1000010 | True |
-| 0C1001CD | #Rejected# | 461 | A_Head | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
-| 0C2001CD | Elgado Vest | 461 | A_Chest | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | True |
-| 0C3001CD | #Rejected# | 461 | A_Arm | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
-| 0C4001CD | #Rejected# | 461 | A_Waist | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
-| 0C5001CD | Elgado Pants | 461 | A_Leg | 257 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | True |
+| 0C1001CD | #Rejected# | 461 | A_Head | 260 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
+| 0C2001CD | Elgado Vest | 461 | A_Chest | 260 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | True |
+| 0C3001CD | #Rejected# | 461 | A_Arm | 260 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
+| 0C4001CD | #Rejected# | 461 | A_Waist | 260 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | False |
+| 0C5001CD | Elgado Pants | 461 | A_Leg | 260 | pl508 | 461 | Elgado | 0x00000000 | 3008001 | True |
 | 0C100191 | Pride Helm | 401 | A_Head | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
 | 0C200191 | Pride Mail | 401 | A_Chest | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
 | 0C300191 | Pride Vambraces | 401 | A_Arm | 169 | pl351 | 401 | Pride | 0x00000000 | 19101 | True |
@@ -1796,3 +1796,53 @@ snow.data.DataDef.PlArmorId:
 | 0C3001B6 | Dusk Braces | 438 | A_Arm | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
 | 0C4001B6 | Dusk Waist | 438 | A_Waist | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
 | 0C5001B6 | Dusk Pants | 438 | A_Leg | 185 | pl367 | 438 | Dusk | 0x00000000 | 3009203 | True |
+| 0C1001F2 | Rimeguard Helm | 498 | A_Head | 240 | pl422 | 498 | Rimeguard | 0x00000000 | 19401 | True |
+| 0C2001F2 | Rimeguard Mail | 498 | A_Chest | 240 | pl422 | 498 | Rimeguard | 0x00000000 | 19401 | True |
+| 0C3001F2 | Rimeguard Gloves | 498 | A_Arm | 240 | pl422 | 498 | Rimeguard | 0x00000000 | 19401 | True |
+| 0C4001F2 | Rimeguard Coil | 498 | A_Waist | 240 | pl422 | 498 | Rimeguard | 0x00000000 | 19401 | True |
+| 0C5001F2 | Rimeguard Greaves | 498 | A_Leg | 240 | pl422 | 498 | Rimeguard | 0x00000000 | 19401 | True |
+| 0C1001F3 | Valstrax Helm - Epoch | 499 | A_Head | 236 | pl418 | 499 | Crimson Valstrax - Epoch | 0x00000000 | 20401 | True |
+| 0C2001F3 | Valstrax Mail - Epoch | 499 | A_Chest | 236 | pl418 | 499 | Crimson Valstrax - Epoch | 0x00000000 | 20401 | True |
+| 0C3001F3 | Valstrax Braces - Epoch | 499 | A_Arm | 236 | pl418 | 499 | Crimson Valstrax - Epoch | 0x00000000 | 20401 | True |
+| 0C4001F3 | Valstrax Coil - Epoch | 499 | A_Waist | 236 | pl418 | 499 | Crimson Valstrax - Epoch | 0x00000000 | 20401 | True |
+| 0C5001F3 | Valstrax Greaves - Epoch | 499 | A_Leg | 236 | pl418 | 499 | Crimson Valstrax - Epoch | 0x00000000 | 20401 | True |
+| 0C1001E8 | Snowy Cohoot Earmuffs | 488 | A_Head | 221 | pl403 | 488 | Snowy Cohoot Earmuffs | 0x00000000 | 3009212 | True |
+| 0C2001E8 | #Rejected# | 488 | A_Chest | 221 | pl403 | 488 | Snowy Cohoot Earmuffs | 0x00000000 | 3009212 | False |
+| 0C3001E8 | #Rejected# | 488 | A_Arm | 221 | pl403 | 488 | Snowy Cohoot Earmuffs | 0x00000000 | 3009212 | False |
+| 0C4001E8 | #Rejected# | 488 | A_Waist | 221 | pl403 | 488 | Snowy Cohoot Earmuffs | 0x00000000 | 3009212 | False |
+| 0C5001E8 | #Rejected# | 488 | A_Leg | 221 | pl403 | 488 | Snowy Cohoot Earmuffs | 0x00000000 | 3009212 | False |
+| 0C1001C5 | Face Scarf | 453 | A_Head | 211 | pl393 | 453 | Face Scarf | 0x00000000 | 3009212 | True |
+| 0C2001C5 | #Rejected# | 453 | A_Chest | 211 | pl393 | 453 | Face Scarf | 0x00000000 | 3009212 | False |
+| 0C3001C5 | #Rejected# | 453 | A_Arm | 211 | pl393 | 453 | Face Scarf | 0x00000000 | 3009212 | False |
+| 0C4001C5 | #Rejected# | 453 | A_Waist | 211 | pl393 | 453 | Face Scarf | 0x00000000 | 3009212 | False |
+| 0C5001C5 | #Rejected# | 453 | A_Leg | 211 | pl393 | 453 | Face Scarf | 0x00000000 | 3009212 | False |
+| 0C1001B5 | Marine Headgear | 437 | A_Head | 184 | pl366 | 437 | Marine | 0x00000000 | 3009205 | True |
+| 0C2001B5 | Marine Vest | 437 | A_Chest | 184 | pl366 | 437 | Marine | 0x00000000 | 3009205 | True |
+| 0C3001B5 | Marine Braces | 437 | A_Arm | 184 | pl366 | 437 | Marine | 0x00000000 | 3009205 | True |
+| 0C4001B5 | Marine Coil | 437 | A_Waist | 184 | pl366 | 437 | Marine | 0x00000000 | 3009205 | True |
+| 0C5001B5 | Marine Pants | 437 | A_Leg | 184 | pl366 | 437 | Marine | 0x00000000 | 3009205 | True |
+| 0C1001B4 | Reflet Headgear | 436 | A_Head | 183 | pl365 | 436 | Reflet | 0x00000000 | 3009206 | True |
+| 0C2001B4 | Reflet Mail | 436 | A_Chest | 183 | pl365 | 436 | Reflet | 0x00000000 | 3009206 | True |
+| 0C3001B4 | Reflet Braces | 436 | A_Arm | 183 | pl365 | 436 | Reflet | 0x00000000 | 3009206 | True |
+| 0C4001B4 | Reflet Coil | 436 | A_Waist | 183 | pl365 | 436 | Reflet | 0x00000000 | 3009206 | True |
+| 0C5001B4 | Reflet Pants | 436 | A_Leg | 183 | pl365 | 436 | Reflet | 0x00000000 | 3009206 | True |
+| 0C1001B3 | Lennigan Headgear | 435 | A_Head | 182 | pl364 | 435 | Lennigan | 0x00000000 | 3009207 | True |
+| 0C2001B3 | Lennigan Suit | 435 | A_Chest | 182 | pl364 | 435 | Lennigan | 0x00000000 | 3009207 | True |
+| 0C3001B3 | Lennigan Braces | 435 | A_Arm | 182 | pl364 | 435 | Lennigan | 0x00000000 | 3009207 | True |
+| 0C4001B3 | Lennigan Coil | 435 | A_Waist | 182 | pl364 | 435 | Lennigan | 0x00000000 | 3009207 | True |
+| 0C5001B3 | Lennigan Pants | 435 | A_Leg | 182 | pl364 | 435 | Lennigan | 0x00000000 | 3009207 | True |
+| 0C1001F0 | Lance Gunn Face | 496 | A_Head | 216 | pl398 | 496 | Lance Gunn | 0x00000000 | 3009003 | True |
+| 0C2001F0 | Lance Gunn Body | 496 | A_Chest | 216 | pl398 | 496 | Lance Gunn | 0x00000000 | 3009003 | True |
+| 0C3001F0 | Lance Gunn Arms | 496 | A_Arm | 216 | pl398 | 496 | Lance Gunn | 0x00000000 | 3009003 | True |
+| 0C4001F0 | Lance Gunn Waist | 496 | A_Waist | 216 | pl398 | 496 | Lance Gunn | 0x00000000 | 3009003 | True |
+| 0C5001F0 | Lance Gunn Legs | 496 | A_Leg | 216 | pl398 | 496 | Lance Gunn | 0x00000000 | 3009003 | True |
+| 0C1001F1 | Ran Page Face | 497 | A_Head | 216 | pl398 | 497 | Ran Page | 0x00000000 | 3009004 | True |
+| 0C2001F1 | Ran Page Body | 497 | A_Chest | 216 | pl398 | 497 | Ran Page | 0x00000000 | 3009004 | True |
+| 0C3001F1 | Ran Page Arms | 497 | A_Arm | 216 | pl398 | 497 | Ran Page | 0x00000000 | 3009004 | True |
+| 0C4001F1 | Ran Page Waist | 497 | A_Waist | 216 | pl398 | 497 | Ran Page | 0x00000000 | 3009004 | True |
+| 0C5001F1 | Ran Page Legs | 497 | A_Leg | 216 | pl398 | 497 | Ran Page | 0x00000000 | 3009004 | True |
+| 0C1001D2 | Minoto Face | 466 | A_Head | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |
+| 0C2001D2 | Minoto Body | 466 | A_Chest | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |
+| 0C3001D2 | Minoto Arms | 466 | A_Arm | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |
+| 0C4001D2 | Minoto Waist | 466 | A_Waist | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |
+| 0C5001D2 | Minoto Legs | 466 | A_Leg | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |

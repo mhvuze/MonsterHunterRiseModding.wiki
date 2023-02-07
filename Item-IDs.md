@@ -1754,28 +1754,28 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68157499 | 0410003B | 1733 | 0410003B | #Rejected# | Material | Others |
 | 68160092 | 04100A5C | 1734 | 04100A5C | Torn Foreign Drawings | Material | Others |
 | 68160093 | 04100A5D | 1735 | 04100A5D | Light Foreign Drawings | Material | Others |
-| 68160097 | 04100A61 | 1736 | 04100A61 | Numerical Foreign Drawings | Material | Others |
-| 68157499 | 0410003B | 1737 | 0410003B | #Rejected# | Material | Others |
-| 68157499 | 0410003B | 1738 | 0410003B | #Rejected# | Material | Others |
-| 68157499 | 0410003B | 1739 | 0410003B | #Rejected# | Material | Others |
-| 68160107 | 04100A6B | 1740 | 04100A6B | Rainbowshrooms | Material | Others |
-| 68160108 | 04100A6C | 1741 | 04100A6C | Jewel of the Fallen Star | Material | Others |
-| 68160109 | 04100A6D | 1742 | 04100A6D | Sinister Gloomcloth | Material | Others |
-| 68160110 | 04100A6E | 1743 | 04100A6E | Maximumpkin | Material | Others |
-| 68160111 | 04100A6F | 1744 | 04100A6F | Flouncejelly | Material | Others |
-| 68160291 | 04100B23 | 1745 | 04100B23 | Nohsic Snuffcap | Material | Others |
-| 68160292 | 04100B24 | 1746 | 04100B24 | Grooved Bones | Material | Others |
-| 68160112 | 04100A70 | 1747 | 04100A70 | Deepshell | Material | Others |
-| 68160113 | 04100A71 | 1748 | 04100A71 | Large Toxic Kumori | Material | Others |
-| 68160114 | 04100A72 | 1749 | 04100A72 | Split-Jaw Buttlefly | Material | Others |
-| 68160115 | 04100A73 | 1750 | 04100A73 | Prairie Cricket | Material | Others |
-| 68160116 | 04100A74 | 1751 | 04100A74 | Valiabiscus | Material | Others |
-| 68160117 | 04100A75 | 1752 | 04100A75 | Large Armored Bream | Material | Others |
-| 68160118 | 04100A76 | 1753 | 04100A76 | Sun Springnight Carp | Material | Others |
-| 68160119 | 04100A77 | 1754 | 04100A77 | Locked Treasure Chest | Material | Others |
-| 68157499 | 0410003B | 1755 | 0410003B | #Rejected# | Material | Others |
-| 68157499 | 0410003B | 1756 | 0410003B | #Rejected# | Material | Others |
-| 68157499 | 0410003B | 1757 | 0410003B | #Rejected# | Material | Others |
+| 68160094 | 04100A5E | 1736 | 04100A5E | Noble Foreign Drawings | Material | Others |
+| 68160095 | 04100A5F | 1737 | 04100A5F | Treasured Foreign Drawings | Material | Others |
+| 68160096 | 04100A60 | 1738 | 04100A60 | Coastal Foreign Drawings | Material | Others |
+| 68160097 | 04100A61 | 1739 | 04100A61 | Numerical Foreign Drawings | Material | Others |
+| 68157499 | 0410003B | 1740 | 0410003B | #Rejected# | Material | Others |
+| 68157499 | 0410003B | 1741 | 0410003B | #Rejected# | Material | Others |
+| 68157499 | 0410003B | 1742 | 0410003B | #Rejected# | Material | Others |
+| 68160107 | 04100A6B | 1743 | 04100A6B | Rainbowshrooms | Material | Others |
+| 68160108 | 04100A6C | 1744 | 04100A6C | Jewel of the Fallen Star | Material | Others |
+| 68160109 | 04100A6D | 1745 | 04100A6D | Sinister Gloomcloth | Material | Others |
+| 68160110 | 04100A6E | 1746 | 04100A6E | Maximumpkin | Material | Others |
+| 68160111 | 04100A6F | 1747 | 04100A6F | Flouncejelly | Material | Others |
+| 68160291 | 04100B23 | 1748 | 04100B23 | Nohsic Snuffcap | Material | Others |
+| 68160292 | 04100B24 | 1749 | 04100B24 | Grooved Bones | Material | Others |
+| 68160112 | 04100A70 | 1750 | 04100A70 | Deepshell | Material | Others |
+| 68160113 | 04100A71 | 1751 | 04100A71 | Large Toxic Kumori | Material | Others |
+| 68160114 | 04100A72 | 1752 | 04100A72 | Split-Jaw Buttlefly | Material | Others |
+| 68160115 | 04100A73 | 1753 | 04100A73 | Prairie Cricket | Material | Others |
+| 68160116 | 04100A74 | 1754 | 04100A74 | Valiabiscus | Material | Others |
+| 68160117 | 04100A75 | 1755 | 04100A75 | Large Armored Bream | Material | Others |
+| 68160118 | 04100A76 | 1756 | 04100A76 | Sun Springnight Carp | Material | Others |
+| 68160119 | 04100A77 | 1757 | 04100A77 | Locked Treasure Chest | Material | Others |
 | 68157499 | 0410003B | 1758 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1759 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1760 | 0410003B | #Rejected# | Material | Others |
@@ -1854,113 +1854,138 @@ snow.data.ContentsIdSystem.SubCategoryType:
 | 68157499 | 0410003B | 1833 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1834 | 0410003B | #Rejected# | Material | Others |
 | 68157499 | 0410003B | 1835 | 0410003B | #Rejected# | Material | Others |
-| 68160243 | 04100AF3 | 1836 | 04100AF3 | Royal Order Certificate I | Material | Others |
-| 68160270 | 04100B0E | 1837 | 04100B0E | Royal Order Certificate II | Material | Others |
-| 68160244 | 04100AF4 | 1838 | 04100AF4 | Royal Order Certificate III | Material | Others |
-| 68160245 | 04100AF5 | 1839 | 04100AF5 | Adamant Jewel | Material | Others |
-| 68160246 | 04100AF6 | 1840 | 04100AF6 | Sovereign Jewel | Material | Others |
-| 68160247 | 04100AF7 | 1841 | 04100AF7 | Anomaly Jewel | Material | Others |
-| 68160248 | 04100AF8 | 1842 | 04100AF8 | King Armor Sphere | Material | Others |
-| 68160249 | 04100AF9 | 1843 | 04100AF9 | True Armor Sphere | Material | Others |
-| 68157499 | 0410003B | 1844 | 0410003B | #Rejected# | Material | Others |
-| 68157499 | 0410003B | 1845 | 0410003B | #Rejected# | Material | Others |
-| 68157499 | 0410003B | 1846 | 0410003B | #Rejected# | Material | Others |
-| 68160278 | 04100B16 | 1847 | 04100B16 | Haiku: In Song | Material | Others |
-| 68160279 | 04100B17 | 1848 | 04100B17 | F Ninja Belt | Material | Others |
-| 68160280 | 04100B18 | 1849 | 04100B18 | Tea Shop Cloth | Material | Others |
-| 68160281 | 04100B19 | 1850 | 04100B19 | Old Wrestler Print | Material | Others |
-| 68160282 | 04100B1A | 1851 | 04100B1A | Spa Scene: Sash | Material | Others |
-| 68160283 | 04100B1B | 1852 | 04100B1B | Spa Scene: Hairpin | Material | Others |
-| 68160284 | 04100B1C | 1853 | 04100B1C | Spa Scene: Clip | Material | Others |
-| 68160285 | 04100B1D | 1854 | 04100B1D | Spa Scene: Kimono | Material | Others |
-| 68160286 | 04100B1E | 1855 | 04100B1E | Ball of Soft Wool | Material | Others |
-| 68160287 | 04100B1F | 1856 | 04100B1F | Sea Chart (Copy) | Material | Others |
-| 68160288 | 04100B20 | 1857 | 04100B20 | Prima Bherna Eggplant | Material | Others |
-| 68160289 | 04100B21 | 1858 | 04100B21 | 4-Part Souvenir | Material | Others |
-| 68157499 | 0410003B | 1859 | 0410003B | #Rejected# | Material | Others |
-| 68160293 | 04100B25 | 1860 | 04100B25 | Hermitaur Coin | Material | Others |
-| 68160294 | 04100B26 | 1861 | 04100B26 | Bishaten Coin | Material | Others |
-| 68160295 | 04100B27 | 1862 | 04100B27 | Garangolm Coin | Material | Others |
-| 68160296 | 04100B28 | 1863 | 04100B28 | Lunagaron Coin | Material | Others |
-| 68160297 | 04100B29 | 1864 | 04100B29 | Espinas Coin | Material | Others |
-| 68160298 | 04100B2A | 1865 | 04100B2A | Furious Rajang Coin | Material | Others |
-| 68160299 | 04100B2B | 1866 | 04100B2B | Rager Coin | Material | Others |
-| 68160300 | 04100B2C | 1867 | 04100B2C | Hero King Coin | Material | Others |
-| 68160301 | 04100B2D | 1868 | 04100B2D | Garangolm Fist | Material | Others |
-| 68160302 | 04100B2E | 1869 | 04100B2E | Garangolm Shard | Material | Others |
-| 68160303 | 04100B2F | 1870 | 04100B2F | Consumption Parasite | Material | Others |
-| 68160304 | 04100B30 | 1871 | 04100B30 | Heavy Seething Scrap | OffcutsMaterial | Others |
-| 68160305 | 04100B31 | 1872 | 04100B31 | Heavy Resentment Scrap | OffcutsMaterial | Others |
-| 68160306 | 04100B32 | 1873 | 04100B32 | Platinum Egg | Material | Others |
-| 68160307 | 04100B33 | 1874 | 04100B33 | Elgado Ticket | Material | Others |
-| 68160308 | 04100B34 | 1875 | 04100B34 | Anomaly Ticket | Material | Others |
-| 68160309 | 04100B35 | 1876 | 04100B35 | Conqueror's Seal | Material | Others |
-| 68160310 | 04100B36 | 1877 | 04100B36 | Outfit Voucher+ | Material | Others |
-| 68160311 | 04100B37 | 1878 | 04100B37 | Gowngoat Thickfur | Material | Others |
-| 68160312 | 04100B38 | 1879 | 04100B38 | Basarios Lash | Material | Others |
-| 68160313 | 04100B39 | 1880 | 04100B39 | Large Herbivore Bone | Material | Others |
-| 68160314 | 04100B3A | 1881 | 04100B3A | Gold Rathian Weave | Material | Others |
-| 68160315 | 04100B3B | 1882 | 04100B3B | Rath Gleam | Material | Others |
-| 68160316 | 04100B3C | 1883 | 04100B3C | Afflicted Dire Scale | Material | Others |
-| 68160317 | 04100B3D | 1884 | 04100B3D | Afflicted Dire Bone | Material | Others |
-| 68160318 | 04100B3E | 1885 | 04100B3E | Afflicted Dire Horn | Material | Others |
-| 68160319 | 04100B3F | 1886 | 04100B3F | Afflicted Dire Shell | Material | Others |
-| 68160320 | 04100B40 | 1887 | 04100B40 | Afflicted Dire Claw | Material | Others |
-| 68160321 | 04100B41 | 1888 | 04100B41 | Afflicted Dire Fang | Material | Others |
-| 68160322 | 04100B42 | 1889 | 04100B42 | Afflicted Dire Wing | Material | Others |
-| 68160323 | 04100B43 | 1890 | 04100B43 | Afflicted Dire Blood | Material | Others |
-| 68160324 | 04100B44 | 1891 | 04100B44 | Afflicted Hardbone | Material | Others |
-| 68160325 | 04100B45 | 1892 | 04100B45 | Afflicted Hide+ | Material | Others |
-| 68160326 | 04100B46 | 1893 | 04100B46 | Afflicted Monster Hardbone | Material | Others |
-| 68160327 | 04100B47 | 1894 | 04100B47 | Afflicted Dragon Blood | Material | Others |
-| 68160328 | 04100B48 | 1895 | 04100B48 | Afflicted Scale+ | Material | Others |
-| 68160329 | 04100B49 | 1896 | 04100B49 | Afflicted Carapace | Material | Others |
-| 68160330 | 04100B4A | 1897 | 04100B4A | Afflicted Fang+ | Material | Others |
-| 68160331 | 04100B4B | 1898 | 04100B4B | Afflicted Claw+ | Material | Others |
-| 68160332 | 04100B4C | 1899 | 04100B4C | Afflicted Dire Scale+ | Material | Others |
-| 68160333 | 04100B4D | 1900 | 04100B4D | Afflicted Dire Hardbone | Material | Others |
-| 68160334 | 04100B4E | 1901 | 04100B4E | Afflicted Dire Horn+ | Material | Others |
-| 68160335 | 04100B4F | 1902 | 04100B4F | Afflicted Dire Carapace | Material | Others |
-| 68160336 | 04100B50 | 1903 | 04100B50 | Afflicted Dire Claw+ | Material | Others |
-| 68160337 | 04100B51 | 1904 | 04100B51 | Afflicted Dire Fang+ | Material | Others |
-| 68160338 | 04100B52 | 1905 | 04100B52 | Afflicted Dire Wing+ | Material | Others |
-| 68160339 | 04100B53 | 1906 | 04100B53 | Afflicted Dire Dragon Blood | Material | Others |
-| 68160340 | 04100B54 | 1907 | 04100B54 | Investigation Coin | Material | Others |
-| 68160341 | 04100B55 | 1908 | 04100B55 | Afflicted Slogbone | Material | Others |
-| 68160342 | 04100B56 | 1909 | 04100B56 | Afflicted Thickhide | Material | Others |
-| 68160343 | 04100B57 | 1910 | 04100B57 | Afflicted Monster Slogbone | Material | Others |
-| 68160344 | 04100B58 | 1911 | 04100B58 | Afflicted Pure Blood | Material | Others |
-| 68160345 | 04100B59 | 1912 | 04100B59 | Afflicted Shard | Material | Others |
-| 68160346 | 04100B5A | 1913 | 04100B5A | Afflicted Cortex | Material | Others |
-| 68160347 | 04100B5B | 1914 | 04100B5B | Afflicted Hardfang | Material | Others |
-| 68160348 | 04100B5C | 1915 | 04100B5C | Afflicted Hardclaw | Material | Others |
-| 68160349 | 04100B5D | 1916 | 04100B5D | Afflicted Dire Shard | Material | Others |
-| 68160350 | 04100B5E | 1917 | 04100B5E | Afflicted Dire Slogbone | Material | Others |
-| 68160351 | 04100B5F | 1918 | 04100B5F | Afflicted Dire Hardhorn | Material | Others |
-| 68160352 | 04100B60 | 1919 | 04100B60 | Afflicted Dire Cortex | Material | Others |
-| 68160353 | 04100B61 | 1920 | 04100B61 | Afflicted Dire Hardclaw | Material | Others |
-| 68160357 | 04100B65 | 1921 | 04100B65 | Royal Amber Essence | Material | Others |
-| 68160359 | 04100B67 | 1922 | 04100B67 | Steam Ticket | Material | Others |
-| 68160360 | 04100B68 | 1923 | 04100B68 | Ancient Fragment | Material | Others |
-| 68160363 | 04100B6B | 1924 | 04100B6B | Thief's Calling Card | Material | Others |
-| 68160364 | 04100B6C | 1925 | 04100B6C | Crimson Crystal Ticket | Material | Others |
-| 68160366 | 04100B6E | 1926 | 04100B6E | Ocean Ticket | Material | Others |
-| 68160367 | 04100B6F | 1927 | 04100B6F | Glasses Ticket | Material | Others |
-| 68160368 | 04100B70 | 1928 | 04100B70 | Black Winged Ears Ticket | Material | Others |
-| 68160369 | 04100B71 | 1929 | 04100B71 | Canyne Mask Ticket | Material | Others |
-| 68160373 | 04100B75 | 1930 | 04100B75 | Goocoo Plush (Raincoat) | Antique | Others |
-| 68160374 | 04100B76 | 1931 | 04100B76 | Poogie Plush (Emperor's Duds) | Antique | Others |
-| 68160375 | 04100B77 | 1932 | 04100B77 | Goocoo Plush (Velocidrome) | Antique | Others |
-| 68160376 | 04100B78 | 1933 | 04100B78 | Poogie Plush (Cool) | Antique | Others |
-| 68160381 | 04100B7D | 1934 | 04100B7D | Chameleos Risegem | Material | Others |
-| 68160382 | 04100B7E | 1935 | 04100B7E | Daora Risegem | Material | Others |
-| 68160383 | 04100B7F | 1936 | 04100B7F | Teostra Risegem | Material | Others |
-| 68160387 | 04100B83 | 1937 | 04100B83 | Risen Chameleos Scroll | Antique | Others |
-| 68160388 | 04100B84 | 1938 | 04100B84 | Chaotic Gore Magala Scroll | Antique | Others |
-| 68160389 | 04100B85 | 1939 | 04100B85 | Risen Kushala Daora Scroll | Antique | Others |
-| 68160390 | 04100B86 | 1940 | 04100B86 | Risen Teostra Scroll | Antique | Others |
-| 68160396 | 04100B8C | 1941 | 04100B8C | Chaos Scale | Material | Others |
-| 68160397 | 04100B8D | 1942 | 04100B8D | Diametrical Horn | Material | Others |
-| 68160398 | 04100B8E | 1943 | 04100B8E | Antinomic Wing | Material | Others |
-| 68160399 | 04100B8F | 1944 | 04100B8F | Contrary Scale | Material | Others |
-| 68160400 | 04100B90 | 1945 | 04100B90 | Heavy Chaotic Scrap | OffcutsMaterial | Others |
+| 68157499 | 0410003B | 1836 | 0410003B | #Rejected# | Material | Others |
+| 68157499 | 0410003B | 1837 | 0410003B | #Rejected# | Material | Others |
+| 68157499 | 0410003B | 1838 | 0410003B | #Rejected# | Material | Others |
+| 68160243 | 04100AF3 | 1839 | 04100AF3 | Royal Order Certificate I | Material | Others |
+| 68160270 | 04100B0E | 1840 | 04100B0E | Royal Order Certificate II | Material | Others |
+| 68160244 | 04100AF4 | 1841 | 04100AF4 | Royal Order Certificate III | Material | Others |
+| 68160245 | 04100AF5 | 1842 | 04100AF5 | Adamant Jewel | Material | Others |
+| 68160246 | 04100AF6 | 1843 | 04100AF6 | Sovereign Jewel | Material | Others |
+| 68160247 | 04100AF7 | 1844 | 04100AF7 | Anomaly Jewel | Material | Others |
+| 68160248 | 04100AF8 | 1845 | 04100AF8 | King Armor Sphere | Material | Others |
+| 68160249 | 04100AF9 | 1846 | 04100AF9 | True Armor Sphere | Material | Others |
+| 68157499 | 0410003B | 1847 | 0410003B | #Rejected# | Material | Others |
+| 68157499 | 0410003B | 1848 | 0410003B | #Rejected# | Material | Others |
+| 68157499 | 0410003B | 1849 | 0410003B | #Rejected# | Material | Others |
+| 68160278 | 04100B16 | 1850 | 04100B16 | Haiku: In Song | Material | Others |
+| 68160279 | 04100B17 | 1851 | 04100B17 | F Ninja Belt | Material | Others |
+| 68160280 | 04100B18 | 1852 | 04100B18 | Tea Shop Cloth | Material | Others |
+| 68160281 | 04100B19 | 1853 | 04100B19 | Old Wrestler Print | Material | Others |
+| 68160282 | 04100B1A | 1854 | 04100B1A | Spa Scene: Sash | Material | Others |
+| 68160283 | 04100B1B | 1855 | 04100B1B | Spa Scene: Hairpin | Material | Others |
+| 68160284 | 04100B1C | 1856 | 04100B1C | Spa Scene: Clip | Material | Others |
+| 68160285 | 04100B1D | 1857 | 04100B1D | Spa Scene: Kimono | Material | Others |
+| 68160286 | 04100B1E | 1858 | 04100B1E | Ball of Soft Wool | Material | Others |
+| 68160287 | 04100B1F | 1859 | 04100B1F | Sea Chart (Copy) | Material | Others |
+| 68160288 | 04100B20 | 1860 | 04100B20 | Prima Bherna Eggplant | Material | Others |
+| 68160289 | 04100B21 | 1861 | 04100B21 | 4-Part Souvenir | Material | Others |
+| 68157499 | 0410003B | 1862 | 0410003B | #Rejected# | Material | Others |
+| 68160293 | 04100B25 | 1863 | 04100B25 | Hermitaur Coin | Material | Others |
+| 68160294 | 04100B26 | 1864 | 04100B26 | Bishaten Coin | Material | Others |
+| 68160295 | 04100B27 | 1865 | 04100B27 | Garangolm Coin | Material | Others |
+| 68160296 | 04100B28 | 1866 | 04100B28 | Lunagaron Coin | Material | Others |
+| 68160297 | 04100B29 | 1867 | 04100B29 | Espinas Coin | Material | Others |
+| 68160298 | 04100B2A | 1868 | 04100B2A | Furious Rajang Coin | Material | Others |
+| 68160299 | 04100B2B | 1869 | 04100B2B | Rager Coin | Material | Others |
+| 68160300 | 04100B2C | 1870 | 04100B2C | Hero King Coin | Material | Others |
+| 68160301 | 04100B2D | 1871 | 04100B2D | Garangolm Fist | Material | Others |
+| 68160302 | 04100B2E | 1872 | 04100B2E | Garangolm Shard | Material | Others |
+| 68160303 | 04100B2F | 1873 | 04100B2F | Consumption Parasite | Material | Others |
+| 68160304 | 04100B30 | 1874 | 04100B30 | Heavy Seething Scrap | OffcutsMaterial | Others |
+| 68160305 | 04100B31 | 1875 | 04100B31 | Heavy Resentment Scrap | OffcutsMaterial | Others |
+| 68160306 | 04100B32 | 1876 | 04100B32 | Platinum Egg | Material | Others |
+| 68160307 | 04100B33 | 1877 | 04100B33 | Elgado Ticket | Material | Others |
+| 68160308 | 04100B34 | 1878 | 04100B34 | Anomaly Ticket | Material | Others |
+| 68160309 | 04100B35 | 1879 | 04100B35 | Conqueror's Seal | Material | Others |
+| 68160310 | 04100B36 | 1880 | 04100B36 | Outfit Voucher+ | Material | Others |
+| 68160311 | 04100B37 | 1881 | 04100B37 | Gowngoat Thickfur | Material | Others |
+| 68160312 | 04100B38 | 1882 | 04100B38 | Basarios Lash | Material | Others |
+| 68160313 | 04100B39 | 1883 | 04100B39 | Large Herbivore Bone | Material | Others |
+| 68160314 | 04100B3A | 1884 | 04100B3A | Gold Rathian Weave | Material | Others |
+| 68160315 | 04100B3B | 1885 | 04100B3B | Rath Gleam | Material | Others |
+| 68160316 | 04100B3C | 1886 | 04100B3C | Afflicted Dire Scale | Material | Others |
+| 68160317 | 04100B3D | 1887 | 04100B3D | Afflicted Dire Bone | Material | Others |
+| 68160318 | 04100B3E | 1888 | 04100B3E | Afflicted Dire Horn | Material | Others |
+| 68160319 | 04100B3F | 1889 | 04100B3F | Afflicted Dire Shell | Material | Others |
+| 68160320 | 04100B40 | 1890 | 04100B40 | Afflicted Dire Claw | Material | Others |
+| 68160321 | 04100B41 | 1891 | 04100B41 | Afflicted Dire Fang | Material | Others |
+| 68160322 | 04100B42 | 1892 | 04100B42 | Afflicted Dire Wing | Material | Others |
+| 68160323 | 04100B43 | 1893 | 04100B43 | Afflicted Dire Blood | Material | Others |
+| 68160324 | 04100B44 | 1894 | 04100B44 | Afflicted Hardbone | Material | Others |
+| 68160325 | 04100B45 | 1895 | 04100B45 | Afflicted Hide+ | Material | Others |
+| 68160326 | 04100B46 | 1896 | 04100B46 | Afflicted Monster Hardbone | Material | Others |
+| 68160327 | 04100B47 | 1897 | 04100B47 | Afflicted Dragon Blood | Material | Others |
+| 68160328 | 04100B48 | 1898 | 04100B48 | Afflicted Scale+ | Material | Others |
+| 68160329 | 04100B49 | 1899 | 04100B49 | Afflicted Carapace | Material | Others |
+| 68160330 | 04100B4A | 1900 | 04100B4A | Afflicted Fang+ | Material | Others |
+| 68160331 | 04100B4B | 1901 | 04100B4B | Afflicted Claw+ | Material | Others |
+| 68160332 | 04100B4C | 1902 | 04100B4C | Afflicted Dire Scale+ | Material | Others |
+| 68160333 | 04100B4D | 1903 | 04100B4D | Afflicted Dire Hardbone | Material | Others |
+| 68160334 | 04100B4E | 1904 | 04100B4E | Afflicted Dire Horn+ | Material | Others |
+| 68160335 | 04100B4F | 1905 | 04100B4F | Afflicted Dire Carapace | Material | Others |
+| 68160336 | 04100B50 | 1906 | 04100B50 | Afflicted Dire Claw+ | Material | Others |
+| 68160337 | 04100B51 | 1907 | 04100B51 | Afflicted Dire Fang+ | Material | Others |
+| 68160338 | 04100B52 | 1908 | 04100B52 | Afflicted Dire Wing+ | Material | Others |
+| 68160339 | 04100B53 | 1909 | 04100B53 | Afflicted Dire Dragon Blood | Material | Others |
+| 68160340 | 04100B54 | 1910 | 04100B54 | Investigation Coin | Material | Others |
+| 68160341 | 04100B55 | 1911 | 04100B55 | Afflicted Slogbone | Material | Others |
+| 68160342 | 04100B56 | 1912 | 04100B56 | Afflicted Thickhide | Material | Others |
+| 68160343 | 04100B57 | 1913 | 04100B57 | Afflicted Monster Slogbone | Material | Others |
+| 68160344 | 04100B58 | 1914 | 04100B58 | Afflicted Pure Blood | Material | Others |
+| 68160345 | 04100B59 | 1915 | 04100B59 | Afflicted Shard | Material | Others |
+| 68160346 | 04100B5A | 1916 | 04100B5A | Afflicted Cortex | Material | Others |
+| 68160347 | 04100B5B | 1917 | 04100B5B | Afflicted Hardfang | Material | Others |
+| 68160348 | 04100B5C | 1918 | 04100B5C | Afflicted Hardclaw | Material | Others |
+| 68160349 | 04100B5D | 1919 | 04100B5D | Afflicted Dire Shard | Material | Others |
+| 68160350 | 04100B5E | 1920 | 04100B5E | Afflicted Dire Slogbone | Material | Others |
+| 68160351 | 04100B5F | 1921 | 04100B5F | Afflicted Dire Hardhorn | Material | Others |
+| 68160352 | 04100B60 | 1922 | 04100B60 | Afflicted Dire Cortex | Material | Others |
+| 68160353 | 04100B61 | 1923 | 04100B61 | Afflicted Dire Hardclaw | Material | Others |
+| 68160354 | 04100B62 | 1924 | 04100B62 | Afflicted Dire Hardfang | Material | Others |
+| 68160355 | 04100B63 | 1925 | 04100B63 | Afflicted Dire Fellwing | Material | Others |
+| 68160356 | 04100B64 | 1926 | 04100B64 | Afflicted Dire Darkblood | Material | Others |
+| 68160357 | 04100B65 | 1927 | 04100B65 | Royal Amber Essence | Material | Others |
+| 68160359 | 04100B67 | 1928 | 04100B67 | Steam Ticket | Material | Others |
+| 68160360 | 04100B68 | 1929 | 04100B68 | Ancient Fragment | Material | Others |
+| 68160362 | 04100B6A | 1930 | 04100B6A | Small Flower Pot | Material | Others |
+| 68160363 | 04100B6B | 1931 | 04100B6B | Thief's Calling Card | Material | Others |
+| 68160364 | 04100B6C | 1932 | 04100B6C | Crimson Crystal Ticket | Material | Others |
+| 68160365 | 04100B6D | 1933 | 04100B6D | Bandana Ticket | Material | Others |
+| 68160366 | 04100B6E | 1934 | 04100B6E | Ocean Ticket | Material | Others |
+| 68160367 | 04100B6F | 1935 | 04100B6F | Glasses Ticket | Material | Others |
+| 68160368 | 04100B70 | 1936 | 04100B70 | Black Winged Ears Ticket | Material | Others |
+| 68160369 | 04100B71 | 1937 | 04100B71 | Canyne Mask Ticket | Material | Others |
+| 68160370 | 04100B72 | 1938 | 04100B72 | Fluffy Ticket | Material | Others |
+| 68160373 | 04100B75 | 1939 | 04100B75 | Goocoo Plush (Raincoat) | Antique | Others |
+| 68160374 | 04100B76 | 1940 | 04100B76 | Poogie Plush (Emperor's Duds) | Antique | Others |
+| 68160375 | 04100B77 | 1941 | 04100B77 | Goocoo Plush (Velocidrome) | Antique | Others |
+| 68160376 | 04100B78 | 1942 | 04100B78 | Poogie Plush (Cool) | Antique | Others |
+| 68160377 | 04100B79 | 1943 | 04100B79 | Goocoo Plush (Scarlet) | Antique | Others |
+| 68160378 | 04100B7A | 1944 | 04100B7A | Poogie Plush (Memorial Stripes) | Antique | Others |
+| 68160381 | 04100B7D | 1945 | 04100B7D | Chameleos Risegem | Material | Others |
+| 68160382 | 04100B7E | 1946 | 04100B7E | Daora Risegem | Material | Others |
+| 68160383 | 04100B7F | 1947 | 04100B7F | Teostra Risegem | Material | Others |
+| 68160384 | 04100B80 | 1948 | 04100B80 | Valstrax Risegem | Material | Others |
+| 68160387 | 04100B83 | 1949 | 04100B83 | Risen Chameleos Scroll | Antique | Others |
+| 68160388 | 04100B84 | 1950 | 04100B84 | Chaotic Gore Magala Scroll | Antique | Others |
+| 68160389 | 04100B85 | 1951 | 04100B85 | Risen Kushala Daora Scroll | Antique | Others |
+| 68160390 | 04100B86 | 1952 | 04100B86 | Risen Teostra Scroll | Antique | Others |
+| 68160391 | 04100B87 | 1953 | 04100B87 | Velkhana Scroll | Antique | Others |
+| 68160392 | 04100B88 | 1954 | 04100B88 | Risen Valstrax Scroll | Antique | Others |
+| 68160396 | 04100B8C | 1955 | 04100B8C | Chaos Scale | Material | Others |
+| 68160397 | 04100B8D | 1956 | 04100B8D | Diametrical Horn | Material | Others |
+| 68160398 | 04100B8E | 1957 | 04100B8E | Antinomic Wing | Material | Others |
+| 68160399 | 04100B8F | 1958 | 04100B8F | Contrary Scale | Material | Others |
+| 68160400 | 04100B90 | 1959 | 04100B90 | Heavy Chaotic Scrap | OffcutsMaterial | Others |
+| 68160401 | 04100B91 | 1960 | 04100B91 | Risen Dragonbone | Material | Others |
+| 68160402 | 04100B92 | 1961 | 04100B92 | Risen Dragonbone+ | Material | Others |
+| 68160408 | 04100B98 | 1962 | 04100B98 | Crystal Shard | Material | Others |
+| 68160409 | 04100B99 | 1963 | 04100B99 | Velkhana Cortex | Material | Others |
+| 68160410 | 04100B9A | 1964 | 04100B9A | Velkhana Hardclaw | Material | Others |
+| 68160411 | 04100B9B | 1965 | 04100B9B | Velkhana Crownhorn | Material | Others |
+| 68160412 | 04100B9C | 1966 | 04100B9C | Velkhana Fellwing | Material | Others |
+| 68160413 | 04100B9D | 1967 | 04100B9D | Velkhana Lash | Material | Others |
+| 68160414 | 04100B9E | 1968 | 04100B9E | Velkhana Crystal | Material | Others |
+| 68160415 | 04100B9F | 1969 | 04100B9F | Heavy Velkhana Scrap | OffcutsMaterial | Others |
+| 68160416 | 04100BA0 | 1970 | 04100BA0 | Velkhana Statue | Antique | Others |
