@@ -114,10 +114,10 @@
 | EmType025_08 | 00000819 | EnemyIndex108 | 108 | Risen Chameleos |
 | EmType027_08 | 0000081B | EnemyIndex109 | 109 | Risen Teostra |
 |  |  | EnemyIndex110 | 110 |  |
-|  |  | EnemyIndex111 | 111 |  |
+| EmType086_08 | 00000856 | EnemyIndex111 | 111 | Risen Crimson Glow Valstrax |
 |  |  | EnemyIndex112 | 112 |  |
 | EmType071_05 | 00000547 | EnemyIndex113 | 113 | Chaotic Gore Magala |
-|  |  | EnemyIndex114 | 114 |  |
+| EmType124_00 | 0000007C | EnemyIndex114 | 114 | Velkhana |
 |  |  | EnemyIndex115 | 115 |  |
 |  |  | EnemyIndex116 | 116 |  |
 |  |  | EnemyIndex117 | 117 |  |
