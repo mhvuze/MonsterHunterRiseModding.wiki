@@ -143,6 +143,9 @@
 | 145 | Pl_EquipSkill_228 | Strife |
 | 140 | Pl_EquipSkill_229 | Frostcraft |
 | 141 | Pl_EquipSkill_230 | Dragon Conversion |
+| 142 | Pl_EquipSkill_231 | Heaven-Sent |
+| 143 | Pl_EquipSkill_232 | Frenzied Bloodlust |
+| 146 | Pl_EquipSkill_233 | Shock Absorber |
 
 
 # Rampage Skill IDs

@@ -1846,3 +1846,33 @@ snow.data.DataDef.PlArmorId:
 | 0C3001D2 | Minoto Arms | 466 | A_Arm | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |
 | 0C4001D2 | Minoto Waist | 466 | A_Waist | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |
 | 0C5001D2 | Minoto Legs | 466 | A_Leg | 229 | pl411 | 466 | Minoto | 0x00000000 | 3009104 | True |
+| 0C1001B8 | Alice Head | 440 | A_Head | 188 | pl370 | 440 | Alice | 0x00000000 | 3009208 | True |
+| 0C2001B8 | Alice Suit | 440 | A_Chest | 188 | pl370 | 440 | Alice | 0x00000000 | 3009208 | True |
+| 0C3001B8 | Alice Braces | 440 | A_Arm | 188 | pl370 | 440 | Alice | 0x00000000 | 3009208 | True |
+| 0C4001B8 | Alice Coil | 440 | A_Waist | 188 | pl370 | 440 | Alice | 0x00000000 | 3009208 | True |
+| 0C5001B8 | Alice Legs | 440 | A_Leg | 188 | pl370 | 440 | Alice | 0x00000000 | 3009208 | True |
+| 0C1001C3 | Wild Head | 451 | A_Head | 246 | pl428 | 451 | Wild | 0x00000000 | 3009005 | True |
+| 0C2001C3 | Wild Body | 451 | A_Chest | 246 | pl428 | 451 | Wild | 0x00000000 | 3009005 | True |
+| 0C3001C3 | Wild Arms | 451 | A_Arm | 246 | pl428 | 451 | Wild | 0x00000000 | 3009005 | True |
+| 0C4001C3 | Wild Waist | 451 | A_Waist | 246 | pl428 | 451 | Wild | 0x00000000 | 3009005 | True |
+| 0C5001C3 | Wild Legs | 451 | A_Leg | 246 | pl428 | 451 | Wild | 0x00000000 | 3009005 | True |
+| 0C1001F4 | Tempest Crown | 500 | A_Head | 241 | pl423 | 500 | Tempest | 0x00000000 | 19501 | True |
+| 0C2001F4 | Tempest Robe | 500 | A_Chest | 241 | pl423 | 500 | Tempest | 0x00000000 | 19501 | True |
+| 0C3001F4 | Tempest Sleeves | 500 | A_Arm | 241 | pl423 | 500 | Tempest | 0x00000000 | 19501 | True |
+| 0C4001F4 | Tempest Obi | 500 | A_Waist | 241 | pl423 | 500 | Tempest | 0x00000000 | 19501 | True |
+| 0C5001F4 | Tempest Hakama | 500 | A_Leg | 241 | pl423 | 500 | Tempest | 0x00000000 | 19501 | True |
+| 0C1001F5 | Virtue Helm | 501 | A_Head | 237 | pl419 | 501 | Virtue | 0x00000000 | 20501 | True |
+| 0C2001F5 | Virtue Mail | 501 | A_Chest | 237 | pl419 | 501 | Virtue | 0x00000000 | 20501 | True |
+| 0C3001F5 | Virtue Braces | 501 | A_Arm | 237 | pl419 | 501 | Virtue | 0x00000000 | 20501 | True |
+| 0C4001F5 | Virtue Coil | 501 | A_Waist | 237 | pl419 | 501 | Virtue | 0x00000000 | 20501 | True |
+| 0C5001F5 | Virtue Greaves | 501 | A_Leg | 237 | pl419 | 501 | Virtue | 0x00000000 | 20501 | True |
+| 0C1001FA | Prudence Helm | 506 | A_Head | 237 | pl419 | 506 | Prudence | 0x00000000 | 20502 | True |
+| 0C2001FA | Prudence Mail | 506 | A_Chest | 237 | pl419 | 506 | Prudence | 0x00000000 | 20502 | True |
+| 0C3001FA | Prudence Braces | 506 | A_Arm | 237 | pl419 | 506 | Prudence | 0x00000000 | 20502 | True |
+| 0C4001FA | Prudence Coil | 506 | A_Waist | 237 | pl419 | 506 | Prudence | 0x00000000 | 20502 | True |
+| 0C5001FA | Prudence Greaves | 506 | A_Leg | 237 | pl419 | 506 | Prudence | 0x00000000 | 20502 | True |
+| 0C1001F8 | #Rejected# | 504 | A_Head | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | False |
+| 0C2001F8 | Buff Chest | 504 | A_Chest | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | True |
+| 0C3001F8 | Buff Arms | 504 | A_Arm | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | True |
+| 0C4001F8 | Buff Waist | 504 | A_Waist | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | True |
+| 0C5001F8 | Buff Legs | 504 | A_Leg | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | True |
