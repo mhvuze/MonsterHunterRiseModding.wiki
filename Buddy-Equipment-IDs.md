@@ -147,6 +147,86 @@ snow.data.DataDef.OtWeaponId:
 | 1C100069 | F Reddnaught Sword | 105 | OtWeapon_Airou_105 | 41 | ota128 | 105 | Felyne Valstrax | 104 |
 | 1C10006B | F Rampage Bokken S | 107 | OtWeapon_Airou_107 | 61 | ota148 | 107 | Felyne Rampage S | 105 |
 | 1C100077 | F Azure Era Fan | 119 | OtWeapon_Airou_119 | 73 | ota160 | 119 | Azure Era | 106 |
+| 1C1000C8 | F Kamura Legacy Bokken | 200 | OtWeapon_Airou_200 | 50 | ota137 | 200 | F Kamura Legacy | 200 |
+| 1C1000C9 | F Bone Wedge X | 201 | OtWeapon_Airou_201 | 54 | ota141 | 201 | Felyne Acorn X | 201 |
+| 1C1000CA | F Paw Punch X | 202 | OtWeapon_Airou_202 | 55 | ota142 | 202 | Felyne Paws X | 202 |
+| 1C1000CB | F Bone Hammer X | 203 | OtWeapon_Airou_203 | 13 | ota028 | 203 | Felyne Bone X | 204 |
+| 1C1000CC | F Eltalite Sword | 204 | OtWeapon_Airou_204 | 14 | ota029 | 204 | Felyne Alloy X | 203 |
+| 1C1000CD | F Smorgasbord | 205 | OtWeapon_Airou_205 | 43 | ota130 | 205 | Felyne Gargwa X | 205 |
+| 1C1000CE | F Alta Net X | 206 | OtWeapon_Airou_206 | 45 | ota132 | 206 | Felyne Altaroth X | 209 |
+| 1C1000CF | F Bnaha Dagger X | 207 | OtWeapon_Airou_207 | 46 | ota133 | 207 | Felyne Bnahabra X | 208 |
+| 1C1000D0 | F Fish Stick X | 208 | OtWeapon_Airou_208 | 47 | ota134 | 208 | Felyne Popo X | 206 |
+| 1C1000D1 | F Izuchi Sickle X | 209 | OtWeapon_Airou_209 | 15 | ota101 | 209 | Felyne Izuchi X | 211 |
+| 1C1000D2 | F Arzuros Mace X | 210 | OtWeapon_Airou_210 | 26 | ota112 | 210 | Felyne Arzuros X | 215 |
+| 1C1000D3 | F Baggi Cudgel X | 211 | OtWeapon_Airou_211 | 27 | ota113 | 211 | Felyne Baggi X | 212 |
+| 1C1000D4 | F Lagombi Staff X | 212 | OtWeapon_Airou_212 | 28 | ota114 | 212 | Felyne Lagombi X | 216 |
+| 1C1000D5 | F Aknosom Rapier X | 213 | OtWeapon_Airou_213 | 16 | ota102 | 213 | Felyne Aknosom X | 218 |
+| 1C1000D6 | F Kulu Lute X | 214 | OtWeapon_Airou_214 | 0 | ota003 | 214 | Felyne Kulu X | 213 |
+| 1C1000D7 | F Tetra Water Shot X | 215 | OtWeapon_Airou_215 | 17 | ota103 | 215 | Felyne Tetra X | 222 |
+| 1C1000D8 | F Wroggi Guitar X | 216 | OtWeapon_Airou_216 | 29 | ota115 | 216 | Felyne Wroggi X | 214 |
+| 1C1000D9 | F Khezu Whaccine X | 217 | OtWeapon_Airou_217 | 31 | ota117 | 217 | Felyne Khezu X | 228 |
+| 1C1000DA | F Mycetic Rod | 218 | OtWeapon_Airou_218 | 57 | ota144 | 218 | Felyne True Chaos | 223 |
+| 1C1000DB | F Edel Rod X | 219 | OtWeapon_Airou_219 | 58 | ota145 | 219 | Felyne Edel X | 224 |
+| 1C1000DC | F Slagtoth Leaf X | 220 | OtWeapon_Airou_220 | 42 | ota129 | 220 | Felyne Slagtoth X | 227 |
+| 1C1000DD | F Jaggi Knife X | 221 | OtWeapon_Airou_221 | 44 | ota131 | 221 | Felyne Jaggi X | 210 |
+| 1C1000DE | F Rheno Hammer X | 222 | OtWeapon_Airou_222 | 48 | ota135 | 222 | Felyne Rheno X | 207 |
+| 1C1000DF | F Ludroth Paw X | 223 | OtWeapon_Airou_223 | 30 | ota116 | 223 | Felyne Ludroth X | 219 |
+| 1C1000E0 | F Barroth Mace X | 224 | OtWeapon_Airou_224 | 2 | ota005 | 224 | Felyne Barroth X | 220 |
+| 1C1000E1 | F Volvi Lantern X | 225 | OtWeapon_Airou_225 | 32 | ota118 | 225 | Felyne Volvi X | 217 |
+| 1C1000E2 | F Bishaten Fan X | 226 | OtWeapon_Airou_226 | 18 | ota104 | 226 | Felyne Bishaten X | 229 |
+| 1C1000E3 | F Pukei Bow X | 227 | OtWeapon_Airou_227 | 1 | ota004 | 227 | Felyne Pukei X | 230 |
+| 1C1000E4 | F Basarios Axe X | 228 | OtWeapon_Airou_228 | 33 | ota119 | 228 | Felyne Basarios X | 232 |
+| 1C1000E5 | F Swiftblur Rapier | 229 | OtWeapon_Airou_229 | 6 | ota009 | 229 | Felyne Rathian X | 234 |
+| 1C1000E6 | F Jyura Sword X | 230 | OtWeapon_Airou_230 | 3 | ota006 | 230 | Felyne Jyura X | 231 |
+| 1C1000E7 | F DeathStench Scythe X | 231 | OtWeapon_Airou_231 | 12 | ota027 | 231 | Felyne D. Stench X | 225 |
+| 1C1000E8 | F Mosgharl Broom X | 232 | OtWeapon_Airou_232 | 56 | ota143 | 232 | Felyne Mosgharl X | 237 |
+| 1C1000E9 | F Ibushi Pure War Fan | 233 | OtWeapon_Airou_233 | 24 | ota110 | 233 | Felyne Ibushi - Pure | 270 |
+| 1C1000EA | F Mewsurper's Yowl | 234 | OtWeapon_Airou_234 | 37 | ota123 | 234 | Felyne Zinogre X | 251 |
+| 1C1000EB | F Somnacanth Rod X | 235 | OtWeapon_Airou_235 | 19 | ota105 | 235 | Felyne Somna X | 233 |
+| 1C1000EC | F Barioth Knife X | 236 | OtWeapon_Airou_236 | 34 | ota120 | 236 | Felyne Barioth X | 238 |
+| 1C1000ED | F Kadachi Fork X | 237 | OtWeapon_Airou_237 | 4 | ota007 | 237 | Felyne Kadachi X | 235 |
+| 1C1000EE | F Anja Bonehammer X | 238 | OtWeapon_Airou_238 | 5 | ota008 | 238 | Felyne Anja X | 236 |
+| 1C1000EF | F Narga Shuriken X | 239 | OtWeapon_Airou_239 | 35 | ota121 | 239 | Felyne Narga X | 240 |
+| 1C1000F0 | F Charring Blade | 240 | OtWeapon_Airou_240 | 7 | ota016 | 240 | Felyne Rathalos X | 250 |
+| 1C1000F1 | F Crimson Sky Parasol | 241 | OtWeapon_Airou_241 | 36 | ota122 | 241 | Felyne Mizutsune X | 249 |
+| 1C1000F2 | F Jelly Shade X | 242 | OtWeapon_Airou_242 | 51 | ota138 | 242 | Felyne Jelly X | 259 |
+| 1C1000F3 | Cat-astrophe Knell | 243 | OtWeapon_Airou_243 | 52 | ota139 | 243 | Felyne Cat-aclysm X | 248 |
+| 1C1000F4 | F Goss Hammer X | 244 | OtWeapon_Airou_244 | 21 | ota107 | 244 | Felyne Goss X | 241 |
+| 1C1000F5 | F Tigerblossom | 245 | OtWeapon_Airou_245 | 20 | ota106 | 245 | F Sinister Demon | 239 |
+| 1C1000F6 | F Almudron Mech X | 246 | OtWeapon_Airou_246 | 22 | ota108 | 246 | Felyne Almudron X | 244 |
+| 1C1000F7 | F Diablos Hammer X | 247 | OtWeapon_Airou_247 | 8 | ota017 | 247 | Felyne Diablos X | 258 |
+| 1C1000F8 | F Tigrex Whammer X | 248 | OtWeapon_Airou_248 | 38 | ota124 | 248 | Felyne Tigrex X | 257 |
+| 1C1000F9 | F True Golden Gadget | 249 | OtWeapon_Airou_249 | 39 | ota125 | 249 | Felyne True Puppeteer | 266 |
+| 1C1000FA | F Rakna Tome X | 250 | OtWeapon_Airou_250 | 23 | ota109 | 250 | Felyne Rakna X | 245 |
+| 1C1000FB | F Narwa Pure Drum | 251 | OtWeapon_Airou_251 | 25 | ota111 | 251 | Felyne Narwa - Pure | 271 |
+| 1C1000FC | F Bazelgeuse Mace X | 252 | OtWeapon_Airou_252 | 11 | ota026 | 252 | Felyne Bazel X | 267 |
+| 1C1000FD | F Genie Breath X | 253 | OtWeapon_Airou_253 | 40 | ota127 | 253 | Felyne Genie X | 262 |
+| 1C1000FE | F Kushala Wand X | 254 | OtWeapon_Airou_254 | 10 | ota023 | 254 | Felyne Kushala X | 261 |
+| 1C1000FF | F Kaiser Mace X | 255 | OtWeapon_Airou_255 | 9 | ota022 | 255 | Felyne Kaiser X | 263 |
+| 1C100100 | F Reddnaught Eclipse Sword | 256 | OtWeapon_Airou_256 | 41 | ota128 | 256 | F Valstrax - Eclipse | 272 |
+| 1C100102 | F Daimyo Shears | 258 | OtWeapon_Airou_258 | 74 | ota200 | 258 | Felyne Daimyo | 221 |
+| 1C100103 | F Ceanataur Cutter | 259 | OtWeapon_Airou_259 | 75 | ota201 | 259 | Felyne Ceanataur | 243 |
+| 1C100104 | F Golm Garden | 260 | OtWeapon_Airou_260 | 83 | ota209 | 260 | Felyne Golm | 242 |
+| 1C100105 | F Seregios Edge | 261 | OtWeapon_Airou_261 | 78 | ota204 | 261 | Felyne Seregios | 256 |
+| 1C100106 | F St. Elmo's Javelin | 262 | OtWeapon_Airou_262 | 79 | ota205 | 262 | Felyne Astalos | 253 |
+| 1C100107 | F Lunagaron Claw | 263 | OtWeapon_Airou_263 | 82 | ota208 | 263 | Felyne Lunagaron | 252 |
+| 1C100108 | F Katzenseele | 264 | OtWeapon_Airou_264 | 76 | ota202 | 264 | Felyne Gore | 255 |
+| 1C100109 | F Espinas Sword | 265 | OtWeapon_Airou_265 | 85 | ota211 | 265 | Felyne Espinas | 254 |
+| 1C10010A | F La Venyasss | 266 | OtWeapon_Airou_266 | 77 | ota203 | 266 | Felyne Angel | 265 |
+| 1C10010B | F Magna Grudge Axe | 267 | OtWeapon_Airou_267 | 86 | ota212 | 267 | F Sinister Grudge | 273 |
+| 1C10010C | F Malzeno Sword | 268 | OtWeapon_Airou_268 | 81 | ota207 | 268 | Felyne Malzeno | 264 |
+| 1C10010D | Felyne Pride Mace | 269 | OtWeapon_Airou_269 | 80 | ota206 | 269 | Felyne Pride | 274 |
+| 1C10010E | F Archdemon Staff | 270 | OtWeapon_Airou_270 | 84 | ota210 | 270 | F Archdemon | 269 |
+| 1C10010F | F Shikigami Talisman | 271 | OtWeapon_Airou_271 | 89 | ota215 | 271 | Felyne Shikigami | 226 |
+| 1C100110 | F Snowshear Horn | 272 | OtWeapon_Airou_272 | 90 | ota216 | 272 | Felyne Snowshear | 246 |
+| 1C100111 | F Meownarch Sword | 273 | OtWeapon_Airou_273 | 87 | ota213 | 273 | Felyne Meownarch | 268 |
+| 1C100112 | F Red Basket | 274 | OtWeapon_Airou_274 | 88 | ota214 | 274 | Felyne Red | 260 |
+| 1C100113 | F Barbanya Cutlass | 275 | OtWeapon_Airou_275 | 91 | ota217 | 275 | Felyne Barbanya | 247 |
+| 1C100114 | F Fairy Staff | 276 | OtWeapon_Airou_276 | 92 | ota218 | 276 | F Fairy | 278 |
+| 1C100115 | F Purrlock Loupe | 277 | OtWeapon_Airou_277 | 93 | ota219 | 277 | Felyne Purrlock | 276 |
+| 1C100117 | F Tuna/Chicken | 279 | OtWeapon_Airou_279 | 106 | ota233 | 289 | Felyne Chaotic | 275 |
+| 1C100118 | Felyne Rimeguard Lance | 280 | OtWeapon_Airou_280 | 107 | ota234 | 290 | Felyne Rimeguard | 277 |
+| 1C100119 | F Cursed Cloud | 281 | OtWeapon_Airou_281 | 108 | ota235 | 291 | Felyne Majestic | 279 |
 
 ## Palamute Weapon IDs
 | Weapon ID | Weapon Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
@@ -240,6 +320,77 @@ snow.data.DataDef.OtWeaponId:
 | 1C200057 | C Crimson Sword | 87 | OtWeapon_Dog_087 | 65574 | otd040 | 65623 | Canyne Valstrax | 86 |
 | 1C200059 | C Rampage Sword S | 89 | OtWeapon_Dog_089 | 65589 | otd055 | 65625 | Canyne Rampage S | 87 |
 | 1C200064 | C Azure Era Wyrmblade | 100 | OtWeapon_Dog_100 | 65601 | otd067 | 65636 | Azure Era | 88 |
+| 1C2000C8 | C Kamura Legacy Blade | 200 | OtWeapon_Dog_200 | 65576 | otd042 | 65736 | C Kamura Legacy | 200 |
+| 1C2000C9 | C Bone Hammer X | 201 | OtWeapon_Dog_201 | 65580 | otd046 | 65737 | Canyne Bone X | 202 |
+| 1C2000CA | C Alloy Sword X | 202 | OtWeapon_Dog_202 | 65581 | otd047 | 65738 | Canyne Alloy X | 201 |
+| 1C2000CB | C Izuchi Sickle X | 203 | OtWeapon_Dog_203 | 65536 | otd001 | 65739 | Canyne Izuchi X | 203 |
+| 1C2000CC | C Arzuros Rifle X | 204 | OtWeapon_Dog_204 | 65547 | otd012 | 65740 | Canyne Arzuros X | 207 |
+| 1C2000CD | C Baggi Baton X | 205 | OtWeapon_Dog_205 | 65548 | otd013 | 65741 | Canyne Baggi X | 204 |
+| 1C2000CE | C Lagombi Doll X | 206 | OtWeapon_Dog_206 | 65549 | otd014 | 65742 | Canyne Lagombi X | 208 |
+| 1C2000CF | C Aknosom Pennon X | 207 | OtWeapon_Dog_207 | 65537 | otd002 | 65743 | Canyne Aknosom X | 210 |
+| 1C2000D0 | C Kulu-Ya-Ku Jar X | 208 | OtWeapon_Dog_208 | 65550 | otd015 | 65744 | Canyne Kulu X | 205 |
+| 1C2000D1 | C Tetranadon Oar X | 209 | OtWeapon_Dog_209 | 65538 | otd003 | 65745 | Canyne Tetra X | 214 |
+| 1C2000D2 | C Wroggi Spiker X | 210 | OtWeapon_Dog_210 | 65551 | otd016 | 65746 | Canyne Wroggi X | 206 |
+| 1C2000D3 | C Khezu Arma X | 211 | OtWeapon_Dog_211 | 65554 | otd019 | 65747 | Canyne Khezu X | 219 |
+| 1C2000D4 | C One-Bash Cudgel | 212 | OtWeapon_Dog_212 | 65584 | otd050 | 65748 | Canyne True Chaos | 215 |
+| 1C2000D5 | C Edel Rod X | 213 | OtWeapon_Dog_213 | 65585 | otd051 | 65749 | Canyne Edel X | 216 |
+| 1C2000D6 | C Ludroth Chakram X | 214 | OtWeapon_Dog_214 | 65552 | otd017 | 65750 | Canyne Ludroth X | 211 |
+| 1C2000D7 | C Barroth Mace X | 215 | OtWeapon_Dog_215 | 65553 | otd018 | 65751 | Canyne Barroth X | 212 |
+| 1C2000D8 | C Volvidon Stunner X | 216 | OtWeapon_Dog_216 | 65555 | otd020 | 65752 | Canyne Volvidon X | 209 |
+| 1C2000D9 | C Bishaten Fan X | 217 | OtWeapon_Dog_217 | 65539 | otd004 | 65753 | Canyne Bishaten X | 220 |
+| 1C2000DA | C Pukei Bow X | 218 | OtWeapon_Dog_218 | 65556 | otd021 | 65754 | Canyne Pukei X | 221 |
+| 1C2000DB | C Basarios Axe X | 219 | OtWeapon_Dog_219 | 65557 | otd022 | 65755 | Canyne Basarios X | 223 |
+| 1C2000DC | C Rathian Axe X | 220 | OtWeapon_Dog_220 | 65558 | otd023 | 65756 | Canyne Rathian X | 225 |
+| 1C2000DD | C Jyuratodus Sword X | 221 | OtWeapon_Dog_221 | 65568 | otd033 | 65757 | Canyne Jyuratodus X | 222 |
+| 1C2000DE | C D. Stench Scythe X | 222 | OtWeapon_Dog_222 | 65582 | otd048 | 65758 | C Death Stench X | 217 |
+| 1C2000DF | C Mosgharl Wraith X | 223 | OtWeapon_Dog_223 | 65583 | otd049 | 65759 | Canyne Mosgharl X | 228 |
+| 1C2000E0 | C Ibushi Pure Sword | 224 | OtWeapon_Dog_224 | 65545 | otd010 | 65760 | Canyne Ibushi - Pure | 261 |
+| 1C2000E1 | C Thunderblade | 225 | OtWeapon_Dog_225 | 65565 | otd030 | 65761 | Canyne Zinogre X | 242 |
+| 1C2000E2 | C Somnacanth Wand X | 226 | OtWeapon_Dog_226 | 65540 | otd005 | 65762 | Canyne Somna X | 224 |
+| 1C2000E3 | C Barioth Fang X | 227 | OtWeapon_Dog_227 | 65559 | otd024 | 65763 | Canyne Barioth X | 229 |
+| 1C2000E4 | C Kadachi Sail X | 228 | OtWeapon_Dog_228 | 65560 | otd025 | 65764 | Canyne Kadachi X | 226 |
+| 1C2000E5 | C Anjanath Club X | 229 | OtWeapon_Dog_229 | 65561 | otd026 | 65765 | Canyne Anja X | 227 |
+| 1C2000E6 | C Narga Shuriken X | 230 | OtWeapon_Dog_230 | 65562 | otd027 | 65766 | Canyne Nargacuga X | 231 |
+| 1C2000E7 | C Rathalos Sword X | 231 | OtWeapon_Dog_231 | 65564 | otd029 | 65767 | Canyne Rathalos X | 241 |
+| 1C2000E8 | Houndhowler | 232 | OtWeapon_Dog_232 | 65563 | otd028 | 65768 | Canyne Mizutsune X | 240 |
+| 1C2000E9 | C Jelly Travel Bag X | 233 | OtWeapon_Dog_233 | 65577 | otd043 | 65769 | Canyne Jelly X | 250 |
+| 1C2000EA | Disastaroo Bell | 234 | OtWeapon_Dog_234 | 65578 | otd044 | 65770 | Canyne Barking X | 239 |
+| 1C2000EB | C Goss Harag Club X | 235 | OtWeapon_Dog_235 | 65542 | otd007 | 65771 | Canyne Goss X | 232 |
+| 1C2000EC | C Omen Blade | 236 | OtWeapon_Dog_236 | 65541 | otd006 | 65772 | C Sinister Demon | 230 |
+| 1C2000ED | C Almudron Wings X | 237 | OtWeapon_Dog_237 | 65543 | otd008 | 65773 | Canyne Almudron X | 235 |
+| 1C2000EE | C Diablos Hammer X | 238 | OtWeapon_Dog_238 | 65567 | otd032 | 65774 | Canyne Diablos X | 249 |
+| 1C2000EF | C Tigrex Maul X | 239 | OtWeapon_Dog_239 | 65566 | otd031 | 65775 | Canyne Tigrex X | 248 |
+| 1C2000F0 | C Pure Golden Drum | 240 | OtWeapon_Dog_240 | 65569 | otd034 | 65776 | Canyne Pure Golden | 257 |
+| 1C2000F1 | C Rakna Lamp X | 241 | OtWeapon_Dog_241 | 65544 | otd009 | 65777 | Canyne Rakna X | 236 |
+| 1C2000F2 | C Narwa's Pure Staff | 242 | OtWeapon_Dog_242 | 65546 | otd011 | 65778 | Canyne Narwa - Pure | 262 |
+| 1C2000F3 | C Bazelgeuse Mace X | 243 | OtWeapon_Dog_243 | 65573 | otd039 | 65779 | Canyne Bazelgeuse X | 258 |
+| 1C2000F4 | C Mizuha Wand X | 244 | OtWeapon_Dog_244 | 65571 | otd037 | 65780 | Canyne Mizuha X | 253 |
+| 1C2000F5 | C Daora's Scythe X | 245 | OtWeapon_Dog_245 | 65570 | otd036 | 65781 | Canyne Kushala X | 252 |
+| 1C2000F6 | C Kaiser Horn X | 246 | OtWeapon_Dog_246 | 65572 | otd038 | 65782 | Canyne Kaiser X | 254 |
+| 1C2000F7 | C Crimson Eclipse Sword | 247 | OtWeapon_Dog_247 | 65574 | otd040 | 65783 | C Valstrax - Eclipse | 263 |
+| 1C2000F9 | C Hermitaur Ball | 249 | OtWeapon_Dog_249 | 65602 | otd100 | 65785 | Canyne Hermitaur | 213 |
+| 1C2000FA | C Ceanataur Cutter | 250 | OtWeapon_Dog_250 | 65603 | otd101 | 65786 | Canyne Ceanataur | 234 |
+| 1C2000FB | C Garangolm Guards | 251 | OtWeapon_Dog_251 | 65611 | otd109 | 65787 | Canyne Garangolm | 233 |
+| 1C2000FC | C Regios Edge | 252 | OtWeapon_Dog_252 | 65606 | otd104 | 65788 | Canyne Regios | 247 |
+| 1C2000FD | C Astalos Lance | 253 | OtWeapon_Dog_253 | 65607 | otd105 | 65789 | Canyne Astalos | 244 |
+| 1C2000FE | C Lunagaron Creeper | 254 | OtWeapon_Dog_254 | 65610 | otd108 | 65790 | Canyne Lunagaron | 243 |
+| 1C2000FF | Shura de Canis | 255 | OtWeapon_Dog_255 | 65604 | otd102 | 65791 | Canyne Gore | 246 |
+| 1C200100 | C Espinas Knife | 256 | OtWeapon_Dog_256 | 65613 | otd111 | 65792 | Canyne Espinas | 245 |
+| 1C200101 | La Galucion | 257 | OtWeapon_Dog_257 | 65605 | otd103 | 65793 | Canyne Angel Veil | 256 |
+| 1C200102 | C Magna Grudge Blade | 258 | OtWeapon_Dog_258 | 65614 | otd112 | 65794 | C Sinister Grudge | 264 |
+| 1C200103 | C Malzeno Wing | 259 | OtWeapon_Dog_259 | 65609 | otd107 | 65795 | Canyne Malzeno | 255 |
+| 1C200104 | C Pride Mace | 260 | OtWeapon_Dog_260 | 65608 | otd106 | 65797 | Canyne Pride | 265 |
+| 1C200105 | C Archdemon Fang | 261 | OtWeapon_Dog_261 | 65612 | otd110 | 65798 | C Archdemon | 260 |
+| 1C200106 | C Shikigami Talisman | 262 | OtWeapon_Dog_262 | 65618 | otd116 | 65799 | Canyne Shikigami | 218 |
+| 1C200107 | C Snowshear Mallet | 263 | OtWeapon_Dog_263 | 65619 | otd117 | 65800 | Canyne Snowshear | 237 |
+| 1C200108 | C Knight Sword | 264 | OtWeapon_Dog_264 | 65615 | otd113 | 65801 | Canyne Knight | 259 |
+| 1C200109 | C Red Basket | 265 | OtWeapon_Dog_265 | 65616 | otd114 | 65802 | Canyne Red | 251 |
+| 1C20010A | C Blackbeard Cutlass | 266 | OtWeapon_Dog_266 | 65620 | otd118 | 65803 | Canyne Blackbeard | 238 |
+| 1C20010B | C Fairy Bell | 267 | OtWeapon_Dog_267 | 65621 | otd119 | 65804 | C Fairy | 269 |
+| 1C20010C | C Arfsène Cane | 268 | OtWeapon_Dog_268 | 65622 | otd120 | 65805 | C Arfsène | 267 |
+| 1C20010E | C Beef/Bone | 270 | OtWeapon_Dog_270 | 65633 | otd131 | 65816 | Canyne Chaotic | 266 |
+| 1C20010F | Canyne Rimeguard Blade | 271 | OtWeapon_Dog_271 | 65634 | otd132 | 65817 | Canyne Rimeguard | 268 |
+| 1C200110 | C Cursed Wind | 272 | OtWeapon_Dog_272 | 65635 | otd133 | 65818 | Canyne Majestic | 270 |
 
 ## Palico Armor IDs
 | Armor ID | Armor Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
@@ -449,7 +600,7 @@ snow.data.DataDef.OtWeaponId:
 | 2010006A | F Stealth Hood S | 106 | OtArmor_Airou_Head_106 | 53 | ota140 | 106 | Felyne Stealth S | 202 |
 | 2020006A | F Stealth Garb S | 106 | OtArmor_Airou_Chest_106 | 53 | ota140 | 106 | Felyne Stealth S | 203 |
 | 2010006C | Fish Collar | 108 | OtArmor_Airou_Head_108 | 67 | ota154 | 108 | Fish | 204 |
-| 2020006C |  | 108 | OtArmor_Airou_Chest_108 | 67 | ota154 | 108 | Fish | 205 |
+| 2020006C | Unknown | 108 | OtArmor_Airou_Chest_108 | 67 | ota154 | 108 | Fish | 205 |
 | 2010006D | Forest Cat Costume Head | 109 | OtArmor_Airou_Head_109 | 63 | ota150 | 109 | Forest Cat Costume | 206 |
 | 2020006D | Forest Cat Costume Body | 109 | OtArmor_Airou_Chest_109 | 63 | ota150 | 109 | Forest Cat Costume | 207 |
 | 2010006E | F Sinister Seal Mask | 110 | OtArmor_Airou_Head_110 | 59 | ota146 | 110 | F Sinister Seal | 208 |
@@ -457,23 +608,201 @@ snow.data.DataDef.OtWeaponId:
 | 2010006F | Nine Tails Costume Head | 111 | OtArmor_Airou_Head_111 | 64 | ota151 | 111 | Nine Tails Costume | 210 |
 | 2020006F | Nine Tails Costume Body | 111 | OtArmor_Airou_Chest_111 | 64 | ota151 | 111 | Nine Tails Costume | 211 |
 | 20100070 | Bell Collar | 112 | OtArmor_Airou_Head_112 | 65 | ota152 | 112 | Bell | 212 |
-| 20200070 |  | 112 | OtArmor_Airou_Chest_112 | 65 | ota152 | 112 | Bell | 213 |
+| 20200070 | Unknown | 112 | OtArmor_Airou_Chest_112 | 65 | ota152 | 112 | Bell | 213 |
 | 20100071 | Heart Collar | 113 | OtArmor_Airou_Head_113 | 66 | ota153 | 113 | Heart | 214 |
-| 20200071 |  | 113 | OtArmor_Airou_Chest_113 | 66 | ota153 | 113 | Heart | 215 |
+| 20200071 | Unknown | 113 | OtArmor_Airou_Chest_113 | 66 | ota153 | 113 | Heart | 215 |
 | 20100072 | Spiked Collar | 114 | OtArmor_Airou_Head_114 | 68 | ota155 | 114 | Spiked | 216 |
-| 20200072 |  | 114 | OtArmor_Airou_Chest_114 | 68 | ota155 | 114 | Spiked | 217 |
+| 20200072 | Unknown | 114 | OtArmor_Airou_Chest_114 | 68 | ota155 | 114 | Spiked | 217 |
 | 20100073 | Bow Collar | 115 | OtArmor_Airou_Head_115 | 69 | ota156 | 115 | Bow | 218 |
-| 20200073 |  | 115 | OtArmor_Airou_Chest_115 | 69 | ota156 | 115 | Bow | 219 |
+| 20200073 | Unknown | 115 | OtArmor_Airou_Chest_115 | 69 | ota156 | 115 | Bow | 219 |
 | 20100074 | Canyne Mask | 116 | OtArmor_Airou_Head_116 | 70 | ota157 | 116 | Canyne | 220 |
-| 20200074 |  | 116 | OtArmor_Airou_Chest_116 | 70 | ota157 | 116 | Canyne | 221 |
-| 20100075 |  | 117 | OtArmor_Airou_Head_117 | 62 | ota149 | 117 | Felyne Floral | 222 |
+| 20200074 | Unknown | 116 | OtArmor_Airou_Chest_116 | 70 | ota157 | 116 | Canyne | 221 |
+| 20100075 | Unknown | 117 | OtArmor_Airou_Head_117 | 62 | ota149 | 117 | Felyne Floral | 222 |
 | 20200075 | F Floral Yukata | 117 | OtArmor_Airou_Chest_117 | 62 | ota149 | 117 | Felyne Floral | 223 |
 | 20100076 | Tsukino Costume Head | 118 | OtArmor_Airou_Head_118 | 60 | ota147 | 118 | Tsukino Costume | 224 |
 | 20200076 | Tsukino Costume Body | 118 | OtArmor_Airou_Chest_118 | 60 | ota147 | 118 | Tsukino Costume | 225 |
-| 20100079 | Sonic Costume Head | 121 | OtArmor_Airou_Head_121 | 72 | ota159 | 121 | Sonic Costume | 226 |
-| 20200079 | Sonic Costume Body | 121 | OtArmor_Airou_Chest_121 | 72 | ota159 | 121 | Sonic Costume | 227 |
 | 20100077 | F Azure Era Lion's Head | 119 | OtArmor_Airou_Head_119 | 73 | ota160 | 119 | Azure Era | 228 |
 | 20200077 | F Azure Era Kimono | 119 | OtArmor_Airou_Chest_119 | 73 | ota160 | 119 | Azure Era | 229 |
+| 20100079 | Sonic Costume Head | 121 | OtArmor_Airou_Head_121 | 72 | ota159 | 121 | Sonic Costume | 226 |
+| 20200079 | Sonic Costume Body | 121 | OtArmor_Airou_Chest_121 | 72 | ota159 | 121 | Sonic Costume | 227 |
+| 201000C8 | F Kamura Legacy Hood | 200 | OtArmor_Airou_Head_200 | 50 | ota137 | 200 | F Kamura Legacy | 500 |
+| 202000C8 | F Kamura Legacy Garb | 200 | OtArmor_Airou_Chest_200 | 50 | ota137 | 200 | F Kamura Legacy | 501 |
+| 201000C9 | F Acorn Helm X | 201 | OtArmor_Airou_Head_201 | 54 | ota141 | 201 | Felyne Acorn X | 502 |
+| 202000C9 | F Acorn Mail X | 201 | OtArmor_Airou_Chest_201 | 54 | ota141 | 201 | Felyne Acorn X | 503 |
+| 201000CB | F Bone Helm X | 203 | OtArmor_Airou_Head_203 | 13 | ota028 | 203 | Felyne Bone X | 506 |
+| 202000CB | F Bone Mail X | 203 | OtArmor_Airou_Chest_203 | 13 | ota028 | 203 | Felyne Bone X | 507 |
+| 201000CC | F Alloy Helm X | 204 | OtArmor_Airou_Head_204 | 14 | ota029 | 204 | Felyne Alloy X | 504 |
+| 202000CC | F Alloy Mail X | 204 | OtArmor_Airou_Chest_204 | 14 | ota029 | 204 | Felyne Alloy X | 505 |
+| 201000CD | F Gargwa Mask X | 205 | OtArmor_Airou_Head_205 | 43 | ota130 | 205 | Felyne Gargwa X | 508 |
+| 202000CD | F Gargwa Vest X | 205 | OtArmor_Airou_Chest_205 | 43 | ota130 | 205 | Felyne Gargwa X | 509 |
+| 201000CE | F Alta Hat X | 206 | OtArmor_Airou_Head_206 | 45 | ota132 | 206 | Felyne Altaroth X | 516 |
+| 202000CE | F Alta Shirt X | 206 | OtArmor_Airou_Chest_206 | 45 | ota132 | 206 | Felyne Altaroth X | 517 |
+| 201000CF | F Bnaha Cap X | 207 | OtArmor_Airou_Head_207 | 46 | ota133 | 207 | Felyne Bnahabra X | 514 |
+| 202000CF | F Bnaha Suit X | 207 | OtArmor_Airou_Chest_207 | 46 | ota133 | 207 | Felyne Bnahabra X | 515 |
+| 201000D0 | F Popo Head X | 208 | OtArmor_Airou_Head_208 | 47 | ota134 | 208 | Felyne Popo X | 510 |
+| 202000D0 | F Popo Wear X | 208 | OtArmor_Airou_Chest_208 | 47 | ota134 | 208 | Felyne Popo X | 511 |
+| 201000D1 | F Izuchi Helm X | 209 | OtArmor_Airou_Head_209 | 15 | ota101 | 209 | Felyne Izuchi X | 520 |
+| 202000D1 | F Izuchi Mail X | 209 | OtArmor_Airou_Chest_209 | 15 | ota101 | 209 | Felyne Izuchi X | 521 |
+| 201000D2 | F Arzuros Helm X | 210 | OtArmor_Airou_Head_210 | 26 | ota112 | 210 | Felyne Arzuros X | 528 |
+| 202000D2 | F Arzuros Mail X | 210 | OtArmor_Airou_Chest_210 | 26 | ota112 | 210 | Felyne Arzuros X | 529 |
+| 201000D3 | F Baggi Helm X | 211 | OtArmor_Airou_Head_211 | 27 | ota113 | 211 | Felyne Baggi X | 522 |
+| 202000D3 | F Baggi Mail X | 211 | OtArmor_Airou_Chest_211 | 27 | ota113 | 211 | Felyne Baggi X | 523 |
+| 201000D4 | F Lagombi Helm X | 212 | OtArmor_Airou_Head_212 | 28 | ota114 | 212 | Felyne Lagombi X | 530 |
+| 202000D4 | F Lagombi Mail X | 212 | OtArmor_Airou_Chest_212 | 28 | ota114 | 212 | Felyne Lagombi X | 531 |
+| 201000D5 | F Aknosom Helm X | 213 | OtArmor_Airou_Head_213 | 16 | ota102 | 213 | Felyne Aknosom X | 534 |
+| 202000D5 | F Aknosom Mail X | 213 | OtArmor_Airou_Chest_213 | 16 | ota102 | 213 | Felyne Aknosom X | 535 |
+| 201000D6 | Felyne Kulu Turban X | 214 | OtArmor_Airou_Head_214 | 0 | ota003 | 214 | Felyne Kulu X | 524 |
+| 202000D6 | Felyne Kulu Vest X | 214 | OtArmor_Airou_Chest_214 | 0 | ota003 | 214 | Felyne Kulu X | 525 |
+| 201000D7 | F Tetranadon Cap X | 215 | OtArmor_Airou_Head_215 | 17 | ota103 | 215 | Felyne Tetra X | 542 |
+| 202000D7 | F Tetranadon Mail X | 215 | OtArmor_Airou_Chest_215 | 17 | ota103 | 215 | Felyne Tetra X | 543 |
+| 201000D8 | F Wroggi Helm X | 216 | OtArmor_Airou_Head_216 | 29 | ota115 | 216 | Felyne Wroggi X | 526 |
+| 202000D8 | F Wroggi Mail X | 216 | OtArmor_Airou_Chest_216 | 29 | ota115 | 216 | Felyne Wroggi X | 527 |
+| 201000D9 | F Khezu Catnurse X | 217 | OtArmor_Airou_Head_217 | 31 | ota117 | 217 | Felyne Khezu X | 554 |
+| 202000D9 | F Khezu Smock X | 217 | OtArmor_Airou_Chest_217 | 31 | ota117 | 217 | Felyne Khezu X | 555 |
+| 201000DA | F Grand Chaos Bulbs | 218 | OtArmor_Airou_Head_218 | 57 | ota144 | 218 | Felyne True Chaos | 544 |
+| 202000DA | F Grand Chaos Skirt | 218 | OtArmor_Airou_Chest_218 | 57 | ota144 | 218 | Felyne True Chaos | 545 |
+| 201000DB | F Edel Pigtails X | 219 | OtArmor_Airou_Head_219 | 58 | ota145 | 219 | Felyne Edel X | 546 |
+| 202000DB | F Edel Frills X | 219 | OtArmor_Airou_Chest_219 | 58 | ota145 | 219 | Felyne Edel X | 547 |
+| 201000DC | F Slagtoth Hood X | 220 | OtArmor_Airou_Head_220 | 42 | ota129 | 220 | Felyne Slagtoth X | 552 |
+| 202000DC | F Slagtoth Cape X | 220 | OtArmor_Airou_Chest_220 | 42 | ota129 | 220 | Felyne Slagtoth X | 553 |
+| 201000DD | F Jaggi Helm X | 221 | OtArmor_Airou_Head_221 | 44 | ota131 | 221 | Felyne Jaggi X | 518 |
+| 202000DD | F Jaggi Mail X | 221 | OtArmor_Airou_Chest_221 | 44 | ota131 | 221 | Felyne Jaggi X | 519 |
+| 201000DE | F Rheno Helm X | 222 | OtArmor_Airou_Head_222 | 48 | ota135 | 222 | Felyne Rheno X | 512 |
+| 202000DE | F Rheno Mail X | 222 | OtArmor_Airou_Chest_222 | 48 | ota135 | 222 | Felyne Rheno X | 513 |
+| 201000DF | F Ludroth Helm X | 223 | OtArmor_Airou_Head_223 | 30 | ota116 | 223 | Felyne Ludroth X | 536 |
+| 202000DF | F Ludroth Mail X | 223 | OtArmor_Airou_Chest_223 | 30 | ota116 | 223 | Felyne Ludroth X | 537 |
+| 201000E0 | F Barroth Helm X | 224 | OtArmor_Airou_Head_224 | 2 | ota005 | 224 | Felyne Barroth X | 538 |
+| 202000E0 | F Barroth Mail X | 224 | OtArmor_Airou_Chest_224 | 2 | ota005 | 224 | Felyne Barroth X | 539 |
+| 201000E1 | F Volvi Helm X | 225 | OtArmor_Airou_Head_225 | 32 | ota118 | 225 | Felyne Volvi X | 532 |
+| 202000E1 | F Volvi Mail X | 225 | OtArmor_Airou_Chest_225 | 32 | ota118 | 225 | Felyne Volvi X | 533 |
+| 201000E2 | F Bishaten Mask X | 226 | OtArmor_Airou_Head_226 | 18 | ota104 | 226 | Felyne Bishaten X | 556 |
+| 202000E2 | F Bishaten Garb X | 226 | OtArmor_Airou_Chest_226 | 18 | ota104 | 226 | Felyne Bishaten X | 557 |
+| 201000E3 | F Pukei Hood X | 227 | OtArmor_Airou_Head_227 | 1 | ota004 | 227 | Felyne Pukei X | 558 |
+| 202000E3 | F Pukei Mantle X | 227 | OtArmor_Airou_Chest_227 | 1 | ota004 | 227 | Felyne Pukei X | 559 |
+| 201000E4 | F Basarios Helm X | 228 | OtArmor_Airou_Head_228 | 33 | ota119 | 228 | Felyne Basarios X | 562 |
+| 202000E4 | F Basarios Mail X | 228 | OtArmor_Airou_Chest_228 | 33 | ota119 | 228 | Felyne Basarios X | 563 |
+| 201000E5 | F Rathian Helm X | 229 | OtArmor_Airou_Head_229 | 6 | ota009 | 229 | Felyne Rathian X | 566 |
+| 202000E5 | F Rathian Mail X | 229 | OtArmor_Airou_Chest_229 | 6 | ota009 | 229 | Felyne Rathian X | 567 |
+| 201000E6 | F Jyura Helm X | 230 | OtArmor_Airou_Head_230 | 3 | ota006 | 230 | Felyne Jyura X | 560 |
+| 202000E6 | F Jyuratodus Mail X | 230 | OtArmor_Airou_Chest_230 | 3 | ota006 | 230 | Felyne Jyura X | 561 |
+| 201000E7 | F Death Stench Hood X | 231 | OtArmor_Airou_Head_231 | 12 | ota027 | 231 | Felyne D. Stench X | 548 |
+| 202000E7 | F Death Stench Coat X | 231 | OtArmor_Airou_Chest_231 | 12 | ota027 | 231 | Felyne D. Stench X | 549 |
+| 201000E8 | F Mosgharl Hat X | 232 | OtArmor_Airou_Head_232 | 56 | ota143 | 232 | Felyne Mosgharl X | 572 |
+| 202000E8 | F Mosgharl Mail X | 232 | OtArmor_Airou_Chest_232 | 56 | ota143 | 232 | Felyne Mosgharl X | 573 |
+| 201000E9 | F Ibushi Pure Lock | 233 | OtArmor_Airou_Head_233 | 24 | ota110 | 233 | Felyne Ibushi - Pure | 638 |
+| 202000E9 | F Ibushi Pure Cloud | 233 | OtArmor_Airou_Chest_233 | 24 | ota110 | 233 | Felyne Ibushi - Pure | 639 |
+| 201000EA | F Zinogre Helm X | 234 | OtArmor_Airou_Head_234 | 37 | ota123 | 234 | Felyne Zinogre X | 600 |
+| 202000EA | F Zinogre Mail X | 234 | OtArmor_Airou_Chest_234 | 37 | ota123 | 234 | Felyne Zinogre X | 601 |
+| 201000EB | F Somnacanth Hood X | 235 | OtArmor_Airou_Head_235 | 19 | ota105 | 235 | Felyne Somna X | 564 |
+| 202000EB | F Somnacanth Robe X | 235 | OtArmor_Airou_Chest_235 | 19 | ota105 | 235 | Felyne Somna X | 565 |
+| 201000EC | F Barioth Helm X | 236 | OtArmor_Airou_Head_236 | 34 | ota120 | 236 | Felyne Barioth X | 576 |
+| 202000EC | F Barioth Mail X | 236 | OtArmor_Airou_Chest_236 | 34 | ota120 | 236 | Felyne Barioth X | 577 |
+| 201000ED | F Kadachi Hood X | 237 | OtArmor_Airou_Head_237 | 4 | ota007 | 237 | Felyne Kadachi X | 568 |
+| 202000ED | F Kadachi Suit X | 237 | OtArmor_Airou_Chest_237 | 4 | ota007 | 237 | Felyne Kadachi X | 569 |
+| 201000EE | F Anja Helm X | 238 | OtArmor_Airou_Head_238 | 5 | ota008 | 238 | Felyne Anja X | 570 |
+| 202000EE | F Anja Mail X | 238 | OtArmor_Airou_Chest_238 | 5 | ota008 | 238 | Felyne Anja X | 571 |
+| 201000EF | F Narga Helm X | 239 | OtArmor_Airou_Head_239 | 35 | ota121 | 239 | Felyne Narga X | 580 |
+| 202000EF | F Narga Mail X | 239 | OtArmor_Airou_Chest_239 | 35 | ota121 | 239 | Felyne Narga X | 581 |
+| 201000F0 | F Rathalos Helm X | 240 | OtArmor_Airou_Head_240 | 7 | ota016 | 240 | Felyne Rathalos X | 598 |
+| 202000F0 | F Rathalos Mail X | 240 | OtArmor_Airou_Chest_240 | 7 | ota016 | 240 | Felyne Rathalos X | 599 |
+| 201000F1 | F Mizutsune Kasa X | 241 | OtArmor_Airou_Head_241 | 36 | ota122 | 241 | Felyne Mizutsune X | 596 |
+| 202000F1 | F Mizutsune Suit X | 241 | OtArmor_Airou_Chest_241 | 36 | ota122 | 241 | Felyne Mizutsune X | 597 |
+| 201000F2 | F Jelly Bonnet X | 242 | OtArmor_Airou_Head_242 | 51 | ota138 | 242 | Felyne Jelly X | 616 |
+| 202000F2 | F Jelly Hide X | 242 | OtArmor_Airou_Chest_242 | 51 | ota138 | 242 | Felyne Jelly X | 617 |
+| 201000F4 | F Goss Harag Mask X | 244 | OtArmor_Airou_Head_244 | 21 | ota107 | 244 | Felyne Goss X | 582 |
+| 202000F4 | F Goss Harag Suit X | 244 | OtArmor_Airou_Chest_244 | 21 | ota107 | 244 | Felyne Goss X | 583 |
+| 201000F5 | F Sinister Demon Helm | 245 | OtArmor_Airou_Head_245 | 20 | ota106 | 245 | F Sinister Demon | 578 |
+| 202000F5 | F Sinister Demon Torso | 245 | OtArmor_Airou_Chest_245 | 20 | ota106 | 245 | F Sinister Demon | 579 |
+| 201000F6 | F Almudron Head X | 246 | OtArmor_Airou_Head_246 | 22 | ota108 | 246 | Felyne Almudron X | 588 |
+| 202000F6 | F Almudron Body X | 246 | OtArmor_Airou_Chest_246 | 22 | ota108 | 246 | Felyne Almudron X | 589 |
+| 201000F7 | F Diablos Helm X | 247 | OtArmor_Airou_Head_247 | 8 | ota017 | 247 | Felyne Diablos X | 614 |
+| 202000F7 | F Diablos Mail X | 247 | OtArmor_Airou_Chest_247 | 8 | ota017 | 247 | Felyne Diablos X | 615 |
+| 201000F8 | F Tigrex Helm X | 248 | OtArmor_Airou_Head_248 | 38 | ota124 | 248 | Felyne Tigrex X | 612 |
+| 202000F8 | F Tigrex Mail X | 248 | OtArmor_Airou_Chest_248 | 38 | ota124 | 248 | Felyne Tigrex X | 613 |
+| 201000F9 | F True Puppeteer Mask | 249 | OtArmor_Airou_Head_249 | 39 | ota125 | 249 | Felyne True Puppeteer | 630 |
+| 202000F9 | F True Puppeteer Garb | 249 | OtArmor_Airou_Chest_249 | 39 | ota125 | 249 | Felyne True Puppeteer | 631 |
+| 201000FA | F Rakna X Couronne | 250 | OtArmor_Airou_Head_250 | 23 | ota109 | 250 | Felyne Rakna X | 590 |
+| 202000FA | F Rakna Robe X | 250 | OtArmor_Airou_Chest_250 | 23 | ota109 | 250 | Felyne Rakna X | 591 |
+| 201000FB | F Narwa Pure Lock | 251 | OtArmor_Airou_Head_251 | 25 | ota111 | 251 | Felyne Narwa - Pure | 640 |
+| 202000FB | F Narwa Pure Cloud | 251 | OtArmor_Airou_Chest_251 | 25 | ota111 | 251 | Felyne Narwa - Pure | 641 |
+| 201000FC | F Bazelgeuse Helm X | 252 | OtArmor_Airou_Head_252 | 11 | ota026 | 252 | Felyne Bazel X | 632 |
+| 202000FC | F Bazelgeuse Mail X | 252 | OtArmor_Airou_Chest_252 | 11 | ota026 | 252 | Felyne Bazel X | 633 |
+| 201000FD | F Genie Helm X | 253 | OtArmor_Airou_Head_253 | 40 | ota127 | 253 | Felyne Genie X | 622 |
+| 202000FD | F Genie Carpet X | 253 | OtArmor_Airou_Chest_253 | 40 | ota127 | 253 | Felyne Genie X | 623 |
+| 201000FE | F Kushala Snarl X | 254 | OtArmor_Airou_Head_254 | 10 | ota023 | 254 | Felyne Kushala X | 620 |
+| 202000FE | F Kushala Vise X | 254 | OtArmor_Airou_Chest_254 | 10 | ota023 | 254 | Felyne Kushala X | 621 |
+| 201000FF | F Kaiser Crown X | 255 | OtArmor_Airou_Head_255 | 9 | ota022 | 255 | Felyne Kaiser X | 624 |
+| 202000FF | F Kaiser Panoply X | 255 | OtArmor_Airou_Chest_255 | 9 | ota022 | 255 | Felyne Kaiser X | 625 |
+| 20100100 | F Valstrax Eclipse Helm | 256 | OtArmor_Airou_Head_256 | 41 | ota128 | 256 | F Valstrax - Eclipse | 642 |
+| 20200100 | F Valstrax Eclipse Mail | 256 | OtArmor_Airou_Chest_256 | 41 | ota128 | 256 | F Valstrax - Eclipse | 643 |
+| 20100101 | F True Stealth Hood | 257 | OtArmor_Airou_Head_257 | 53 | ota140 | 257 | Felyne True Stealth | 574 |
+| 20200101 | F True Stealth Garb | 257 | OtArmor_Airou_Chest_257 | 53 | ota140 | 257 | Felyne True Stealth | 575 |
+| 20100102 | F Daimyo Mask | 258 | OtArmor_Airou_Head_258 | 74 | ota200 | 258 | Felyne Daimyo | 540 |
+| 20200102 | F Daimyo Suit | 258 | OtArmor_Airou_Chest_258 | 74 | ota200 | 258 | Felyne Daimyo | 541 |
+| 20100103 | F Ceanataur Mask | 259 | OtArmor_Airou_Head_259 | 75 | ota201 | 259 | Felyne Ceanataur | 586 |
+| 20200103 | F Ceanataur Suit | 259 | OtArmor_Airou_Chest_259 | 75 | ota201 | 259 | Felyne Ceanataur | 587 |
+| 20100104 | F Golm Base | 260 | OtArmor_Airou_Head_260 | 83 | ota209 | 260 | Felyne Golm | 584 |
+| 20200104 | F Golm Wall | 260 | OtArmor_Airou_Chest_260 | 83 | ota209 | 260 | Felyne Golm | 585 |
+| 20100105 | F Seregios Helm | 261 | OtArmor_Airou_Head_261 | 78 | ota204 | 261 | Felyne Seregios | 610 |
+| 20200105 | F Seregios Mail | 261 | OtArmor_Airou_Chest_261 | 78 | ota204 | 261 | Felyne Seregios | 611 |
+| 20100106 | F Astalos Mask | 262 | OtArmor_Airou_Head_262 | 79 | ota205 | 262 | Felyne Astalos | 604 |
+| 20200106 | F Astalos Suit | 262 | OtArmor_Airou_Chest_262 | 79 | ota205 | 262 | Felyne Astalos | 605 |
+| 20100107 | F Lunagaron Helm | 263 | OtArmor_Airou_Head_263 | 82 | ota208 | 263 | Felyne Lunagaron | 602 |
+| 20200107 | F Lunagaron Mail | 263 | OtArmor_Airou_Chest_263 | 82 | ota208 | 263 | Felyne Lunagaron | 603 |
+| 20100108 | F Gore Horror | 264 | OtArmor_Airou_Head_264 | 76 | ota202 | 264 | Felyne Gore | 608 |
+| 20200108 | F Gore Ghost | 264 | OtArmor_Airou_Chest_264 | 76 | ota202 | 264 | Felyne Gore | 609 |
+| 20100109 | F Espinas Helm | 265 | OtArmor_Airou_Head_265 | 85 | ota211 | 265 | Felyne Espinas | 606 |
+| 20200109 | F Espinas Suit | 265 | OtArmor_Airou_Chest_265 | 85 | ota211 | 265 | Felyne Espinas | 607 |
+| 2010010A | F Angel Aura | 266 | OtArmor_Airou_Head_266 | 77 | ota203 | 266 | Felyne Angel | 628 |
+| 2020010A | F Angel Down | 266 | OtArmor_Airou_Chest_266 | 77 | ota203 | 266 | Felyne Angel | 629 |
+| 2010010B | F Sinister Grudge Helm | 267 | OtArmor_Airou_Head_267 | 86 | ota212 | 267 | F Sinister Grudge | 644 |
+| 2020010B | F Sinister Grudge Torso | 267 | OtArmor_Airou_Chest_267 | 86 | ota212 | 267 | F Sinister Grudge | 645 |
+| 2010010C | F Malzeno Helm | 268 | OtArmor_Airou_Head_268 | 81 | ota207 | 268 | Felyne Malzeno | 626 |
+| 2020010C | F Malzeno Mail | 268 | OtArmor_Airou_Chest_268 | 81 | ota207 | 268 | Felyne Malzeno | 627 |
+| 2010010D | Felyne Pride Helm | 269 | OtArmor_Airou_Head_269 | 80 | ota206 | 269 | Felyne Pride | 646 |
+| 2020010D | Felyne Pride Mail | 269 | OtArmor_Airou_Chest_269 | 80 | ota206 | 269 | Felyne Pride | 647 |
+| 2010010E | F Archdemon Garda | 270 | OtArmor_Airou_Head_270 | 84 | ota210 | 270 | F Archdemon | 636 |
+| 2020010E | F Archdemon Carpio | 270 | OtArmor_Airou_Chest_270 | 84 | ota210 | 270 | F Archdemon | 637 |
+| 2010010F | F Shikigami Face | 271 | OtArmor_Airou_Head_271 | 89 | ota215 | 271 | Felyne Shikigami | 550 |
+| 2020010F | F Shikigami Body | 271 | OtArmor_Airou_Chest_271 | 89 | ota215 | 271 | Felyne Shikigami | 551 |
+| 20100110 | F Snowshear Helm | 272 | OtArmor_Airou_Head_272 | 90 | ota216 | 272 | Felyne Snowshear | 592 |
+| 20200110 | F Snowshear Mail | 272 | OtArmor_Airou_Chest_272 | 90 | ota216 | 272 | Felyne Snowshear | 593 |
+| 20100111 | F Meownarch Head | 273 | OtArmor_Airou_Head_273 | 87 | ota213 | 273 | Felyne Meownarch | 634 |
+| 20200111 | F Meownarch Body | 273 | OtArmor_Airou_Chest_273 | 87 | ota213 | 273 | Felyne Meownarch | 635 |
+| 20100112 | F Red Hood | 274 | OtArmor_Airou_Head_274 | 88 | ota214 | 274 | Felyne Red | 618 |
+| 20200112 | F Red Vest | 274 | OtArmor_Airou_Chest_274 | 88 | ota214 | 274 | Felyne Red | 619 |
+| 20100113 | F Barbanya Bandana | 275 | OtArmor_Airou_Head_275 | 91 | ota217 | 275 | Felyne Barbanya | 594 |
+| 20200113 | F Barbanya Vest | 275 | OtArmor_Airou_Chest_275 | 91 | ota217 | 275 | Felyne Barbanya | 595 |
+| 20100114 | F Fairy Wig | 276 | OtArmor_Airou_Head_276 | 92 | ota218 | 276 | F Fairy | 654 |
+| 20200114 | F Fairy Dress | 276 | OtArmor_Airou_Chest_276 | 92 | ota218 | 276 | F Fairy | 655 |
+| 20100115 | F Purrlock Hat | 277 | OtArmor_Airou_Head_277 | 93 | ota219 | 277 | Felyne Purrlock | 650 |
+| 20200115 | F Purrlock Coat | 277 | OtArmor_Airou_Chest_277 | 93 | ota219 | 277 | Felyne Purrlock | 651 |
+| 20100117 | F Formal Dragon Hat | 279 | OtArmor_Airou_Head_279 | 95 | ota222 | 279 | F Formal Dragon | 660 |
+| 20200117 | F Formal Dragon Top | 279 | OtArmor_Airou_Chest_279 | 95 | ota222 | 279 | F Formal Dragon | 661 |
+| 20100118 | #Rejected# | 280 | OtArmor_Airou_Head_280 | 96 | ota223 | 280 | F Elgado | 662 |
+| 20200118 | F Elgado Vest | 280 | OtArmor_Airou_Chest_280 | 96 | ota223 | 280 | F Elgado | 663 |
+| 20100119 | F Academic Hat | 281 | OtArmor_Airou_Head_281 | 97 | ota224 | 281 | F Academic | 664 |
+| 20200119 | F Academic Body | 281 | OtArmor_Airou_Chest_281 | 97 | ota224 | 281 | F Academic | 665 |
+| 2010011A | F Summer Hat | 282 | OtArmor_Airou_Head_282 | 98 | ota225 | 282 | Felyne Summer | 666 |
+| 2020011A | F Summer Float | 282 | OtArmor_Airou_Chest_282 | 98 | ota225 | 282 | Felyne Summer | 667 |
+| 2010011B | F Fall Scarf | 283 | OtArmor_Airou_Head_283 | 99 | ota226 | 283 | Felyne Fall | 668 |
+| 2020011B | F Fall Wear | 283 | OtArmor_Airou_Chest_283 | 99 | ota226 | 283 | Felyne Fall | 669 |
+| 2010011C | F Fluffy Fur Cap | 284 | OtArmor_Airou_Head_284 | 100 | ota227 | 284 | Felyne Fluffy Fur | 670 |
+| 2020011C | F Fluffy Fur Coat | 284 | OtArmor_Airou_Chest_284 | 100 | ota227 | 284 | Felyne Fluffy Fur | 671 |
+| 2010011E | F Devout Bell | 286 | OtArmor_Airou_Head_286 | 103 | ota230 | 286 | F Devout | 674 |
+| 2020011E | F Devout Habit | 286 | OtArmor_Airou_Chest_286 | 103 | ota230 | 286 | F Devout | 675 |
+| 2010011F | Striped Cat Costume Head | 287 | OtArmor_Airou_Head_287 | 104 | ota231 | 287 | Striped Cat Costume | 676 |
+| 2020011F | Striped Cat Costume Body | 287 | OtArmor_Airou_Chest_287 | 104 | ota231 | 287 | Striped Cat Costume | 677 |
+| 20100120 | Navirou Costume Head | 288 | OtArmor_Airou_Head_288 | 105 | ota232 | 288 | Navirou Costume | 678 |
+| 20200120 | Navirou Costume Body | 288 | OtArmor_Airou_Chest_288 | 105 | ota232 | 288 | Navirou Costume | 679 |
+| 20100121 | F Chaotic Hood | 289 | OtArmor_Airou_Head_289 | 106 | ota233 | 289 | Felyne Chaotic | 648 |
+| 20200121 | F Chaotic Cloak | 289 | OtArmor_Airou_Chest_289 | 106 | ota233 | 289 | Felyne Chaotic | 649 |
+| 20100122 | Felyne Rimeguard Helm | 290 | OtArmor_Airou_Head_290 | 107 | ota234 | 290 | Felyne Rimeguard | 652 |
+| 20200122 | Felyne Rimeguard Mail | 290 | OtArmor_Airou_Chest_290 | 107 | ota234 | 290 | Felyne Rimeguard | 653 |
+| 20100123 | F Majestic Crown | 291 | OtArmor_Airou_Head_291 | 108 | ota235 | 291 | Felyne Majestic | 656 |
+| 20200123 | F Majestic Robe | 291 | OtArmor_Airou_Chest_291 | 108 | ota235 | 291 | Felyne Majestic | 657 |
+| 20100125 | Kit T. Head | 293 | OtArmor_Airou_Head_293 | 101 | ota228 | 293 | Kit T. | 672 |
+| 20200125 | Kit T. Body | 293 | OtArmor_Airou_Chest_293 | 101 | ota228 | 293 | Kit T. | 673 |
 
 ## Palamute Armor IDs
 | Armor ID | Armor Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
@@ -651,7 +980,7 @@ snow.data.DataDef.OtWeaponId:
 | 20300058 | C Trader's Hood S | 88 | OtArmor_Dog_Head_088 | 65579 | otd045 | 65624 | Canyne Trader S | 170 |
 | 20400058 | C Trader's Garment S | 88 | OtArmor_Dog_Chest_088 | 65579 | otd045 | 65624 | Canyne Trader S | 171 |
 | 2030005A | Shuriken Collar | 90 | OtArmor_Dog_Head_090 | 65592 | otd058 | 65626 | Shuriken | 172 |
-| 2040005A |  | 90 | OtArmor_Dog_Chest_090 | 65592 | otd058 | 65626 | Shuriken | 173 |
+| 2040005A | Unknown | 90 | OtArmor_Dog_Chest_090 | 65592 | otd058 | 65626 | Shuriken | 173 |
 | 2030005B | Retriever Costume Head | 91 | OtArmor_Dog_Head_091 | 65588 | otd054 | 65627 | Retriever Costume | 174 |
 | 2040005B | Retriever Costume Body | 91 | OtArmor_Dog_Chest_091 | 65588 | otd054 | 65627 | Retriever Costume | 175 |
 | 2030005C | C Sinister Seal Mask | 92 | OtArmor_Dog_Head_092 | 65586 | otd052 | 65628 | C Sinister Seal | 176 |
@@ -659,22 +988,184 @@ snow.data.DataDef.OtWeaponId:
 | 2030005D | Long Coat Costume Head | 93 | OtArmor_Dog_Head_093 | 65587 | otd053 | 65629 | Long Coat Costume | 178 |
 | 2040005D | Long Coat Costume Body | 93 | OtArmor_Dog_Chest_093 | 65587 | otd053 | 65629 | Long Coat Costume | 179 |
 | 2030005E | Bone Collar | 94 | OtArmor_Dog_Head_094 | 65591 | otd057 | 65630 | Bone | 180 |
-| 2040005E |  | 94 | OtArmor_Dog_Chest_094 | 65591 | otd057 | 65630 | Bone | 181 |
+| 2040005E | Unknown | 94 | OtArmor_Dog_Chest_094 | 65591 | otd057 | 65630 | Bone | 181 |
 | 2030005F | Heart Collar | 95 | OtArmor_Dog_Head_095 | 65593 | otd059 | 65631 | Heart | 182 |
-| 2040005F |  | 95 | OtArmor_Dog_Chest_095 | 65593 | otd059 | 65631 | Heart | 183 |
+| 2040005F | Unknown | 95 | OtArmor_Dog_Chest_095 | 65593 | otd059 | 65631 | Heart | 183 |
 | 20300060 | Spiked Collar | 96 | OtArmor_Dog_Head_096 | 65594 | otd060 | 65632 | Spiked | 184 |
-| 20400060 |  | 96 | OtArmor_Dog_Chest_096 | 65594 | otd060 | 65632 | Spiked | 185 |
+| 20400060 | Unknown | 96 | OtArmor_Dog_Chest_096 | 65594 | otd060 | 65632 | Spiked | 185 |
 | 20300061 | Bow Collar | 97 | OtArmor_Dog_Head_097 | 65595 | otd061 | 65633 | Bow | 186 |
-| 20400061 |  | 97 | OtArmor_Dog_Chest_097 | 65595 | otd061 | 65633 | Bow | 187 |
+| 20400061 | Unknown | 97 | OtArmor_Dog_Chest_097 | 65595 | otd061 | 65633 | Bow | 187 |
 | 20300062 | Felyne Mask | 98 | OtArmor_Dog_Head_098 | 65596 | otd062 | 65634 | Felyne | 188 |
-| 20400062 |  | 98 | OtArmor_Dog_Chest_098 | 65596 | otd062 | 65634 | Felyne | 189 |
-| 20300063 |  | 99 | OtArmor_Dog_Head_099 | 65590 | otd056 | 65635 | Canyne Floral | 190 |
+| 20400062 | Unknown | 98 | OtArmor_Dog_Chest_098 | 65596 | otd062 | 65634 | Felyne | 189 |
+| 20300063 | Unknown | 99 | OtArmor_Dog_Head_099 | 65590 | otd056 | 65635 | Canyne Floral | 190 |
 | 20400063 | C Floral Yukata | 99 | OtArmor_Dog_Chest_099 | 65590 | otd056 | 65635 | Canyne Floral | 191 |
+| 20300064 | C Azure Era Lion's Head | 100 | OtArmor_Dog_Head_100 | 65601 | otd067 | 65636 | Azure Era | 198 |
+| 20400064 | C Azure Era Kimono | 100 | OtArmor_Dog_Chest_100 | 65601 | otd067 | 65636 | Azure Era | 199 |
 | 20300065 | Ammy Costume Head | 101 | OtArmor_Dog_Head_101 | 65597 | otd063 | 65637 | Ammy Costume | 192 |
 | 20400065 | Ammy Costume Body | 101 | OtArmor_Dog_Chest_101 | 65597 | otd063 | 65637 | Ammy Costume | 193 |
 | 20300066 | Rush Costume Head | 102 | OtArmor_Dog_Head_102 | 65598 | otd064 | 65638 | Rush Costume | 194 |
 | 20400066 | Rush Costume Body | 102 | OtArmor_Dog_Chest_102 | 65598 | otd064 | 65638 | Rush Costume | 195 |
 | 20300067 | Canyne Tails Cap | 103 | OtArmor_Dog_Head_103 | 65600 | otd066 | 65639 | Canyne Tails | 196 |
 | 20400067 | Canyne Tails Wear | 103 | OtArmor_Dog_Chest_103 | 65600 | otd066 | 65639 | Canyne Tails | 197 |
-| 20300064 | C Azure Era Lion's Head | 100 | OtArmor_Dog_Head_100 | 65601 | otd067 | 65636 | Azure Era | 198 |
-| 20400064 | C Azure Era Kimono | 100 | OtArmor_Dog_Chest_100 | 65601 | otd067 | 65636 | Azure Era | 199 |
+| 203000C8 | C Kamura Legacy Scarf | 200 | OtArmor_Dog_Head_200 | 65576 | otd042 | 65736 | C Kamura Legacy | 300 |
+| 204000C8 | C Kamura Legacy Saddle | 200 | OtArmor_Dog_Chest_200 | 65576 | otd042 | 65736 | C Kamura Legacy | 301 |
+| 203000C9 | C Bone Helm X | 201 | OtArmor_Dog_Head_201 | 65580 | otd046 | 65737 | Canyne Bone X | 304 |
+| 204000C9 | C Bone Mail X | 201 | OtArmor_Dog_Chest_201 | 65580 | otd046 | 65737 | Canyne Bone X | 305 |
+| 203000CA | C Alloy Helm X | 202 | OtArmor_Dog_Head_202 | 65581 | otd047 | 65738 | Canyne Alloy X | 302 |
+| 204000CA | C Alloy Mail X | 202 | OtArmor_Dog_Chest_202 | 65581 | otd047 | 65738 | Canyne Alloy X | 303 |
+| 203000CB | C Izuchi Scarf X | 203 | OtArmor_Dog_Head_203 | 65536 | otd001 | 65739 | Canyne Izuchi X | 306 |
+| 204000CB | C Izuchi Mail X | 203 | OtArmor_Dog_Chest_203 | 65536 | otd001 | 65739 | Canyne Izuchi X | 307 |
+| 203000CC | C Arzuros Scarf X | 204 | OtArmor_Dog_Head_204 | 65547 | otd012 | 65740 | Canyne Arzuros X | 314 |
+| 204000CC | C Arzuros Mail X | 204 | OtArmor_Dog_Chest_204 | 65547 | otd012 | 65740 | Canyne Arzuros X | 315 |
+| 203000CD | C Baggi Helm X | 205 | OtArmor_Dog_Head_205 | 65548 | otd013 | 65741 | Canyne Baggi X | 308 |
+| 204000CD | C Baggi Mail X | 205 | OtArmor_Dog_Chest_205 | 65548 | otd013 | 65741 | Canyne Baggi X | 309 |
+| 203000CE | C Lagombi Hood X | 206 | OtArmor_Dog_Head_206 | 65549 | otd014 | 65742 | Canyne Lagombi X | 316 |
+| 204000CE | C Lagombi Coat X | 206 | OtArmor_Dog_Chest_206 | 65549 | otd014 | 65742 | Canyne Lagombi X | 317 |
+| 203000CF | C Aknosom Helm X | 207 | OtArmor_Dog_Head_207 | 65537 | otd002 | 65743 | Canyne Aknosom X | 320 |
+| 204000CF | C Aknosom Mail X | 207 | OtArmor_Dog_Chest_207 | 65537 | otd002 | 65743 | Canyne Aknosom X | 321 |
+| 203000D0 | C Kulu-Ya-Ku Scarf X | 208 | OtArmor_Dog_Head_208 | 65550 | otd015 | 65744 | Canyne Kulu X | 310 |
+| 204000D0 | C Kulu-Ya-Ku Shawl X | 208 | OtArmor_Dog_Chest_208 | 65550 | otd015 | 65744 | Canyne Kulu X | 311 |
+| 203000D1 | C Tetranadon Helm X | 209 | OtArmor_Dog_Head_209 | 65538 | otd003 | 65745 | Canyne Tetra X | 328 |
+| 204000D1 | C Tetranadon Mail X | 209 | OtArmor_Dog_Chest_209 | 65538 | otd003 | 65745 | Canyne Tetra X | 329 |
+| 203000D2 | C Wroggi Cape X | 210 | OtArmor_Dog_Head_210 | 65551 | otd016 | 65746 | Canyne Wroggi X | 312 |
+| 204000D2 | C Wroggi Mail X | 210 | OtArmor_Dog_Chest_210 | 65551 | otd016 | 65746 | Canyne Wroggi X | 313 |
+| 203000D3 | C Khezu Hood X | 211 | OtArmor_Dog_Head_211 | 65554 | otd019 | 65747 | Canyne Khezu X | 338 |
+| 204000D3 | C Khezu Coat X | 211 | OtArmor_Dog_Chest_211 | 65554 | otd019 | 65747 | Canyne Khezu X | 339 |
+| 203000D4 | C True Chaos Buns | 212 | OtArmor_Dog_Head_212 | 65584 | otd050 | 65748 | Canyne True Chaos | 330 |
+| 204000D4 | C True Devil's Plate | 212 | OtArmor_Dog_Chest_212 | 65584 | otd050 | 65748 | Canyne True Chaos | 331 |
+| 203000D5 | C Edel Headgear X | 213 | OtArmor_Dog_Head_213 | 65585 | otd051 | 65749 | Canyne Edel X | 332 |
+| 204000D5 | C Edel Mail X | 213 | OtArmor_Dog_Chest_213 | 65585 | otd051 | 65749 | Canyne Edel X | 333 |
+| 203000D6 | C Ludroth Helm X | 214 | OtArmor_Dog_Head_214 | 65552 | otd017 | 65750 | Canyne Ludroth X | 322 |
+| 204000D6 | C Ludroth Mail X | 214 | OtArmor_Dog_Chest_214 | 65552 | otd017 | 65750 | Canyne Ludroth X | 323 |
+| 203000D7 | C Barroth Helm X | 215 | OtArmor_Dog_Head_215 | 65553 | otd018 | 65751 | Canyne Barroth X | 324 |
+| 204000D7 | C Barroth Mail X | 215 | OtArmor_Dog_Chest_215 | 65553 | otd018 | 65751 | Canyne Barroth X | 325 |
+| 203000D8 | C Volvidon Helm X | 216 | OtArmor_Dog_Head_216 | 65555 | otd020 | 65752 | Canyne Volvidon X | 318 |
+| 204000D8 | C Volvidon Mail X | 216 | OtArmor_Dog_Chest_216 | 65555 | otd020 | 65752 | Canyne Volvidon X | 319 |
+| 203000D9 | C Bishaten Mask X | 217 | OtArmor_Dog_Head_217 | 65539 | otd004 | 65753 | Canyne Bishaten X | 340 |
+| 204000D9 | C Bishaten Garb X | 217 | OtArmor_Dog_Chest_217 | 65539 | otd004 | 65753 | Canyne Bishaten X | 341 |
+| 203000DA | C Pukei-Pukei Hood X | 218 | OtArmor_Dog_Head_218 | 65556 | otd021 | 65754 | Canyne Pukei X | 342 |
+| 204000DA | C Pukei-Pukei Cape X | 218 | OtArmor_Dog_Chest_218 | 65556 | otd021 | 65754 | Canyne Pukei X | 343 |
+| 203000DB | C Basarios Helm X | 219 | OtArmor_Dog_Head_219 | 65557 | otd022 | 65755 | Canyne Basarios X | 346 |
+| 204000DB | C Basarios Mail X | 219 | OtArmor_Dog_Chest_219 | 65557 | otd022 | 65755 | Canyne Basarios X | 347 |
+| 203000DC | C Rathian Helm X | 220 | OtArmor_Dog_Head_220 | 65558 | otd023 | 65756 | Canyne Rathian X | 350 |
+| 204000DC | C Rathian Mail X | 220 | OtArmor_Dog_Chest_220 | 65558 | otd023 | 65756 | Canyne Rathian X | 351 |
+| 203000DD | C Jyuratodus Helm X | 221 | OtArmor_Dog_Head_221 | 65568 | otd033 | 65757 | Canyne Jyuratodus X | 344 |
+| 204000DD | C Jyuratodus Mail X | 221 | OtArmor_Dog_Chest_221 | 65568 | otd033 | 65757 | Canyne Jyuratodus X | 345 |
+| 203000DE | C Death Stench Hood X | 222 | OtArmor_Dog_Head_222 | 65582 | otd048 | 65758 | C Death Stench X | 334 |
+| 204000DE | C Death Stench Coat X | 222 | OtArmor_Dog_Chest_222 | 65582 | otd048 | 65758 | C Death Stench X | 335 |
+| 203000DF | C Mosgharl Mask X | 223 | OtArmor_Dog_Head_223 | 65583 | otd049 | 65759 | Canyne Mosgharl X | 356 |
+| 204000DF | C Mosgharl Coat X | 223 | OtArmor_Dog_Chest_223 | 65583 | otd049 | 65759 | Canyne Mosgharl X | 357 |
+| 203000E0 | C Ibushi's Pure Horn | 224 | OtArmor_Dog_Head_224 | 65545 | otd010 | 65760 | Canyne Ibushi - Pure | 422 |
+| 204000E0 | C Ibushi's Pure Armor | 224 | OtArmor_Dog_Chest_224 | 65545 | otd010 | 65760 | Canyne Ibushi - Pure | 423 |
+| 203000E1 | C Zinogre Helm X | 225 | OtArmor_Dog_Head_225 | 65565 | otd030 | 65761 | Canyne Zinogre X | 384 |
+| 204000E1 | C Zinogre Mail X | 225 | OtArmor_Dog_Chest_225 | 65565 | otd030 | 65761 | Canyne Zinogre X | 385 |
+| 203000E2 | C Somnacanth Helm X | 226 | OtArmor_Dog_Head_226 | 65540 | otd005 | 65762 | Canyne Somna X | 348 |
+| 204000E2 | C Somnacanth Mail X | 226 | OtArmor_Dog_Chest_226 | 65540 | otd005 | 65762 | Canyne Somna X | 349 |
+| 203000E3 | C Barioth Helm X | 227 | OtArmor_Dog_Head_227 | 65559 | otd024 | 65763 | Canyne Barioth X | 360 |
+| 204000E3 | C Barioth Mail X | 227 | OtArmor_Dog_Chest_227 | 65559 | otd024 | 65763 | Canyne Barioth X | 361 |
+| 203000E4 | C Kadachi Helm X | 228 | OtArmor_Dog_Head_228 | 65560 | otd025 | 65764 | Canyne Kadachi X | 352 |
+| 204000E4 | C Kadachi Mail X | 228 | OtArmor_Dog_Chest_228 | 65560 | otd025 | 65764 | Canyne Kadachi X | 353 |
+| 203000E5 | C Anjanath Helm X | 229 | OtArmor_Dog_Head_229 | 65561 | otd026 | 65765 | Canyne Anja X | 354 |
+| 204000E5 | C Anjanath Mail X | 229 | OtArmor_Dog_Chest_229 | 65561 | otd026 | 65765 | Canyne Anja X | 355 |
+| 203000E6 | C Nargacuga Helm X | 230 | OtArmor_Dog_Head_230 | 65562 | otd027 | 65766 | Canyne Nargacuga X | 364 |
+| 204000E6 | C Nargacuga Mail X | 230 | OtArmor_Dog_Chest_230 | 65562 | otd027 | 65766 | Canyne Nargacuga X | 365 |
+| 203000E7 | C Rathalos Helm X | 231 | OtArmor_Dog_Head_231 | 65564 | otd029 | 65767 | Canyne Rathalos X | 382 |
+| 204000E7 | C Rathalos Mail X | 231 | OtArmor_Dog_Chest_231 | 65564 | otd029 | 65767 | Canyne Rathalos X | 383 |
+| 203000E8 | C Mizutsune Mask X | 232 | OtArmor_Dog_Head_232 | 65563 | otd028 | 65768 | Canyne Mizutsune X | 380 |
+| 204000E8 | C Mizutsune Suit X | 232 | OtArmor_Dog_Chest_232 | 65563 | otd028 | 65768 | Canyne Mizutsune X | 381 |
+| 203000E9 | C Jelly Headgear X | 233 | OtArmor_Dog_Head_233 | 65577 | otd043 | 65769 | Canyne Jelly X | 400 |
+| 204000E9 | C Jelly Coil X | 233 | OtArmor_Dog_Chest_233 | 65577 | otd043 | 65769 | Canyne Jelly X | 401 |
+| 203000EB | C Goss Harag Mask X | 235 | OtArmor_Dog_Head_235 | 65542 | otd007 | 65771 | Canyne Goss X | 366 |
+| 204000EB | C Goss Harag Mail X | 235 | OtArmor_Dog_Chest_235 | 65542 | otd007 | 65771 | Canyne Goss X | 367 |
+| 203000EC | C Sinister Demon Helm | 236 | OtArmor_Dog_Head_236 | 65541 | otd006 | 65772 | C Sinister Demon | 362 |
+| 204000EC | C Sinister Demon Torso | 236 | OtArmor_Dog_Chest_236 | 65541 | otd006 | 65772 | C Sinister Demon | 363 |
+| 203000ED | C Almudron Head X | 237 | OtArmor_Dog_Head_237 | 65543 | otd008 | 65773 | Canyne Almudron X | 372 |
+| 204000ED | C Almudron Body X | 237 | OtArmor_Dog_Chest_237 | 65543 | otd008 | 65773 | Canyne Almudron X | 373 |
+| 203000EE | C Diablos Helm X | 238 | OtArmor_Dog_Head_238 | 65567 | otd032 | 65774 | Canyne Diablos X | 398 |
+| 204000EE | C Diablos Mail X | 238 | OtArmor_Dog_Chest_238 | 65567 | otd032 | 65774 | Canyne Diablos X | 399 |
+| 203000EF | C Tigrex Helm X | 239 | OtArmor_Dog_Head_239 | 65566 | otd031 | 65775 | Canyne Tigrex X | 396 |
+| 204000EF | C Tigrex Mail X | 239 | OtArmor_Dog_Chest_239 | 65566 | otd031 | 65775 | Canyne Tigrex X | 397 |
+| 203000F0 | C Pure Golden Lion Head | 240 | OtArmor_Dog_Head_240 | 65569 | otd034 | 65776 | Canyne Pure Golden | 414 |
+| 204000F0 | C Pure Golden Lion Garb | 240 | OtArmor_Dog_Chest_240 | 65569 | otd034 | 65776 | Canyne Pure Golden | 415 |
+| 203000F1 | C Rakna Helm X | 241 | OtArmor_Dog_Head_241 | 65544 | otd009 | 65777 | Canyne Rakna X | 374 |
+| 204000F1 | C Rakna Mail X | 241 | OtArmor_Dog_Chest_241 | 65544 | otd009 | 65777 | Canyne Rakna X | 375 |
+| 203000F2 | C Narwa's Pure Mane | 242 | OtArmor_Dog_Head_242 | 65546 | otd011 | 65778 | Canyne Narwa - Pure | 424 |
+| 204000F2 | C Narwa's Pure Armor | 242 | OtArmor_Dog_Chest_242 | 65546 | otd011 | 65778 | Canyne Narwa - Pure | 425 |
+| 203000F3 | C Bazelgeuse Helm X | 243 | OtArmor_Dog_Head_243 | 65573 | otd039 | 65779 | Canyne Bazelgeuse X | 416 |
+| 204000F3 | C Bazelgeuse Mail X | 243 | OtArmor_Dog_Chest_243 | 65573 | otd039 | 65779 | Canyne Bazelgeuse X | 417 |
+| 203000F4 | C Mizuha Hat X | 244 | OtArmor_Dog_Head_244 | 65571 | otd037 | 65780 | Canyne Mizuha X | 406 |
+| 204000F4 | C Mizuha Robe X | 244 | OtArmor_Dog_Chest_244 | 65571 | otd037 | 65780 | Canyne Mizuha X | 407 |
+| 203000F5 | C Kushala Headgear X | 245 | OtArmor_Dog_Head_245 | 65570 | otd036 | 65781 | Canyne Kushala X | 404 |
+| 204000F5 | C Kushala Armor X | 245 | OtArmor_Dog_Chest_245 | 65570 | otd036 | 65781 | Canyne Kushala X | 405 |
+| 203000F6 | C Kaiser Headgear X | 246 | OtArmor_Dog_Head_246 | 65572 | otd038 | 65782 | Canyne Kaiser X | 408 |
+| 204000F6 | C Kaiser Armor X | 246 | OtArmor_Dog_Chest_246 | 65572 | otd038 | 65782 | Canyne Kaiser X | 409 |
+| 203000F7 | C Valstrax Eclipse Helm | 247 | OtArmor_Dog_Head_247 | 65574 | otd040 | 65783 | C Valstrax - Eclipse | 426 |
+| 204000F7 | C Valstrax Eclipse Mail | 247 | OtArmor_Dog_Chest_247 | 65574 | otd040 | 65783 | C Valstrax - Eclipse | 427 |
+| 203000F8 | C True Trader's Hood | 248 | OtArmor_Dog_Head_248 | 65579 | otd045 | 65784 | Canyne True Trader | 358 |
+| 204000F8 | C True Trader's Garment | 248 | OtArmor_Dog_Chest_248 | 65579 | otd045 | 65784 | Canyne True Trader | 359 |
+| 203000F9 | C Hermitaur Helm | 249 | OtArmor_Dog_Head_249 | 65602 | otd100 | 65785 | Canyne Hermitaur | 326 |
+| 204000F9 | C Hermitaur Tector | 249 | OtArmor_Dog_Chest_249 | 65602 | otd100 | 65785 | Canyne Hermitaur | 327 |
+| 203000FA | C Ceanataur Helm | 250 | OtArmor_Dog_Head_250 | 65603 | otd101 | 65786 | Canyne Ceanataur | 370 |
+| 204000FA | C Ceanataur Armor | 250 | OtArmor_Dog_Chest_250 | 65603 | otd101 | 65786 | Canyne Ceanataur | 371 |
+| 203000FB | C Garangolm Head | 251 | OtArmor_Dog_Head_251 | 65611 | otd109 | 65787 | Canyne Garangolm | 368 |
+| 204000FB | C Garangolm Body | 251 | OtArmor_Dog_Chest_251 | 65611 | otd109 | 65787 | Canyne Garangolm | 369 |
+| 203000FC | C Regios Helm | 252 | OtArmor_Dog_Head_252 | 65606 | otd104 | 65788 | Canyne Regios | 394 |
+| 204000FC | C Regios Mail | 252 | OtArmor_Dog_Chest_252 | 65606 | otd104 | 65788 | Canyne Regios | 395 |
+| 203000FD | C Astalos Mask | 253 | OtArmor_Dog_Head_253 | 65607 | otd105 | 65789 | Canyne Astalos | 388 |
+| 204000FD | C Astalos Suit | 253 | OtArmor_Dog_Chest_253 | 65607 | otd105 | 65789 | Canyne Astalos | 389 |
+| 203000FE | C Lunagaron Helm | 254 | OtArmor_Dog_Head_254 | 65610 | otd108 | 65790 | Canyne Lunagaron | 386 |
+| 204000FE | C Lunagaron Mail | 254 | OtArmor_Dog_Chest_254 | 65610 | otd108 | 65790 | Canyne Lunagaron | 387 |
+| 203000FF | C Gore Helm | 255 | OtArmor_Dog_Head_255 | 65604 | otd102 | 65791 | Canyne Gore | 392 |
+| 204000FF | C Gore Mail | 255 | OtArmor_Dog_Chest_255 | 65604 | otd102 | 65791 | Canyne Gore | 393 |
+| 20300100 | C Espinas Visor | 256 | OtArmor_Dog_Head_256 | 65613 | otd111 | 65792 | Canyne Espinas | 390 |
+| 20400100 | C Espinas Suit | 256 | OtArmor_Dog_Chest_256 | 65613 | otd111 | 65792 | Canyne Espinas | 391 |
+| 20300101 | C Angel Veil | 257 | OtArmor_Dog_Head_257 | 65605 | otd103 | 65793 | Canyne Angel Veil | 412 |
+| 20400101 | C Angel Wings | 257 | OtArmor_Dog_Chest_257 | 65605 | otd103 | 65793 | Canyne Angel Veil | 413 |
+| 20300102 | C Sinister Grudge Helm | 258 | OtArmor_Dog_Head_258 | 65614 | otd112 | 65794 | C Sinister Grudge | 428 |
+| 20400102 | C Sinister Grudge Torso | 258 | OtArmor_Dog_Chest_258 | 65614 | otd112 | 65794 | C Sinister Grudge | 429 |
+| 20300103 | C Malzeno Helm | 259 | OtArmor_Dog_Head_259 | 65609 | otd107 | 65795 | Canyne Malzeno | 410 |
+| 20400103 | C Malzeno Mail | 259 | OtArmor_Dog_Chest_259 | 65609 | otd107 | 65795 | Canyne Malzeno | 411 |
+| 20300104 | C Pride Helm | 260 | OtArmor_Dog_Head_260 | 65608 | otd106 | 65797 | Canyne Pride | 430 |
+| 20400104 | C Pride Mail | 260 | OtArmor_Dog_Chest_260 | 65608 | otd106 | 65797 | Canyne Pride | 431 |
+| 20300105 | C Archdemon Sagoni | 261 | OtArmor_Dog_Head_261 | 65612 | otd110 | 65798 | C Archdemon | 420 |
+| 20400105 | C Archdemon Imago | 261 | OtArmor_Dog_Chest_261 | 65612 | otd110 | 65798 | C Archdemon | 421 |
+| 20300106 | C Shikigami Face | 262 | OtArmor_Dog_Head_262 | 65618 | otd116 | 65799 | Canyne Shikigami | 336 |
+| 20400106 | C Shikigami Body | 262 | OtArmor_Dog_Chest_262 | 65618 | otd116 | 65799 | Canyne Shikigami | 337 |
+| 20300107 | C Snowshear Helm | 263 | OtArmor_Dog_Head_263 | 65619 | otd117 | 65800 | Canyne Snowshear | 376 |
+| 20400107 | C Snowshear Mail | 263 | OtArmor_Dog_Chest_263 | 65619 | otd117 | 65800 | Canyne Snowshear | 377 |
+| 20300108 | C Knight Choker | 264 | OtArmor_Dog_Head_264 | 65615 | otd113 | 65801 | Canyne Knight | 418 |
+| 20400108 | C Knight Vest | 264 | OtArmor_Dog_Chest_264 | 65615 | otd113 | 65801 | Canyne Knight | 419 |
+| 20300109 | C Red Hood | 265 | OtArmor_Dog_Head_265 | 65616 | otd114 | 65802 | Canyne Red | 402 |
+| 20400109 | C Red Vest | 265 | OtArmor_Dog_Chest_265 | 65616 | otd114 | 65802 | Canyne Red | 403 |
+| 2030010A | C Blackbeard Patch | 266 | OtArmor_Dog_Head_266 | 65620 | otd118 | 65803 | Canyne Blackbeard | 378 |
+| 2040010A | C Blackbeard Vest | 266 | OtArmor_Dog_Chest_266 | 65620 | otd118 | 65803 | Canyne Blackbeard | 379 |
+| 2030010B | C Fairy Bonnet | 267 | OtArmor_Dog_Head_267 | 65621 | otd119 | 65804 | C Fairy | 438 |
+| 2040010B | C Fairy Dress | 267 | OtArmor_Dog_Chest_267 | 65621 | otd119 | 65804 | C Fairy | 439 |
+| 2030010C | C Arfsène Hat | 268 | OtArmor_Dog_Head_268 | 65622 | otd120 | 65805 | C Arfsène | 434 |
+| 2040010C | C Arfsène Cape | 268 | OtArmor_Dog_Chest_268 | 65622 | otd120 | 65805 | C Arfsène | 435 |
+| 2030010E | C Formal Dragon Hat | 270 | OtArmor_Dog_Head_270 | 65624 | otd122 | 65807 | C Formal Dragon | 444 |
+| 2040010E | C Formal Dragon Top | 270 | OtArmor_Dog_Chest_270 | 65624 | otd122 | 65807 | C Formal Dragon | 445 |
+| 2030010F | C Elgado Scarf | 271 | OtArmor_Dog_Head_271 | 65617 | otd115 | 65808 | C Elgado | 450 |
+| 2040010F | #Rejected# | 271 | OtArmor_Dog_Chest_271 | 65617 | otd115 | 65808 | C Elgado | 451 |
+| 20300110 | C Academic Scarf | 272 | OtArmor_Dog_Head_272 | 65626 | otd124 | 65809 | C Academic | 446 |
+| 20400110 | C Academic Body | 272 | OtArmor_Dog_Chest_272 | 65626 | otd124 | 65809 | C Academic | 447 |
+| 20300111 | C Summer Snorkel | 273 | OtArmor_Dog_Head_273 | 65627 | otd125 | 65810 | Canyne Summer | 452 |
+| 20400111 | C Summer Suit | 273 | OtArmor_Dog_Chest_273 | 65627 | otd125 | 65810 | Canyne Summer | 453 |
+| 20300112 | C Fall Scarf | 274 | OtArmor_Dog_Head_274 | 65628 | otd126 | 65811 | Canyne Fall | 454 |
+| 20400112 | C Fall Wear | 274 | OtArmor_Dog_Chest_274 | 65628 | otd126 | 65811 | Canyne Fall | 455 |
+| 20300113 | C Fluffy Fur Collar | 275 | OtArmor_Dog_Head_275 | 65629 | otd127 | 65812 | Canyne Fluffy Fur | 456 |
+| 20400113 | C Fluffy Fur Coat | 275 | OtArmor_Dog_Chest_275 | 65629 | otd127 | 65812 | Canyne Fluffy Fur | 457 |
+| 20300115 | C Hound Head | 277 | OtArmor_Dog_Head_277 | 65632 | otd130 | 65814 | C Hound | 448 |
+| 20400115 | C Hound Body | 277 | OtArmor_Dog_Chest_277 | 65632 | otd130 | 65814 | C Hound | 449 |
+| 20300116 | Loyal Dog Costume Head | 278 | OtArmor_Dog_Head_278 | 65625 | otd123 | 65815 | Loyal Dog Costume | 458 |
+| 20400116 | Loyal Dog Costume Body | 278 | OtArmor_Dog_Chest_278 | 65625 | otd123 | 65815 | Loyal Dog Costume | 459 |
+| 20300117 | C Chaotic Helm | 279 | OtArmor_Dog_Head_279 | 65633 | otd131 | 65816 | Canyne Chaotic | 432 |
+| 20400117 | C Chaotic Mail | 279 | OtArmor_Dog_Chest_279 | 65633 | otd131 | 65816 | Canyne Chaotic | 433 |
+| 20300118 | Canyne Rimeguard Helm | 280 | OtArmor_Dog_Head_280 | 65634 | otd132 | 65817 | Canyne Rimeguard | 436 |
+| 20400118 | Canyne Rimeguard Mail | 280 | OtArmor_Dog_Chest_280 | 65634 | otd132 | 65817 | Canyne Rimeguard | 437 |
+| 20300119 | C Majestic Mask | 281 | OtArmor_Dog_Head_281 | 65635 | otd133 | 65818 | Canyne Majestic | 440 |
+| 20400119 | C Majestic Robe | 281 | OtArmor_Dog_Chest_281 | 65635 | otd133 | 65818 | Canyne Majestic | 441 |
+| 2030011A | Velkhana Costume Head | 282 | OtArmor_Dog_Head_282 | 65636 | otd134 | 65819 | Velkhana Costume | 460 |
+| 2040011A | Velkhana Costume Body | 282 | OtArmor_Dog_Chest_282 | 65636 | otd134 | 65819 | Velkhana Costume | 461 |
+| 2030011B | Pup R. Head | 283 | OtArmor_Dog_Head_283 | 65630 | otd128 | 65820 | Pup R. | 462 |
+| 2040011B | Pup R. Body | 283 | OtArmor_Dog_Chest_283 | 65630 | otd128 | 65820 | Pup R. | 463 |
