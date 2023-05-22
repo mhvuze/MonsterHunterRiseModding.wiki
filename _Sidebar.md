@@ -9,7 +9,9 @@
 <details>
   <summary>File & In Game IDs</summary>
 
-  * [Armor IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Armor-IDs)
+  * Armor IDs
+    * [Base Armor IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Base-Armor-IDs)
+    * [SunBreak Armor IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/SunBreak-Armor-IDs)
   * [Buddy Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Buddy-Equipment-IDs)
   * [EFX IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/EFX-IDs)
   * [Endemic Life IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Endemic-Life-IDs)
