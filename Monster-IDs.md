@@ -115,7 +115,7 @@
 | EmType027_08 | 0000081B | EnemyIndex109 | 109 | Risen Teostra |
 | EmType072_08 | 00000848 | EnemyIndex110 | 110 | Risen Shagaru Magala |
 | EmType086_08 | 00000856 | EnemyIndex111 | 111 | Risen Crimson Glow Valstrax |
-|  |  | EnemyIndex112 | 112 |  |
+| EmType132_05 | 00000584 | EnemyIndex112 | 112 | Primordial Malzeno |
 | EmType071_05 | 00000547 | EnemyIndex113 | 113 | Chaotic Gore Magala |
 | EmType124_00 | 0000007C | EnemyIndex114 | 114 | Velkhana |
 | EmType058_00 | 0000003A | EnemyIndex115 | 115 | Amatsu |
