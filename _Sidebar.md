@@ -15,7 +15,9 @@
   * [Buddy Equipment IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Buddy-Equipment-IDs)
   * [EFX IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/EFX-IDs)
   * [Endemic Life IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Endemic-Life-IDs)
-  * [Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Item-IDs)
+  * Item ID
+    * [Base Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Base-Item-IDs)
+    * [SunBreak Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/SunBreak-Item-IDs)
   * [NPC IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/NPC-IDs)
   * [Monster IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-IDs)
   * [MotList IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/MotList-IDs)
