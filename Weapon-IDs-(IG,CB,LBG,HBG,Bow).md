@@ -289,6 +289,7 @@
 | 08A001C8 | W_InsectGlaive_456 | 08A00040 | I_Gla121 | 284 | Stuffed Rakna-Kadaki |
 | 08A001C9 | W_InsectGlaive_457 | 08A00042 | I_Gla123 | 244 | Wise Fylos |
 | 08A001CA | W_InsectGlaive_458 | 08A00043 | I_Gla124 | 245 | Stratus Arc |
+| 08A001CB | W_InsectGlaive_459 | 08A00044 | I_Gla125 | 17 | Silver Spear |
 # Charge Blade
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -553,6 +554,7 @@
 | 08B001C2 | W_ChargeAxe_450 | 08B0003F | C_Axe123 | 272 | Stuffed Garangolm |
 | 08B001C3 | W_ChargeAxe_451 | 08B00041 | C_Axe125 | 230 | Regal Daruq |
 | 08B001C4 | W_ChargeAxe_452 | 08B00042 | C_Axe126 | 231 | Altostratus Blade |
+| 08B001C5 | W_ChargeAxe_453 | 08B00043 | C_Axe127 | 17 | Silver Splitter |
 # Light Bowgun
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -813,6 +815,7 @@
 | 08C001CE | W_LightBowgun_462 | 08C00040 | L_Bg126 | 278 | Stuffed Khezu |
 | 08C001CF | W_LightBowgun_463 | 08C00042 | L_Bg128 | 236 | Graceful Almaria |
 | 08C001D0 | W_LightBowgun_464 | 08C00043 | L_Bg129 | 237 | Wicked Needle |
+| 08C001D1 | W_LightBowgun_465 | 08C00044 | L_Bg130 | 17 | Silver Shooter |
 # Heavy Bowgun
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -1079,6 +1082,7 @@
 | 08D001CB | W_HeavyBowgun_459 | 08D00040 | H_Bg124 | 284 | Stuffed Mizutsune |
 | 08D001CC | W_HeavyBowgun_460 | 08D00042 | H_Bg126 | 229 | Righteous Varka |
 | 08D001CD | W_HeavyBowgun_461 | 08D00043 | H_Bg127 | 230 | Ill Omen |
+| 08D001CE | W_HeavyBowgun_462 | 08D00044 | H_Bg128 | 17 | Silver Scatterer |
 # Bow
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -1394,6 +1398,7 @@
 | 08E001F1 | W_Bow_497 | 08E0004B | Bow126 | 344 | Stuffed Rajang |
 | 08E001F2 | W_Bow_498 | 08E0004D | Bow128 | 274 | Alluring Evelia |
 | 08E001F3 | W_Bow_499 | 08E0004E | Bow129 | 275 | Tempest Nightbow |
+| 08E001F4 | W_Bow_500 | 08E0004F | Bow130 | 17 | Silver Striker |
 
 # Kinsect
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |

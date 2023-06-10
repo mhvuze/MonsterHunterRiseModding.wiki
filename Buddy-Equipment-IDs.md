@@ -227,6 +227,7 @@ snow.data.DataDef.OtWeaponId:
 | 1C100117 | F Tuna/Chicken | 279 | OtWeapon_Airou_279 | 106 | ota233 | 289 | Felyne Chaotic | 275 |
 | 1C100118 | Felyne Rimeguard Lance | 280 | OtWeapon_Airou_280 | 107 | ota234 | 290 | Felyne Rimeguard | 277 |
 | 1C100119 | F Cursed Cloud | 281 | OtWeapon_Airou_281 | 108 | ota235 | 291 | Felyne Majestic | 279 |
+| 1C10011B | F Silver Sword | 283 | OtWeapon_Airou_283 | 109 | ota236 | 294 | Felyne Primordial | 280 |
 
 ## Palamute Weapon IDs
 | Weapon ID | Weapon Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
@@ -391,6 +392,7 @@ snow.data.DataDef.OtWeaponId:
 | 1C20010E | C Beef/Bone | 270 | OtWeapon_Dog_270 | 65633 | otd131 | 65816 | Canyne Chaotic | 266 |
 | 1C20010F | Canyne Rimeguard Blade | 271 | OtWeapon_Dog_271 | 65634 | otd132 | 65817 | Canyne Rimeguard | 268 |
 | 1C200110 | C Cursed Wind | 272 | OtWeapon_Dog_272 | 65635 | otd133 | 65818 | Canyne Majestic | 270 |
+| 1C200112 | C Silver Sword | 274 | OtWeapon_Dog_274 | 65637 | otd135 | 65821 | Canyne Primordial | 271 |
 
 ## Palico Armor IDs
 | Armor ID | Armor Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
@@ -803,6 +805,8 @@ snow.data.DataDef.OtWeaponId:
 | 20200123 | F Majestic Robe | 291 | OtArmor_Airou_Chest_291 | 108 | ota235 | 291 | Felyne Majestic | 657 |
 | 20100125 | Kit T. Head | 293 | OtArmor_Airou_Head_293 | 101 | ota228 | 293 | Kit T. | 672 |
 | 20200125 | Kit T. Body | 293 | OtArmor_Airou_Chest_293 | 101 | ota228 | 293 | Kit T. | 673 |
+| 20100126 | Felyne Primordial Helm | 294 | OtArmor_Airou_Head_294 | 109 | ota236 | 294 | Felyne Primordial | 658 |
+| 20200126 | Felyne Primordial Mail | 294 | OtArmor_Airou_Chest_294 | 109 | ota236 | 294 | Felyne Primordial | 659 |
 
 ## Palamute Armor IDs
 | Armor ID | Armor Name | SubCategory<br>ID | Enum Name | Model<br>ID | Model Name | Series<br>ID | Series Name | Sort<br>ID |
@@ -1169,3 +1173,5 @@ snow.data.DataDef.OtWeaponId:
 | 2040011A | Velkhana Costume Body | 282 | OtArmor_Dog_Chest_282 | 65636 | otd134 | 65819 | Velkhana Costume | 461 |
 | 2030011B | Pup R. Head | 283 | OtArmor_Dog_Head_283 | 65630 | otd128 | 65820 | Pup R. | 462 |
 | 2040011B | Pup R. Body | 283 | OtArmor_Dog_Chest_283 | 65630 | otd128 | 65820 | Pup R. | 463 |
+| 2030011C | Canyne Primordial Helm | 284 | OtArmor_Dog_Head_284 | 65637 | otd135 | 65821 | Canyne Primordial | 442 |
+| 2040011C | Canyne Primordial Mail | 284 | OtArmor_Dog_Chest_284 | 65637 | otd135 | 65821 | Canyne Primordial | 443 |

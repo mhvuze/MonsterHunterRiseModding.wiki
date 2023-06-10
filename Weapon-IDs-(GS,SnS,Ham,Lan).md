@@ -299,6 +299,7 @@
 | 081001CF | W_GreatSword_463 | 08100045 | G_Swd122 | 295 | Stuffed Rathalos |
 | 081001D0 | W_GreatSword_464 | 08100047 | G_Swd124 | 245 | Winged Seraphyd |
 | 081001D1 | W_GreatSword_465 | 08100048 | G_Swd125 | 246 | Roilcloud Sword |
+| 081001D2 | W_GreatSword_466 | 08100049 | G_Swd126 | 17 | Silver Sunderer |
 # Sword & Shield
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -587,6 +588,7 @@
 | 082001CA | W_ShortSword_458 | 08200047 | S_Swd122 | 296 | Stuffed Zinogre |
 | 082001CB | W_ShortSword_459 | 08200049 | S_Swd124 | 260 | Noble Ana Palas |
 | 082001CC | W_ShortSword_460 | 0820004A | S_Swd125 | 261 | Ominous Treasure |
+| 082001CD | W_ShortSword_461 | 0820004B | S_Swd126 | 17 | Silver Separator |
 # Hammer
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -883,6 +885,7 @@
 | 083001C9 | W_Hammer_457 | 08300047 | Ham123 | 304 | Stuffed Diablos |
 | 083001CA | W_Hammer_458 | 08300049 | Ham125 | 266 | Victorious Northlein |
 | 083001CB | W_Hammer_459 | 0830004A | Ham126 | 267 | Incubus Hammer |
+| 083001CC | W_Hammer_460 | 0830004B | Ham127 | 17 | Silver Splatterer |
 # Lance
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -1164,3 +1167,4 @@
 | 084001CE | W_Lance_462 | 08400044 | Lan123 | 289 | Stuffed Malzeno |
 | 084001CF | W_Lance_463 | 08400046 | Lan125 | 248 | Knightly Ectis |
 | 084001D0 | W_Lance_464 | 08400047 | Lan126 | 249 | Ominous Cloud |
+| 084001D1 | W_Lance_465 | 08400048 | Lan127 | 17 | Silver Stabber |

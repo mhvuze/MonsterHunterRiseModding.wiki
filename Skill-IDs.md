@@ -145,7 +145,9 @@
 | 141 | Pl_EquipSkill_230 | Dragon Conversion |
 | 142 | Pl_EquipSkill_231 | Heaven-Sent |
 | 143 | Pl_EquipSkill_232 | Frenzied Bloodlust |
-| 146 | Pl_EquipSkill_233 | Shock Absorber |
+| 144 | Pl_EquipSkill_233 | Blood Awakening |
+| 146 | Pl_EquipSkill_234 | Shock Absorber |
+| 147 | Pl_EquipSkill_235 | Inspiration |
 
 
 # Rampage Skill IDs

@@ -921,3 +921,13 @@ snow.data.DataDef.PlArmorId:
 | 0C3001F8 | Buff Arms | 504 | A_Arm | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | True |
 | 0C4001F8 | Buff Waist | 504 | A_Waist | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | True |
 | 0C5001F8 | Buff Legs | 504 | A_Leg | 253 | pl435 | 504 | Buff Body | 0x00000000 | 4000000 | True |
+| 0C1001B7 | Cielo Headgear | 439 | A_Head | 186 | pl368 | 439 | Cielo | 0x00000000 | 3009210 | True |
+| 0C2001B7 | Cielo Mail | 439 | A_Chest | 186 | pl368 | 439 | Cielo | 0x00000000 | 3009210 | True |
+| 0C3001B7 | Cielo Braces | 439 | A_Arm | 186 | pl368 | 439 | Cielo | 0x00000000 | 3009210 | True |
+| 0C4001B7 | Cielo Coil | 439 | A_Waist | 186 | pl368 | 439 | Cielo | 0x00000000 | 3009210 | True |
+| 0C5001B7 | Cielo Pants | 439 | A_Leg | 186 | pl368 | 439 | Cielo | 0x00000000 | 3009210 | True |
+| 0C1001F6 | Primordial Helm | 502 | A_Head | 238 | pl420 | 502 | Primordial | 0x00000000 | 19601 | True |
+| 0C2001F6 | Primordial Mail | 502 | A_Chest | 238 | pl420 | 502 | Primordial | 0x00000000 | 19601 | True |
+| 0C3001F6 | Primordial Vambraces | 502 | A_Arm | 238 | pl420 | 502 | Primordial | 0x00000000 | 19601 | True |
+| 0C4001F6 | Primordial Coil | 502 | A_Waist | 238 | pl420 | 502 | Primordial | 0x00000000 | 19601 | True |
+| 0C5001F6 | Primordial Greaves | 502 | A_Leg | 238 | pl420 | 502 | Primordial | 0x00000000 | 19601 | True |

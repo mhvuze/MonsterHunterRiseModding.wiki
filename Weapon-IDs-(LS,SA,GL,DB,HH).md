@@ -317,6 +317,7 @@
 | 085001D8 | W_LongSword_472 | 0850004A | L_Swd126 | 311 | Stuffed Nargacuga |
 | 085001D9 | W_LongSword_473 | 0850004C | L_Swd128 | 275 | Reverent Elusarca |
 | 085001DA | W_LongSword_474 | 0850004D | L_Swd129 | 276 | Ominous Spring |
+| 085001DB | W_LongSword_475 | 0850004E | L_Swd130 | 17 | Silver Severer |
 # Switch Axe
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -611,6 +612,7 @@
 | 086001CF | W_SlashAxe_463 | 08600045 | S_Axe124 | 302 | Stuffed Lunagaron |
 | 086001D0 | W_SlashAxe_464 | 08600047 | S_Axe126 | 260 | Wicked Niddoq |
 | 086001D1 | W_SlashAxe_465 | 08600048 | S_Axe127 | 261 | Cloudburst Axe |
+| 086001D2 | W_SlashAxe_466 | 08600049 | S_Axe128 | 17 | Silver Slasher |
 # Gunlance
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -897,6 +899,7 @@
 | 087001DF | W_GunLance_479 | 08700044 | G_Lan124 | 314 | Stuffed Magnamalo |
 | 087001E0 | W_GunLance_480 | 08700046 | G_Lan126 | 257 | Vorpal Icefort |
 | 087001E1 | W_GunLance_481 | 08700047 | G_Lan127 | 258 | Ominous Monsoon |
+| 087001E2 | W_GunLance_482 | 08700048 | G_Lan128 | 17 | Silver Sploder |
 # Dual Blades
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -1185,6 +1188,7 @@
 | 088001DE | W_DualBlades_478 | 08800046 | D_Bld125 | 308 | Stuffed Goss Harag |
 | 088001DF | W_DualBlades_479 | 08800048 | D_Bld127 | 242 | Untouched Hel |
 | 088001E0 | W_DualBlades_480 | 08800049 | D_Bld128 | 243 | Stormwind Fans |
+| 088001E1 | W_DualBlades_481 | 0880004A | D_Bld129 | 17 | Silver Slicers |
 # Hunting Horn
 | Weapon ID | Enum Name | Model ID | Model Name | Sort ID | Weapon Name |
 | --- | --- | --- | --- | --- | --- |
@@ -1468,3 +1472,4 @@
 | 089001CD | W_Horn_461 | 08900046 | Hrn124 | 297 | Stuffed Tigrex |
 | 089001CE | W_Horn_462 | 08900048 | Hrn126 | 248 | Sonorous Eisfyl |
 | 089001CF | W_Horn_463 | 08900049 | Hrn127 | 249 | Autumn Lute |
+| 089001D0 | W_Horn_464 | 0890004A | Hrn128 | 17 | Silver Smasher |
