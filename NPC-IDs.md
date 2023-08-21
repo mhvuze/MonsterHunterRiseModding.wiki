@@ -69,7 +69,7 @@ Updated IDs for sunbreak by Slickrick174138.
 | npc710_00 | Black Hell Hunter |
 | npc711_00 | Unabara (Rookie) |
 | npc712_00 | Pharo, the Proud |
-| npc713_00 | ?? Azuki, the Cook or Wandering Felyne Supy ?? (Unsure, but these are the only other NPCs that I could find, by process of elimination) |
+| npc713_00 | Ertz |
 | npc714_00 | Fran, the Stalwart |
 | npc715_00 | Sailors
 | npc720_00 | Sailor Palicos
@@ -78,3 +78,4 @@ Updated IDs for sunbreak by Slickrick174138.
 | npc745_00 | Selva, the Chevalier |
 | npc746_00 | Paz, the Chevalier (Diva) |
 | npc755_00 | Cahoot (Baby) |
+| npc851_00 | Kagero (Amatsu cut scene)  |
