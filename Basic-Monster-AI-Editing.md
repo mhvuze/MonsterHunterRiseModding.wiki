@@ -3,7 +3,7 @@
 
 This tutorial will go through the basics of monster AI file reading and editing.
 
-Written by Narathin.
+Guide written by Narathin.
 
 ## Requirements
 1. 010 Editor
