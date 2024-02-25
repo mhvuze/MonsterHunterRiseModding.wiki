@@ -1,7 +1,7 @@
 
 # Basic Monster AI Editing
 
-_Guide written by Narathin_
+Guide written by Narathin
 
 This tutorial will go through the basics of monster AI file reading and editing.
 
