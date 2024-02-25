@@ -40,6 +40,14 @@
 
 </details>
 
+# AI Editing
+<details>
+  <summary>AI Editing Tutorials</summary>
+
+  * [Basic Monster AI Editing](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Basic-Monster-AI-Editing)
+
+</details>
+
 # Effects Editing
 <details>
   <summary>EFX Tutorials</summary>
