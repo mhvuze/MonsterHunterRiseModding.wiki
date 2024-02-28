@@ -3,7 +3,7 @@
 
 NOTE: List is split into two pages due to page size limits.
 
-Monster Actions (A - N)
+[Monster Actions (A - N)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-Action-IDs-(A-%E2%80%90-N))
 
 
 ***
