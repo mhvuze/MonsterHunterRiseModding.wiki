@@ -120,7 +120,7 @@ We found an attack, in it, what's relevant to us is the v1_ID, and the _ActionNo
 
 It's also important to notice if the monster has variants (Subspecies, Rare species, Variant, Apex, Risen) the attack will have the monster's id in the action name. You must match the monster's ID in case of adding new ones else it will not work on the base version of those monsters which might not have that attack.
 
-**A list of action IDs can be found [here.](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-Action-IDs)**
+**A list of action IDs can be found [here.](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-Action-IDs-(A-%E2%80%90-N))**
 
 Example of Rathian's attack IDs found in the `Em001_02PowerUpData` inside the `user_data` folder of Gold Rathian:
 
