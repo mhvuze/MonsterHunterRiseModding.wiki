@@ -20,6 +20,8 @@
     * [SunBreak Item IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/SunBreak-Item-IDs)
   * [NPC IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/NPC-IDs)
   * [Monster IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-IDs)
+  * [Monster Action IDs (A - N)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-Action-IDs-(A-%E2%80%90-N))
+  * [Monster Action IDs (P - Z)](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Monster-Action-IDs-(P-%E2%80%90-Z))
   * [MotList IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/MotList-IDs)
   * [Set Model IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Set-Model-IDs)
   * [Skill IDs](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Skill-IDs)
