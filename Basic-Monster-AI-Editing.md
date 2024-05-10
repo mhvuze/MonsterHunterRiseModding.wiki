@@ -33,13 +33,14 @@ By going to the monster's folder find it's AI folder at the `STM\enemy\emXXX\XX\
 
 Inside the AI folder you should see this:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211075505017724958/image.png?ex=65ece0f5&is=65da6bf5&hm=4d31b13596b485e295c2f6352373dddcbc3e7ed67c1e35197f472b7201e3f9f3&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/7375265a-1ed9-4bd1-8861-e64d0f99d0a7)
+
 
 For this example we will use the `hub` files but you can also find by searching for the combat data in `think`.
 
 The files used for combat are mainly those:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211076448727732244/image.png?ex=65ece1d6&is=65da6cd6&hm=f6980b67248a3ef99286f5f04bd3d025a9e7d2edbf28c75e035c6bf8063b2cdc&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/255cdd23-a48c-46fa-85ab-05e73ec9fe52)
 
 If for example we are searching for the Master rank the only file we will open is `attack_stance_same_main_master`, for High rank `attack_stance_same_main_high` and Low rank `attack_stance_same_main`.
 
@@ -47,11 +48,11 @@ After opening in 010 we will search for the Raw Data section to find the referen
 
 Master rank attack stance file in 010:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211077254990405673/image.png?ex=65ece296&is=65da6d96&hm=07e5582e03b4ba29fc6c60f31fcd4d003879454d111a6e66f8854cece432f6bd&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/e43dd7a3-bebb-4ad4-848b-d45549ee10a6)
 
 Example of the mode reference data:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211077690589974598/image.png?ex=65ece2fe&is=65da6dfe&hm=e150d69b09256adc1c20e434466045d6e9ce7fb5eb3c395e0b72693451702acb&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/94b0b1c6-d642-4347-b0cb-05c113bd191b)
 
 For monsters with multiple modes there's no easy way to find which mode you are looking for. However there are clues in the file. For example Golden Rathian's powered up AI should be close to references to said power up.
 
@@ -67,13 +68,13 @@ We find those in the Raw Data section as well
 
 Anger, Normal and Tired states call different actions but the biggest part of the moveset is usually in the Anger state files:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211080134392545330/image.png?ex=65ece544&is=65da7044&hm=c133800b4e273a8fd6ba59133c6292dfcdcd9d04c03579f735bafd7bf3f1765b&) 
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/9f2ba088-f9a1-4207-9b00-9e86db56a751)
 
 We repeat the file opening process for all the State files we want.
 
 The most relevant information is the action's path:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211081235015667722/image.png?ex=65ece64b&is=65da714b&hm=17e3738f4a55b042daebc83a50fb9c2359c0f0a4465a8711f5c5c3f7670369eb&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/799afca3-ea62-4423-a391-edacd809e7a0)
  
 We can also edit the reference path in the ThinkState if we want.
 
@@ -90,7 +91,7 @@ For a better understanding of how the monster's AI works we will be focusing in 
 
 Basic structure of the Action file inside 010:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211082896174219264/image.png?ex=65ece7d7&is=65da72d7&hm=a22b228b2088cf922b93a520983b3f3129614ef8564c003a5052c70ced77e25d&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/aea13c2b-5cec-43c4-8b42-c98ceac9a4ae)
 
 
 
@@ -100,7 +101,7 @@ Using the path of the action file we just open we will drag and drop the file in
 
 The Instances tab being 010's Raw data and Objects the Data section:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211084098525732894/image.png?ex=65ece8f5&is=65da73f5&hm=56d863513740b77cb56383a159a665afd156f22dbbfbd68c50d6ae45d28fbb44&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/5ccf5cab-56d9-44bb-8c30-f582642cfe50)
 
 The Think states is what we will use to modify and add new attacks. Think states are types that hold 5 things, the state ID, an action list, a codition list the reference data and the Behaviour tree ID.
 
@@ -114,7 +115,7 @@ Simply open the Action Lists until you find it.
 
 Structure of a Think state:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211086703436234772/image.png?ex=65eceb63&is=65da7663&hm=edb56f696051403c385df24de751c28e9d851bff68c72c7c4f43c1d13afc7cdb&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/35cf1fa2-af45-4f7f-a7eb-3039ded18be2)
 
 We found an attack, in it, what's relevant to us is the v1_ID, and the _ActionNo. v1_ID being something that will create an action sequence. It needs to be unique in case we add more attacks for example. And finally the _ActionNo which is which attack it will perform.
 
@@ -124,7 +125,7 @@ It's also important to notice if the monster has variants (Subspecies, Rare spec
 
 Example of Rathian's attack IDs found in the `Em001_02PowerUpData` inside the `user_data` folder of Gold Rathian:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211089139307511869/image.png?ex=65eceda7&is=65da78a7&hm=28f2df0992685d822013cea4d94e8a3ab0929918889297489dda21156142e3e2&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/7ea7f791-6b08-469f-904a-aef4cc792504)
 
 Rathian's attack, for this file it controls how much of a hidden meter it fills to reach the powered up state, and yes this is a Capcom typo in the word motion:
 
@@ -143,7 +144,7 @@ This is where the biggest advantage of the RszTool comes to place, you can copy 
 
 Copied Think State:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211099069527756902/image.png?ex=65ecf6e7&is=65da81e7&hm=795a3743f8fc3c3bc60e3a332031e3fd7bdd8fb28d2c734f5000266087125cc4&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/dacca539-08d2-458a-9612-e5c4457c2952)
 
 You may notice they share the same IDs which is what we will change next to it's place in the list. Also change the attack v1_ID to make it unique, just add one and it should work.
 
@@ -151,7 +152,7 @@ After changing both and the _ActionNo we need to understand how conditions work 
 
 Condition list structure:
 
-![](https://cdn.discordapp.com/attachments/964543329461239928/1211100587391975484/image.png?ex=65ecf851&is=65da8351&hm=964fbfab460604677e68c615f5f6d79d3fd9bed6f186fcec9727d61bd90d855a&)
+![image](https://github.com/mhvuze/MonsterHunterRiseModding/assets/46909075/c1333e63-3b10-4b9a-b5d8-f3eb473e1629)
 
 The most simple condition for an action to end is `EnemyActionEnd` which simply calls an ID for the next action. 
 
