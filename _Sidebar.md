@@ -50,6 +50,14 @@
 
 </details>
 
+# Audio Editing
+<details>
+  <summary>Audio Editing Tutorials</summary>
+
+  * [Basic Sound Replacement](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Basic-Sound-Replacement-Guide)
+
+</details>
+
 # Effects Editing
 <details>
   <summary>EFX Tutorials</summary>
