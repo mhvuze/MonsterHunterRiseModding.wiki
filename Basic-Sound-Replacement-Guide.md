@@ -55,7 +55,6 @@ Regardless, I publish this in the hopes that my random esoteric knowledge will o
 Depending on if people request it or not, I might write a guide in a style similar to this for changing the Stickers in-game, as I also learned how to do that in an effort to shitpost among friends in MHR. Let me know if so!
 
 If anything isn't covered by this guide, firstly, consult Google. Failing that, the [MH Modding Discord](https://discord.gg/gJwMdhK) might have an answer for you (check the pinned messages in the relevant channels first), you could try asking there. If asking around doesn't solve your problem either, then I'm sorry, may God have mercy on your wretched soul.  
-Depending on if people request it or not I might write a guide in a style similar to this
 
 Thanks for reading!
 
