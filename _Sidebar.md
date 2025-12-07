@@ -50,6 +50,14 @@
 
 </details>
 
+# Moveset Editing
+<details>
+  <summary>Weapon Moveset Editing</summary>
+
+  * [Weapon Moveset Modding](https://github.com/mhvuze/MonsterHunterRiseModding/wiki/Weapon-Moveset-Modding)
+
+</details>
+
 # Audio Editing
 <details>
   <summary>Audio Editing Tutorials</summary>
